@@ -49,3 +49,7 @@ Scope: accumulated public topics through November 30. Report originals and intak
 - Follow-up articles and final corrected SHA require explicit final review below; uncommitted review is not final approval.
 - Existing approved individual scenes are reused without redrawing the cat. Update cards use unique compositions; wide originals are fitted without cropping to 480×320 and 960×640. Shirudo's repeated workbench scene was replaced after contact-sheet inspection.
 - Primary-source limitations remain in each article; there is no claim that every customer's individual impact was verified.
+
+## Final editorial results
+
+Independent editor A reviewed 11 new articles at c7a523b85edc01a8034cd4f5d73cceecb33be743, confirming ruflo and Vite corrections; no blocking issues. Independent editor B reviewed the other 11 new articles and Notion/Optimizely follow-ups at that SHA, then approved the wfx-only correction at 6f97eb6491cd9a1490e29822169d87104bf3a415. Their combined scope covers 22 new articles and three follow-ups. Later changes are presentation-only wrapping and validation records; article JSON remains identical to the approved content.

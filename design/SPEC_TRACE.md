@@ -378,3 +378,9 @@ GTIG報告の侵入事例と、Claude Code公式の設定・フックの一般�
 
 ## 2026-11-22 MONAI Labelのアップロード先の確認
 Amazonの事例報告とMONAI Labelの公開勧告を参照し、保存先の制限、実行ユーザー、公開時の認証の確認へつなぐ。勧告の修正版欄と、0.8.6に含まれる修正PRの確認結果を分けて記載する。専用カードは、医用画像の研究室で黒猫がファイルの行き先を示す矢印に気づく場面。承認済みのAPIキー挿絵と考える黒猫を参照し、元PNGと生成指示は制作フォルダに保存した。配信は既存の3:2の枠に合わせた480×320・960×640のWebPと、軽量な960×640のAVIFを使う。
+
+## 2026-12-01 accumulated updates
+
+22 new public updates and three matching follow-ups reuse the existing article frame. Article-specific card images remain 3:2 at 480×320 and 960×640. No navigation, branding, or automation redesign.
+
+Text-only 200% at 320px exposed unbroken technical paths in action-list spans on NuGet, Signal, APIM and Optimizely. DOM text ranges exceeded the viewport while their containing spans did not; action-list wrapping resolves NuGet and Signal. APIM and Optimizely also contain long Latin product names in the H1, requiring the same emergency wrapping on update article headings. Preserve content and font size; add wrapping rather than hide overflow. Validate normal and 200% display, all routes/full widths, keyboard, build and regression checks.
