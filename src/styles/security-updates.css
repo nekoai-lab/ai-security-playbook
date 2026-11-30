@@ -138,3 +138,7 @@
 
 /* Keep long product names readable under text-only 200% magnification. */
 .article-wrap--update .article-header h1{overflow-wrap:anywhere}
+
+/* Japanese phrases should stay together in long report cells and labels. */
+.article-wrap--update .fix-table td:nth-child(2){text-wrap:pretty;word-break:auto-phrase}
+.article-wrap--update .article-header .eyebrow{word-break:auto-phrase}
