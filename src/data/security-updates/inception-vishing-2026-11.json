@@ -1,0 +1,46 @@
+{
+  "id": "inception-vishing-2026-11",
+  "title": "電話でSSOログインとMFA承認へ誘導。IT担当を名乗る連絡は既知の窓口へ折り返す",
+  "summary": "ReversingLabsはInceptionと関連づけた音声フィッシングを報告しました。電話相手の指示で認証する前に、相手を確認する経路を切り替えます。",
+  "product": "Inception・SSO",
+  "announced": "2026-11-23",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "reviewed": "2026-12-01",
+  "image": "update-inception-vishing-2026-11",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "何が起きたか",
+      "detail": "ReversingLabsは11月23日、電話で利用者を誘導し、組織のSSOへの入力やMFA承認を求める活動を報告しました。SSOは複数の仕事用サービスへ共通のアカウントで入る仕組み、MFAは追加の認証です。正規の認証操作でも、電話相手に言われるまま承認すると攻撃者の接続を通すおそれがあります。",
+      "versions": "公式発表・研究報告"
+    }
+  ],
+  "scope": "仕事用アカウントを持ち、IT担当やサポートを名乗る電話を受ける人向けです。画面に会社の名前があることや、電話相手が部署名を知ることだけで本人確認にはなりません。",
+  "limitations": "Inceptionのリークサイトにある7社の掲載は攻撃者側の主張で、全社の侵害を研究者が確定したものではありません。ドメインの存在だけで被害確定や同一犯と判断しません。",
+  "actions": [
+    {
+      "title": "電話を切り、既知の番号へ折り返す",
+      "detail": "相手が指定する番号やリンクを使わず、社内の連絡帳や既存のサポート窓口に自分から連絡して作業依頼の実在を確認します。急がされても認証コードを伝えたり承認したりしません。"
+    },
+    {
+      "title": "認証した場合は何を承認したか伝える",
+      "detail": "入力・コード送信・通知承認のどこまで進んだか、時刻とURLを記録して正規の管理窓口へ連絡します。管理者はサインインとセッション、追加された認証手段や連携を調べます。"
+    },
+    {
+      "title": "相談窓口をあらかじめ決める",
+      "detail": "一人で運用する場合は、クラウドや認証サービスの公式サポートを既知の連絡先として保存します。履歴を判定できないときは未確認と伝え、電話相手に画面共有を追加で許可しないでください。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ReversingLabs：SSOを狙う音声フィッシングの分析",
+      "url": "https://www.reversinglabs.com/blog/threat-researchers-notebook-sso-vishing-campaign-associated-with-emerging-inception-extortion-group"
+    }
+  ],
+  "related": [
+    "cloud-account-safety",
+    "incident-response"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "agent-framework-pypi-2026-11",
+  "title": "PyPIのagent-frameworkに不正な版。Pythonを起動する前に履歴を確認する",
+  "summary": "Socketはagent-frameworkの1.26.1と1.26.2に認証情報を盗むコードを確認しました。AI開発環境で入れた人は、版を調べるためのPython起動もいったん止めてください。",
+  "product": "agent-framework",
+  "announced": "2026-11-17",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "reviewed": "2026-12-01",
+  "image": "update-agent-framework-pypi-2026-11",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "何が起きたか",
+      "detail": "Socketは11月17日、MicrosoftのAI開発用パッケージagent-frameworkのPyPI配布版1.26.1と1.26.2に、不正なコードが含まれていたと報告しました。Pythonの起動時に読み込まれる.pthファイルを使うため、アプリでこのパッケージを明示的にimportしなくても動く点が重要です。",
+      "versions": "公式発表・研究報告"
+    }
+  ],
+  "scope": "PythonでAIエージェントを開発し、対象版を開発端末・仮想環境・CIに導入した人が対象です。パッケージ名が似た別製品と混同せず、導入記録の名前と版を照合します。",
+  "limitations": "対象版の導入だけで個別の情報窃取を断定できません。報告には全被害者数や侵入原因の確定情報はなく、ここでは安全な置き換え版の番号を推測しません。",
+  "actions": [
+    {
+      "title": "疑わしい環境を起動せず記録を見る",
+      "detail": "対象環境のpythonやpipは動かさず、信頼できる別のファイル閲覧手段でロックファイル、インストールログ、dist-infoのMETADATAを読み、名前・版・導入時刻を記録します。分からなければその環境は使わず管理者へ相談します。"
+    },
+    {
+      "title": "対象版なら隔離し、清潔な環境から対応する",
+      "detail": "対象版があれば端末やCIの通常利用を止め、記録を残して対応担当へ連絡します。既存環境でのアンインストールだけで復旧完了とせず、検証した配布元から環境を作り直します。"
+    },
+    {
+      "title": "読めた認証情報の利用先まで確認する",
+      "detail": "不正コードは環境変数やファイルの鍵に加え、一時的なクラウド認証情報も狙います。信頼できる別端末から関係する鍵の失効・交換とログ調査を行います。一人管理ならクラウドやCIのサポートへ、対象時刻と環境名を添えて相談します。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Socketによる不正パッケージの分析",
+      "url": "https://socket.dev/blog/agent-framework-pypi-package-compromised-with-credential-stealer"
+    }
+  ],
+  "related": [
+    "dependency-updates",
+    "secret-rotation"
+  ]
+}

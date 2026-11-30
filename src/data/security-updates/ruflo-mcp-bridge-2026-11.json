@@ -1,0 +1,46 @@
+{
+  "id": "ruflo-mcp-bridge-2026-11",
+  "title": "rufloの既定Docker構成で認証なしの操作。MCPの公開先と保存された記憶を確認する",
+  "summary": "rufloのMCP bridgeでは、古い既定構成で外部から認証なしにコマンドを実行できる問題が公表されています。更新だけでなく、鍵と保存データの点検も必要です。",
+  "product": "ruflo",
+  "announced": "2026-07-01",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "reviewed": "2026-12-01",
+  "image": "update-ruflo-mcp-bridge-2026-11",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "何が起きたか",
+      "detail": "rufloの公式勧告は、3.16.3未満のMCP bridgeを既定のDocker Compose構成で動かすと、認証なしの要求からコンテナー内でコマンドを実行できると説明しています。MCPはAIが道具を呼び出す接続の仕組みです。勧告は7月1日公表で、今回新たに11月の事件が起きたという意味ではありません。",
+      "versions": "公式発表・研究報告"
+    }
+  ],
+  "scope": "rufloのMCP bridgeを動かした運用者が対象です。bridgeとMongoDBそれぞれの公開範囲を確認します。npmパッケージの版だけでなく、実際に使ったCompose設定と待受範囲も照合します。",
+  "limitations": "脆弱性の公表と個別環境での侵害を区別します。コンテナーの権限・読める鍵・保存された学習データによって影響範囲は異なり、再配置だけで保存済みの不正データが消えるとは限りません。",
+  "actions": [
+    {
+      "title": "公開先を絞り修正版へ更新する",
+      "detail": "管理する環境の3001番と27017番への到達範囲を確認し、不要な外部アクセスを遮断します。3.16.3以降へ更新し、認証と端末操作ツールの制限が実際に効くことを管理者が確認します。"
+    },
+    {
+      "title": "鍵と保存データを別々に調べる",
+      "detail": "公開していた環境ではコンテナーが読めたAPIキーを失効・再発行し、利用記録を調べます。AgentDBの学習パターンとMongoDBも改変の有無を調査します。"
+    },
+    {
+      "title": "記録が不足していれば復旧前に相談する",
+      "detail": "一人管理でも不明なパターンを一括削除して証拠を失わず、隔離と記録保全を先に進めます。保守元や対応支援者へ版・構成・期間を伝え、秘密の値は送らないでください。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ruflo公式：MCP bridgeの認証なしRCE",
+      "url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-c4hm-4h84-2cf3"
+    }
+  ],
+  "related": [
+    "mcp-permissions",
+    "secret-rotation"
+  ]
+}

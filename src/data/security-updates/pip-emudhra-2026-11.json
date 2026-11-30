@@ -1,0 +1,49 @@
+{
+  "id": "pip-emudhra-2026-11",
+  "title": "pipにも侵害された証明書が同梱。Python本体と仮想環境を分けて更新する",
+  "summary": "Python公式はpip 26.2.2未満の同梱証明書を対象に注意喚起しました。更新の通信自体を安全にするため、先にPython本体などの信頼経路を確認します。",
+  "product": "pip",
+  "announced": "2026-11-20",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "reviewed": "2026-12-01",
+  "image": "update-pip-emudhra-2026-11",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "何が起きたか",
+      "detail": "Python公式は11月20日、pip 26.2.2未満に同梱されたcertifiに、侵害されたeMudhraの証明書が含まれる問題CVE-2026-133949を公表しました。pipはPythonパッケージを導入する道具です。Python本体を更新しただけで、すべての仮想環境のpipまで入れ替わったとは限りません。",
+      "versions": "公式発表・研究報告"
+    }
+  ],
+  "scope": "Pythonでパッケージを取得する人と、開発環境・CIを管理する人が対象です。Python本体、システムのpip、各仮想環境とCIイメージを別に確認します。",
+  "limitations": "証明書の問題は個々の通信が盗聴された証拠ではありません。Python公式は安全な更新経路も指定しています。ハッシュを検証できないファイルや、他人から渡された値をそのまま信頼しないでください。",
+  "actions": [
+    {
+      "title": "先に更新の信頼経路を確かめる",
+      "detail": "公式は、侵害された中間証明書を拒否するPythonへ先に更新するか、安全と確認したpipのファイルをハッシュ固定で取得する方法を案内しています。Python側の対応版は公式案内と導入元で照合し、単にpipの更新コマンドを実行するだけで済ませません。"
+    },
+    {
+      "title": "各環境のpipを26.2.2以降へ更新する",
+      "detail": "安全な経路を確保してから導入元の手順で更新します。各仮想環境とCIのpipの版を記録し、26.2.2以上かを確認します。別途不正パッケージが疑われる環境は起動せず、まず隔離・調査します。"
+    },
+    {
+      "title": "管理できないPythonは提供元へ確認する",
+      "detail": "共有サーバーやアプリ内蔵Pythonなら、自分で上書きせず提供元へ当該CVEへの対応状況を確認します。一人管理でも更新経路が分からなければ導入元へ相談し、未確認の環境を台帳に残します。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Python公式：pipのCVE-2026-133949",
+      "url": "https://mail.python.org/archives/list/security-announce%40python.org/thread/4234WU4ONSVWPT3BIGG6TOJO2UFE26Y6/"
+    },
+    {
+      "title": "Python公式：eMudhraに関する利用者向け案内",
+      "url": "https://discuss.python.org/t/information-for-python-users-regarding-emudhra-emsign-ca-certificate-security-incident/109576"
+    }
+  ],
+  "related": [
+    "dependency-updates"
+  ]
+}
