@@ -5,8 +5,8 @@
   "product": "Optimizely",
   "announced": "2026-11-16",
   "published": "2026-11-18",
-  "updated": "2026-11-18",
-  "reviewed": "2026-11-18",
+  "updated": "2026-12-01",
+  "reviewed": "2026-12-01",
   "image": "update-optimizely-2026-11",
   "format": "brief",
   "checker": "none",
@@ -15,6 +15,11 @@
       "area": "Web Experimentationの配信コード",
       "detail": "11月16日（UTC）、Report URIはA/Bテスト用スクリプトを通じた不正コードの配信を確認しました。Optimizelyによると、脆弱性が悪用され、一部の顧客プロジェクトに不正なJavaScriptが追加されました。",
       "versions": "該当する顧客プロジェクト"
+    },
+    {
+      "area": "Socketの11月18日の追加解析",
+      "detail": "Socketは同じ事件で取得した特定のJavaScript標本に、暗号資産の送金先を書き換える処理とiOS向けの読み込み処理を確認しました。その標本ではカード情報を抜く機能は確認していません。標本の機能だけで、すべての訪問者の被害やiPhoneへの侵入成功を判断することはできません。",
+      "versions": "同じ事件の標本解析"
     }
   ],
   "scope": "タグ管理画面とサイトの設定から、Optimizelyを読み込むページとプロジェクトを特定します。管理画面の Settings → Implementation でスニペットを照合し、Settings → JavaScript の Project JavaScript を承認済みの内容と比較します。現在のコードに問題が見つからなくても、過去の配信は履歴から別途確認します。担当者はプロジェクトの変更履歴を、承認済みの配信設定や利用可能なブラウザーの通信記録と照合します。",
@@ -37,6 +42,10 @@
     {
       "title": "Report URIによる配信の観測",
       "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/"
+    },
+    {
+      "title": "Socketによる同事件の標本解析",
+      "url": "https://socket.dev/blog/optimizely-supply-chain-attack"
     }
   ],
   "related": [

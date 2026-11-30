@@ -1,0 +1,50 @@
+{
+  "id": "python-tar-windows-2026-11",
+  "title": "WindowsのPythonでtar展開先の制限を回避する問題。フィルターだけに頼らない",
+  "summary": "Python公式はWindowsのtarfileで、特定のパスが意図した展開先の外を指す問題を公表しました。外部から届くtarを扱う人は、修正状況と展開方法を確認します。",
+  "product": "Python tarfile",
+  "announced": "2026-11-23",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "reviewed": "2026-12-01",
+  "image": "update-python-tar-windows-2026-11",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "何が起きたか",
+      "detail": "Python公式は11月23日、Windowsのtarfileのtar/dataフィルターがドライブ相対パスを受け入れる問題CVE-2026-107784を公表しました。ドライブ名はあるが起点が固定されないパスと、相対的な展開先の組み合わせによって、想定したフォルダーの外を指す可能性があります。",
+      "versions": "公式発表・研究報告"
+    }
+  ],
+  "scope": "Windowsで信頼できないtarをPythonから展開するアプリの管理者向けです。圧縮ファイルを受け付けるアップロード処理、自動取得した資料の展開、開発用ツールも確認します。",
+  "limitations": "公表された脆弱性であり、この記事は実被害を確認した報告ではありません。現行CVEの版範囲だけでは安定版系列ごとの修正版を特定できないため、利用する配布元で当該CVEの修正を確認します。",
+  "actions": [
+    {
+      "title": "OSと展開処理を特定する",
+      "detail": "依存台帳とコードで、Windows上のtarfile利用、filter指定、展開先が相対パスかを確認します。不明なアーカイブを試しに展開して確認しないでください。"
+    },
+    {
+      "title": "確認できるまで不明なtarの展開を止める",
+      "detail": "修正版を導入元のリリースノートで照合します。確認できるまでは外部tarの自動展開を止めるか、管理者が秘密や本番領域から隔離した環境で扱います。絶対パス指定だけで今回以外の危険も解決したとは扱いません。"
+    },
+    {
+      "title": "不明なら配布元にCVE番号を伝える",
+      "detail": "一人管理でも、Pythonの版・OS・導入方法とCVE番号を添えて提供元へ確認します。修正を確かめた後は通常の無害なテスト資料で展開先と権限を検査し、未確認の系列を修正済みとは記録しません。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Python公式：Windowsのtarfileフィルター",
+      "url": "https://mail.python.org/archives/list/security-announce@python.org/thread/ANUOLPP6MFFJ45RT6XG2BRGZPFHMGDAS/"
+    },
+    {
+      "title": "PSF提供のCVEレコード",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-107784"
+    }
+  ],
+  "related": [
+    "dependency-updates",
+    "access-control"
+  ]
+}

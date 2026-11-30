@@ -1,0 +1,46 @@
+{
+  "id": "goodguys-interview-2026-11",
+  "title": "有償インタビューの招待から偽Google・Oktaへ。仕事の誘いのログイン先を確認する",
+  "summary": "Push SecurityはGoodGuysと呼ぶフィッシング基盤を分析しました。謝礼付きの取材やウェビナーの案内から、仕事用アカウントの認証へ進ませる流れです。",
+  "product": "GoodGuys",
+  "announced": "2026-11-20",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "reviewed": "2026-12-01",
+  "image": "update-goodguys-interview-2026-11",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "何が起きたか",
+      "detail": "Push Securityは11月20日、有償インタビューやウェビナーを装い、偽のGoogle・Oktaサインインへ誘うGoodGuysの分析を公表しました。仕事の依頼を受けただけのつもりでも、途中で所属先のアカウントを求められる点が確認の分かれ目です。",
+      "versions": "公式発表・研究報告"
+    }
+  ],
+  "scope": "取材、登壇、謝礼付きアンケートなどの招待を受け取る人向けです。正規のメール配送サービスが使われていても、依頼主や誘導先の認証まで安全と判断できません。",
+  "limitations": "研究者は隠しラベルなどからAIによる制作の可能性を指摘していますが、断定できません。別のEvilginx系フィッシングとの同一犯も未確認で、GoodGuys自体を同じ仕組みと扱いません。",
+  "actions": [
+    {
+      "title": "ログイン前に依頼主へ別経路で確認する",
+      "detail": "招待内のリンクを離れ、企業の既知の窓口から依頼の実在を確認します。謝礼の受け取りや日程調整に、なぜ仕事のGoogle・Okta認証が必要か説明を求めます。"
+    },
+    {
+      "title": "入力や承認をしたら記録を残して連絡する",
+      "detail": "パスワード入力や認証承認まで進んだ場合は時刻とURLを控え、既知の社内ITへ連絡します。パスワード変更だけで終えず、セッション・連携アプリ・サインイン履歴の調査を相談します。"
+    },
+    {
+      "title": "一人管理なら正規画面から履歴を確認する",
+      "detail": "Google等の正規のセキュリティ画面を開き、身に覚えのないアクセスや接続済みアプリを調べます。不明ならそのサービスの公式サポートへ相談し、招待相手の『確認担当』には秘密を渡しません。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Push Security：GoodGuysの分析",
+      "url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown"
+    }
+  ],
+  "related": [
+    "cloud-account-safety",
+    "incident-response"
+  ]
+}

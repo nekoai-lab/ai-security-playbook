@@ -529,6 +529,51 @@
       "sourceHash": "c56c5a62b7c8efc128eb0e24049686b93e0d91daea463c94d457c310ff6a1edc",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-agent-framework-pypi-2026-11-480.webp": {
+      "path": "update-agent-framework-pypi-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 34637,
+      "sha256": "63e3db4ee5af0bb2736b32aa3d76ff1d2efd8ea03be29e0ffaf55c56313133f3",
+      "sourceHash": "eaed205cd5237357526a9ff8a6d117392bbf4ff50e96ecebf685b51d310b38b0",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-agent-framework-pypi-2026-11-960.webp": {
+      "path": "update-agent-framework-pypi-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 137712,
+      "sha256": "d82de721584cd058ea2f0a320b82009759928aa3c5292e42f055f28f3bf02a5b",
+      "sourceHash": "5f72436b17895da29e54f8598b097315c22dc6a46ad89f7da50a95e947481a7f",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-ai-attacks-authorities-2026-11-480.webp": {
+      "path": "update-ai-attacks-authorities-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 54482,
+      "sha256": "95ffbdbea608981f82bd62bf3a3d3c94d2f8cc75203cc4949870499cbf373de3",
+      "sourceHash": "421799b6a7e55b8dea618041c4f4da920dcc729eeefba2fb43f6079139a59cad",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-ai-attacks-authorities-2026-11-960.webp": {
+      "path": "update-ai-attacks-authorities-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 222062,
+      "sha256": "cf7d863dca5b290dfe5cd01a14661a91918b2f3f52d805ff6e7172a6657a6e6b",
+      "sourceHash": "e527a7e5dc224ab3aa5c6781f41a52873e2f19df78eec1cf421ad4e389481022",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-ai-router-canary-2026-11-960.webp": {
+      "path": "update-ai-router-canary-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 162017,
+      "sha256": "0d4c650825f9d1d45a233493b0fdc223808aecfb8ae80126e77ebd2ee4833639",
+      "sourceHash": "2ea4a56e3bbb7d1549942c1f464613f1c5f66fb2ed30647f3828b585958c86b5",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-artex-crowdstrike-2026-11-480.webp": {
       "path": "update-artex-crowdstrike-2026-11-480.avif",
       "width": 480,
@@ -545,6 +590,24 @@
       "bytes": 205762,
       "sha256": "86103235ba1ff096a66492770b63a94db715333d43050eb049695908dc362c28",
       "sourceHash": "69edfb48978fdcc9fbee1b9333ada4f5799498fcbb896f790b5e8e6808582816",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-azure-apim-2026-11-480.webp": {
+      "path": "update-azure-apim-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 38304,
+      "sha256": "32fdaf1d296ef779224a87d4ffda2fbafbb78717a5c3c715e89a04fd405d365d",
+      "sourceHash": "d96c0360113c2384e04196deb187570dcf980bf20c2cc26c924d48cdab929261",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-azure-apim-2026-11-960.webp": {
+      "path": "update-azure-apim-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 149042,
+      "sha256": "d720e2df400d4078c5eedae6e26afebd6354bc253a68453a54ecd710985235b1",
+      "sourceHash": "7e4a5d7f94d6376d306abea1f0ba333299d1d8bb5e83007b4a9fc7efcc418101",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
     "update-browser-agent-2026-11-480.webp": {
@@ -628,6 +691,24 @@
       "sourceHash": "cff51ace8df31b0af766e6177641865af2eaeaa4532046b6a1d772c5f6b3e4d6",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-coinbase-deepfake-2026-11-480.webp": {
+      "path": "update-coinbase-deepfake-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 49123,
+      "sha256": "323f225147acee8d5b148c8281b143b16ca2b2750932c9d94d17f9de87355f15",
+      "sourceHash": "f4b41d3ab97587d2af32df24365fe5ac174e9a917feabb1b84e6325e024037fb",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-coinbase-deepfake-2026-11-960.webp": {
+      "path": "update-coinbase-deepfake-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 198101,
+      "sha256": "8b9ef558c4a7e1bb4c104b6c2a1f6fa16cabf979935f1b889c76a3d6b78acd84",
+      "sourceHash": "d373c7e4ce0bbe0f3d79b04e74d8a0e1fa7ef5389e074a0b784d18b0668908a1",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-cpguard-2026-11-480.webp": {
       "path": "update-cpguard-2026-11-480.avif",
       "width": 480,
@@ -698,6 +779,24 @@
       "bytes": 150667,
       "sha256": "bc9235e6e5c1f743235a4182d94e7ed84018786c1fc503085d0f03b2158d0425",
       "sourceHash": "5949dc67cfb8f2d596bafc685988b03692fce50975ddb29b68f86b929318c1cf",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-drupal-installer-2026-11-480.webp": {
+      "path": "update-drupal-installer-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 45637,
+      "sha256": "428a64e5fd5dd687bd0a8f8547626111adc4bc732f778d9838c815a66b028046",
+      "sourceHash": "4e673338ba16f1d2712de6a866476898c3ff1a455e95ddd611f7266f6ea38d96",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-drupal-installer-2026-11-960.webp": {
+      "path": "update-drupal-installer-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 174805,
+      "sha256": "e570538feb17dc34c376b1e844f4365b7889173ce351e9ed1eb9a96719a17c5f",
+      "sourceHash": "8bf877fdb27a69042d4ac6e98c3889d64b30bb722ae67d42294a5dec108576aa",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
     "update-emp3r0r-mcp-2026-11-480.webp": {
@@ -790,6 +889,87 @@
       "sourceHash": "121dccac667e0cae1fdac2c3d0af4f360d027a47d530495c9ea479881bc15990",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-glinet-goodcloud-2026-11-480.webp": {
+      "path": "update-glinet-goodcloud-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 38675,
+      "sha256": "3f5d894ff05f2651ba7f0309e72a2fbc7891027f5df5463e193f99db71895bdf",
+      "sourceHash": "19e53c03706a4156e9b43f416185a7a25c77fd3491062f980d989c099267183a",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-glinet-goodcloud-2026-11-960.webp": {
+      "path": "update-glinet-goodcloud-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 148375,
+      "sha256": "b9572eac8eba1fc0139558742dfb867437340486924573d5acb19d81d2d6db80",
+      "sourceHash": "ed0cd1f4fcc3ab24b8dd3e6dca5edb97f4ae871cbd049c40197fbb2411114c88",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-goodguys-interview-2026-11-480.webp": {
+      "path": "update-goodguys-interview-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 52984,
+      "sha256": "2f62a30a1b9ee05e7e5b024b115c98963227fcd856b0b25757a9254107f6c46e",
+      "sourceHash": "a01612e58e9654b2ec4c143f8c1e617110d3ac9c75aaddd7d1b074391c9cd394",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-goodguys-interview-2026-11-960.webp": {
+      "path": "update-goodguys-interview-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 209048,
+      "sha256": "375eac7f5951c438d0f0948e6101f40e667a5f5de628a6291e786c002be0c559",
+      "sourceHash": "469212c7ea66abe92e121e64819b9fcb16221f04c094d5ac3e4c48b3ea2426bb",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-ill-staging-2026-11-960.webp": {
+      "path": "update-ill-staging-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 174132,
+      "sha256": "05a3549e8507b11530ee52769afbfe8de96c421f2fa9bdeb0d2e2768997851a7",
+      "sourceHash": "dc5c8c27c0dc34e44798006b3602804228d3668d9f2f962aa4f903bcb2201a5d",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-inception-vishing-2026-11-480.webp": {
+      "path": "update-inception-vishing-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 41399,
+      "sha256": "7c2cb525a0a04553c0a744ea853ca37e28635a881afdffdf9c704ea1585e8c9d",
+      "sourceHash": "a6c594fc3c65b241414bf7df3be60649e5e73ab101d5570adcd6962b116d67bc",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-inception-vishing-2026-11-960.webp": {
+      "path": "update-inception-vishing-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 169247,
+      "sha256": "23e681aaeb8a5e0fd912cf885d2b93bc1b2f29e334cfd0423d8f16a5b3fcc9c1",
+      "sourceHash": "c5b0528d5daff652c1c4d562919dde0ad3f18f187476ba6bf8ae01ad3a090ce8",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-infratrust-2026-11-480.webp": {
+      "path": "update-infratrust-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 38488,
+      "sha256": "40ff576a6b9236a636d5e5fa34b82a77730629868e5f1c825c1bf9708fe0fc22",
+      "sourceHash": "f85c82f6c264c0400ea6e85e508f3824ddc6863a2cd3d6103c705aeebca6e7fc",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-infratrust-2026-11-960.webp": {
+      "path": "update-infratrust-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 151805,
+      "sha256": "c1adc7a41923d6e1f0141d92b08a72742a49227b469f91a192105cd40357a131",
+      "sourceHash": "61f6f624a524c8254b77417427b918f018a8b91323608578381e644cff550dd1",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-kokoro-model-2026-11-480.webp": {
       "path": "update-kokoro-model-2026-11-480.avif",
       "width": 480,
@@ -806,6 +986,42 @@
       "bytes": 136929,
       "sha256": "22e241919707a67c8ae6932ffd9a2b59eeeaf6b1b00b71de70af1e1c20f332f3",
       "sourceHash": "cad02490f8c0e2876ac7ceb9aab82fdc6c9498dcbde81e9db70ed86d33bb1fe6",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-m365-outage-phishing-2026-11-480.webp": {
+      "path": "update-m365-outage-phishing-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 38756,
+      "sha256": "837f73aea5258fc411426a6f4e387a2f0150554f864a2fbc92178637a181e076",
+      "sourceHash": "04040a86844ea705914c8412e834e3dc12c37a2762f55d271f8c85435c2c0be1",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-m365-outage-phishing-2026-11-960.webp": {
+      "path": "update-m365-outage-phishing-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 154722,
+      "sha256": "e7c3b06db8b1152148b6fd14b9396f90b51eb27037ab9532998df0f8ffc3325a",
+      "sourceHash": "eec6c98f9965709cc4afb12d54f4bd953e295c18cedc8bbb700cf0ea2ed116c3",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-minimatch-glob-2026-11-480.webp": {
+      "path": "update-minimatch-glob-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 44135,
+      "sha256": "e20c6bf99d32ae2588c35fcff32d1794820086d5b6260dd3ddd1f222554ca29a",
+      "sourceHash": "cb66f7ba2af077c0d69b7b3c69b880684eb7c953e8fb02c52151838bc6775668",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-minimatch-glob-2026-11-960.webp": {
+      "path": "update-minimatch-glob-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 170878,
+      "sha256": "8090d23a05a155ca49435db768ef341b7f179561d48190f584de7779b93c27d2",
+      "sourceHash": "bd623122801d318b39584c903832e6fb7081b65bbfaca02e326a330a3a029af3",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
     "update-model-remote-code-2026-11-480.webp": {
@@ -907,6 +1123,24 @@
       "sourceHash": "e22e7da6cf435addbd55182954ed553bc2eb656cc2fb14193a39ccdf3b86bd25",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-nuget-job-assessment-2026-11-480.webp": {
+      "path": "update-nuget-job-assessment-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 37611,
+      "sha256": "77a021ac9b1b1321d618b98bdc8ce10aec5749019cdefb23ecf41d714b0c84e9",
+      "sourceHash": "848ca4e4c3349fd099badb17f09f124dec6b423c406003c98f9c43dfb427aa29",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-nuget-job-assessment-2026-11-960.webp": {
+      "path": "update-nuget-job-assessment-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 154649,
+      "sha256": "ec9671b611c37ead23e5545425eb1ede668303c8984e0f5a12bb50878ef0369f",
+      "sourceHash": "af4459cfe49d679e58b1ae210528042e635f0c25cb70ad6d6f2bb653d9585245",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-optimizely-2026-11-480.webp": {
       "path": "update-optimizely-2026-11-480.avif",
       "width": 480,
@@ -923,6 +1157,24 @@
       "bytes": 155948,
       "sha256": "e0ec5d4c1ee8432212fd64b815485ff988d26ca71a3f16d175a7e375420e1302",
       "sourceHash": "22cf274b6ce42f092a7a7bb1a16aced8adb5b89dcc99dfb33ed90368688fdea7",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-pip-emudhra-2026-11-480.webp": {
+      "path": "update-pip-emudhra-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 53389,
+      "sha256": "bf24eabebfc6b5e043b6bd740959efe96140075b34c2f8d9cb890e2efef41f84",
+      "sourceHash": "20e0ce2f2aa86f2eccc9a0bda2f3dfad907a59e0abe69321aaa3a25d18800a3c",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-pip-emudhra-2026-11-960.webp": {
+      "path": "update-pip-emudhra-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 206040,
+      "sha256": "b0fef5b10f73c3b7900213a79e4327ac5943a6539345e5552f0710b1060cd2a1",
+      "sourceHash": "ad0d8ca65cd014fbb146c543d13860f11df05a81c4b0c0c7a28850abf1e26fe7",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
     "update-python-2026-10-480.webp": {
@@ -961,6 +1213,24 @@
       "sourceHash": "aa19b88f4acf2349743fafd3e158c1d3903500a06068eb59b2381a342ef960b6",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-python-tar-windows-2026-11-480.webp": {
+      "path": "update-python-tar-windows-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 37464,
+      "sha256": "fe1f6c1746600d53260f0fc0b88cc47dbeb7fc6f24b397fbe74791241618bdf5",
+      "sourceHash": "c7ce96dfeccf443f0d818af6d3ef160fea366d306a6ca411988ac73c9a804796",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-python-tar-windows-2026-11-960.webp": {
+      "path": "update-python-tar-windows-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 150454,
+      "sha256": "a474a56972232eb4d2b5ce0d1030d7b235269b08e1639017fadf047dae0e75fa",
+      "sourceHash": "6474846d87401ce0a6079ba828b06a4717e9052e3ec7df9a88bf46f7d2b59fb4",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-qubole-aws-2026-11-480.webp": {
       "path": "update-qubole-aws-2026-11-480.avif",
       "width": 480,
@@ -979,6 +1249,24 @@
       "sourceHash": "54bf8419f011f213a8fd8720138aee886a34b289b6de11278882d418d51ece7e",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-rackspace-spot-2026-11-480.webp": {
+      "path": "update-rackspace-spot-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 38788,
+      "sha256": "d8b88653fcecab6ea6f892a9b728e2f176f38d1ac3dcf36be93563d1713c2cf6",
+      "sourceHash": "e16d3448dc6e81ed2dee230cda5a28271362ae30fbf2d4ac8478365d4cdc3a01",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-rackspace-spot-2026-11-960.webp": {
+      "path": "update-rackspace-spot-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 155629,
+      "sha256": "c96ddbb7f6f3b6c3316f5d1ad3c55c1ce306a766748284d1174e6b7ce4711c1c",
+      "sourceHash": "8db28518087b5fba9f4aab3f1ec5f1812dafe26d845d8779f840d019d1e51560",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-ruby-strutil-2026-11-480.webp": {
       "path": "update-ruby-strutil-2026-11-480.avif",
       "width": 480,
@@ -995,6 +1283,60 @@
       "bytes": 205516,
       "sha256": "f3d4012b01bb5e726c9cafa3f7c292a7759532ccc0472a86811142dff8a5fa2a",
       "sourceHash": "2c721549895e03b9edf84c9cca7dc2c0d2fc0540792c71426440411eeaa8934a",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-ruflo-mcp-bridge-2026-11-480.webp": {
+      "path": "update-ruflo-mcp-bridge-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 48958,
+      "sha256": "44560ad1a0dca96018aee5ffcd4fdd3c7d081b34a2ed7fc1bc95fbdaab53c80f",
+      "sourceHash": "bf2101a0c22a3ddded8e799615d6d1ccc735af5bf826bddd26bdf086a9e6487d",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-ruflo-mcp-bridge-2026-11-960.webp": {
+      "path": "update-ruflo-mcp-bridge-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 194047,
+      "sha256": "ce6b38545294c0984cf34798cd183ec03d96110755bb4a205ec48278f1347d5d",
+      "sourceHash": "cc6472aeacc7208c52ed8e6711b0e424e091ad2fbaf5e80233e465c984e1f9c5",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-shirudo-runtime-shield-2026-11-480.webp": {
+      "path": "update-shirudo-runtime-shield-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 39475,
+      "sha256": "448516f64da56f20372e7d0454845c46524a9a21c3c45bd54a322e5589b79bb2",
+      "sourceHash": "8701b788f67cebcc32af67703658a1c5b207631e8bda9e4ee1980eea28c7b2c3",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-shirudo-runtime-shield-2026-11-960.webp": {
+      "path": "update-shirudo-runtime-shield-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 153760,
+      "sha256": "a76e8e91b0d99c7f38a9fd722187c0bbba07eef67b998eea4ffb6bca53f61c03",
+      "sourceHash": "e30059aafbab7b2450d425c30a6a2cb52106d5d5975751e78ad53cb1163de8a5",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-signal-screen-ai-2026-11-480.webp": {
+      "path": "update-signal-screen-ai-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 40292,
+      "sha256": "a69712c6ddb49e442342ece5a0401279ea75c545955d0aab57c70708f26868c9",
+      "sourceHash": "c79b088bed8ba68dc9d872921ee9bdbce9da6f6064c52f2c100cee6c9ddf99af",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-signal-screen-ai-2026-11-960.webp": {
+      "path": "update-signal-screen-ai-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 163685,
+      "sha256": "7a45394ec324458f0ff70ad56f5326429eb4de3f8f4d16420d977233f3e34f06",
+      "sourceHash": "cef6e23a62c76f4556a407966f99372c004251c01b83773d69d0f8f4ae0aab73",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
     "update-tailworm-2026-10-480.webp": {
@@ -1051,6 +1393,24 @@
       "sourceHash": "dd03c6d01921bd02c4596f15066f2cdc4791b6c7b1d516f4332112bea557c6bb",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-vite-beta-files-2026-11-480.webp": {
+      "path": "update-vite-beta-files-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 51829,
+      "sha256": "09a75f71879549a18b7828c0d33ae67d1ca82d1b360c2fbccaf07644fa0ee734",
+      "sourceHash": "29b9950955f2700d9fd077965f738b8d700ea8f427ef12b2a98f5420497a3d34",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-vite-beta-files-2026-11-960.webp": {
+      "path": "update-vite-beta-files-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 203160,
+      "sha256": "2acffd0472d2531a6abfaabc6ce1e03759cedf03b014e194caed15740295d40a",
+      "sourceHash": "b7b66bbe28c59c002db2716571a284cb06c897cf4c4a06bedcb6f413d872a16a",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-warp-logs-2026-10-480.webp": {
       "path": "update-warp-logs-2026-10-480.avif",
       "width": 480,
@@ -1103,6 +1463,24 @@
       "bytes": 216602,
       "sha256": "9daaa222c3290e1e5976ce9ff38a0e894e839f14fb4f57b4ea5e7a220ff5075d",
       "sourceHash": "d6d6e1081c07c3a56b255cef884c28660f71fee7128792edf50f2deec98d5256",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-wp-connect-backdoor-2026-11-480.webp": {
+      "path": "update-wp-connect-backdoor-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 44854,
+      "sha256": "6816f209aa635540c5804c2e3e1e6c7ca54fe5cf280d89beb1fb641c88f6373b",
+      "sourceHash": "951528b55aac7ec8a0454823d67ba386687732847f578fd9447edf2e426693a5",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-wp-connect-backdoor-2026-11-960.webp": {
+      "path": "update-wp-connect-backdoor-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 175701,
+      "sha256": "303dc12ac619d2f624f91631f17390c8028ce432ea3cccf940285a07aa10aeff",
+      "sourceHash": "764c0284cc21f83833f9cad0140c664e011ea8e08e20de86bab2affc82728af6",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     }
   }

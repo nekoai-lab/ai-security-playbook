@@ -399,3 +399,25 @@ check-introと直後カードの幅・右端が一致するよう40em上限を�
 - FULL検査はChromiumが起動直後に終了し、ローカルプレビュー用ポートの確保も環境に拒否された。全画面・全幅の結果は未取得。
 - 元の挿絵で黒猫の前脚2本・後ろ脚2本・尾1本、主要部の収まり、文字とロゴがないことを確認。実画面の目視・キーボード操作・文字200%は公開前の確認に残る。
 - チェック側（Claude）が別の環境で `design:audit --widths 375,1280`（記事ページ・更新一覧・トップ）を実行：95 passed / 1 failed / error 0。警告1件は1280pxで出典の英題が1行40字超（2026-11-18のClaude Code設定の記事と同じ種類）。375pxの記事ページと960pxのカードを目視し、崩れ・文字・ロゴがないことを確認。キーボード操作・文字200%は未確認。全ルートのFULL検査の結果は取得していない。
+
+## 2026-12-01 backlog publication validation
+
+Validated public artifact SHA `50849f7134ac9c98762e73b65d4656ae16a91636`. Article JSON is unchanged from independently approved editorial content (c7a523b for editor A; 6f97eb6 for editor B including wfx follow-up). Two independent editors cover 22 new articles and three follow-ups. A separate independent CSS code review found no blocking a11y/display issue; the reviewers did not claim independent browser measurement.
+
+Local `npm run check` (0 errors/warnings), `npm run build`, `npm test`, `npm run build:design`, and `npm run check:design-preview` pass. Production build has 107 canonical public pages; authoring guide remains excluded.
+
+FULL `/tmp/playbook-dec01-release-audit`: 107 routes × 320/375/768/1280px = 428 views, 6840 passed, 8 warnings/failed-rule results, **0 errors**, 856 manual-review prompts. No route exclusions or threshold changes. Earlier diagnostic audits overlapped rebuilding and captured transient missing pages; they are not used as release evidence. Final FULL was run with the build frozen.
+
+Remaining warnings, retained without declaring them errors or silently excluding them:
+- _learn_commands @ 375px: style.color-count — 375px: 色 14 種類（上限 12）
+- _learn_commands @ 320px: style.color-count — 320px: 色 14 種類（上限 12）
+- _learn_commands @ 768px: style.color-count — 768px: 色 14 種類（上限 12）
+- _learn_commands @ 1280px: style.color-count — 1280px: 色 15 種類（上限 12）
+- _updates_claude-code-settings-backdoor-2026-11 @ 768px: rhythm.line-length — 768px: 1行 40 字超 1 か所: 42字「Google Threat Intelligen」
+- _updates_claude-code-settings-backdoor-2026-11 @ 1280px: rhythm.line-length — 1280px: 1行 40 字超 1 か所: 57字「Google Threat Intelligen」
+- _updates_monai-label-cairn-2026-11 @ 768px: rhythm.line-length — 768px: 1行 40 字超 1 か所: 42字「CJ Moses（AWS Security Bl」
+- _updates_monai-label-cairn-2026-11 @ 1280px: rhythm.line-length — 1280px: 1行 40 字超 1 か所: 57字「CJ Moses（AWS Security Bl」
+
+Manual review: all 25 affected articles at 320px and 1280px; initial keyboard Tab reaches a real link; no browser errors or broken images. Text-only 200% at 320px passes for all 25. Header/contact sheets and original card compositions were visually inspected. Wide approved sources were fitted without cropping. Cat anatomy, face, palette, full ears/paws and distinct composition were inspected in the card contact sheet; a repeated workbench composition was replaced. New cards all pass 3:2 dimensions and digest uniqueness at 480×320 / 960×640.
+
+Display corrections: wrap technical paths in action spans and long product names in H1; keep Japanese phrases together in comparison cells/eyebrows. No content shortening to game the audit. Individual-source uncertainties remain explicit, including private Rackspace notifications not obtained and CPython stable-branch fixed release versions not established. CI for the final PR head and Pages/production URL verification are required separately before reporting publication.

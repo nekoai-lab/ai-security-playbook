@@ -24,7 +24,7 @@
 .security-update .action-list li{counter-increment:action;position:relative;padding:16px 16px 16px 56px;background:var(--color-paper-light);margin:8px 0;line-height:1.9}
 .security-update .action-list li:before{content:counter(action,decimal-leading-zero);position:absolute;left:16px;top:16px;font-family:var(--font-mono);color:var(--color-orange-ink)}
 .security-update .action-list b,.security-update .action-list span{display:block}
-.security-update .action-list span{font-size:14px;color:var(--color-muted)}
+.security-update .action-list span{font-size:14px;color:var(--color-muted);overflow-wrap:anywhere}
 .security-update .more{margin-top:24px;padding:16px 24px;background:var(--color-orange-soft)}
 .security-update .more summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;list-style:none;font-weight:700;line-height:1.6}
 .security-update .more summary::-webkit-details-marker{display:none}
@@ -135,3 +135,10 @@
 
 .article-wrap--update .security-update--brief .action-list{max-width:36em}
 .security-update--brief .fix-table td:last-child,.security-update--brief #official+ul li{text-wrap:balance}
+
+/* Keep long product names readable under text-only 200% magnification. */
+.article-wrap--update .article-header h1{overflow-wrap:anywhere}
+
+/* Japanese phrases should stay together in long report cells and labels. */
+.article-wrap--update .fix-table td:nth-child(2){text-wrap:pretty;word-break:auto-phrase}
+.article-wrap--update .article-header .eyebrow{word-break:auto-phrase}

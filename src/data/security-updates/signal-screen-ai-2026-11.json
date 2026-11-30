@@ -1,0 +1,49 @@
+{
+  "id": "signal-screen-ai-2026-11",
+  "title": "SignalがOSのAIによる画面取得を抑制。暗号化とは別の保護範囲を確認する",
+  "summary": "SignalはスマートフォンのAI機能から画面の内容を守る設定を拡張しました。相手まで暗号化して届けても、表示後の端末で読まれる経路は別に考えます。",
+  "product": "Signal",
+  "announced": "2026-11-20",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "reviewed": "2026-12-01",
+  "image": "update-signal-screen-ai-2026-11",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "何が起きたか",
+      "detail": "Signalは11月20日、OSに組み込まれたAI機能による画面取得を抑える保護の拡張を発表しました。これは通信の暗号が破られたという発表ではありません。暗号化されたメッセージでも、端末に表示した後の画面へ別の機能がアクセスする問題を扱っています。",
+      "versions": "公式発表・研究報告"
+    }
+  ],
+  "scope": "Signalと端末のAI機能を併用する人向けです。対象と操作はOSで異なり、iPhoneではSignal 8.37とiOS 27以降、AndroidではSignal 8.35.1以降の検出できる機能が対象です。",
+  "limitations": "すべての画面取得や情報の持ち出しを防ぐ保証ではありません。macOSでは同じ保護を実装できず、保存したファイルや別アプリへ共有した内容などの経路も対象外です。",
+  "actions": [
+    {
+      "title": "OSとSignalの版を確認する",
+      "detail": "端末の情報画面とSignalのアプリ情報で版を控えます。更新可否と設定項目を公式サポートの自分のOSの節で確認します。項目が出ないことを『保護済み』とは扱いません。"
+    },
+    {
+      "title": "OSごとの保護設定を確認する",
+      "detail": "iPhoneはSignalのSettings→Privacy→Block Siri AI、AndroidはPrivacy→App security→Screen securityを公式手順と照合します。OSとアプリの対応版も合わせて確認し、秘密の会話を実際にAIへ渡して試す必要はありません。"
+    },
+    {
+      "title": "保護できない経路を残さない",
+      "detail": "仕事の情報ならAIの画面参照やファイル共有の許可を端末管理者と確認します。個人でも設定が分からなければSignalのサポートへOSと版を伝え、画面の会話本文は送らないでください。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Signal公式：画面とAI機能の保護",
+      "url": "https://signal.org/blog/protecting-your-privacy/"
+    },
+    {
+      "title": "Signal公式：Screen securityのOS別手順",
+      "url": "https://support.signal.org/hc/en-us/articles/11338514641306-Screen-security-blocking-Google-Gemini-and-Siri-AI"
+    }
+  ],
+  "related": [
+    "approved-ai-data"
+  ]
+}
