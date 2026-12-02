@@ -763,6 +763,24 @@
       "sourceHash": "5599213305e225a05207d39a6ee9b1241d0d1729d8a7cea5773c960a48cf34e7",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-docker-sandboxes-2026-12-480.webp": {
+      "path": "update-docker-sandboxes-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 52502,
+      "sha256": "d5ed6855841259662ad944fe305272124668349b62a1ed40fc3d5289e90dbdf0",
+      "sourceHash": "d8933f1f8de424cc34af2d0b9890a1fb7ac87b7e6be26f9ed56bf8219559bf7a",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-docker-sandboxes-2026-12-960.webp": {
+      "path": "update-docker-sandboxes-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 223201,
+      "sha256": "24d65495a2ae514034f53e0e57d626636c0e5cb5f924f05ae257d9d23e19f9cf",
+      "sourceHash": "316a2ac108a040414ad1ee679241db783c39ad7176145b5a63da688e2f4c2194",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-dockerhub-secrets-2026-11-480.webp": {
       "path": "update-dockerhub-secrets-2026-11-480.avif",
       "width": 480,
