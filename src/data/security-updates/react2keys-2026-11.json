@@ -1,0 +1,69 @@
+{
+  "id": "react2keys-2026-11",
+  "title": "React2Keysの認証情報窃取。React2Shellを修正し、接続先の鍵も交換する",
+  "summary": "CloudSEKは11月30日、Reactのサーバー側の脆弱性を悪用し、アプリからクラウドやAIサービスの認証情報を集める活動を報告しました。稼働中の版を確認し、未修正のまま公開していた場合は鍵の交換とログ調査を進めます。",
+  "product": "React Server Components・Next.js",
+  "announced": "2026-11-30",
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "reviewed": "2026-12-02",
+  "image": "update-react2keys-2026-11",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "React2Shellの修正",
+      "detail": "CVE-2025-55182は、React Server Components（画面の一部をサーバーで処理する仕組み）にある脆弱性です。未修正の対象環境では、ログインしていない外部の第三者がサーバー上でコードを実行できる可能性があります。React公式の初回修正は下記の版です。後続の修正も含め、利用中の系統で公式が案内する修正版を適用してください。Next.jsの対象と更新先は公式アドバイザリで確認します。",
+      "versions": "Reactの対象パッケージの初回修正は19.0.1、19.1.2、19.2.1"
+    },
+    {
+      "area": "ホストから接続先への影響",
+      "detail": "CloudSEKによると、React2Keysでは公開された新しいドメインを探し、脆弱なアプリの実行環境から環境変数、設定ファイル、クラウドの認証情報、SSH鍵、Kubernetesのトークンなどを収集しました。これらの権限でクラウド、データベース、Gitリポジトリ、シークレット管理サービスにもアクセスしたと報告しています。",
+      "versions": "CloudSEKの11月30日報告"
+    },
+    {
+      "area": "SSHアクセスとAIサービスの利用",
+      "detail": "CloudSEKは、ログインを許可するSSH公開鍵の一覧（authorized_keys）に攻撃者の鍵が追加されたと報告しています。収集した認証情報は約10の生成AI事業者や暗号資産取引所で利用可否を調べられ、盗まれたClaude Codeのログイントークンで被害者の契約を使ってAI推論が行われたとも報告されています。",
+      "versions": "CloudSEKの11月30日報告"
+    }
+  ],
+  "scope": "React Server Componentsを使う公開アプリの開発・運用担当者が対象です。Next.jsではApp Routerを使う対象版を確認します。アプリにServer Actions（画面から呼べるサーバー側の処理）を自分で定義していない場合も、React Server Componentsを使っていれば影響を受ける可能性があります。",
+  "limitations": "CloudSEKの記事の見出し・概要には認証情報5万件超、被害者1万9千超、本文の要約には400超の組織とあります。出典の記事内で数字が揃っておらず、集計単位の対応や重複、全体の被害規模は確認できません。同社が確認済みの侵害指標と明記したのはSSH公開鍵で、付録に検出用のSigmaルールがあります。活動の帰属や各環境での侵害の有無は未確認です。",
+  "actions": [
+    {
+      "title": "稼働中の版を確かめ、修正版を再配備する",
+      "detail": "開発担当は公式案内と本番イメージやデプロイの記録を照合し、対象版を修正します。再配備後は全インスタンスで稼働版を確認し、未修正で公開していた期間を調査担当に共有します。"
+    },
+    {
+      "title": "公開中にホストから読めた認証情報を交換する",
+      "detail": "未修正のまま公開していた場合は、環境変数や設定ファイルにある秘密情報が漏れた前提で、管理担当が信頼できる環境から鍵やトークンを交換します。クラウドの一時権限やシークレット管理へのアクセスも棚卸しし、新しい鍵での動作と旧鍵の失効を確認します。"
+    },
+    {
+      "title": "SSHと接続先の監査ログを調べる",
+      "detail": "運用担当は該当期間のauthorized_keys、cron（予約処理）、SSHログインを確認します。クラウド担当はAWS CloudTrailなどの監査ログでIAMのユーザーや権限、Amazon Bedrockのモデルアクセスに予期しない変更がないかを調べ、AIサービスの利用履歴と請求も照合します。不審な変更があれば記録を保全し、インシデント対応担当へ連絡します。"
+    },
+    {
+      "title": "アプリ単位で読み取れる秘密情報を絞る",
+      "detail": "復旧後はアプリを管理者権限（root）なしで動かし、アプリごとにシークレットとクラウド権限を分けます。別のアプリの鍵や設定を読み取れないことを実行権限と配備設定で確かめます。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CloudSEK TRIADのReact2Keys調査報告",
+      "url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft"
+    },
+    {
+      "title": "React公式のCVE-2025-55182告知",
+      "url": "https://react.dev/blog/2025/12/03/critical-security-vulnerability-in-react-server-components"
+    },
+    {
+      "title": "Next.js公式の影響範囲と修正案内",
+      "url": "https://nextjs.org/blog/CVE-2025-66478"
+    }
+  ],
+  "related": [
+    "dependency-updates",
+    "secret-rotation",
+    "incident-response"
+  ]
+}

@@ -1267,6 +1267,24 @@
       "sourceHash": "8db28518087b5fba9f4aab3f1ec5f1812dafe26d845d8779f840d019d1e51560",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-react2keys-2026-11-480.webp": {
+      "path": "update-react2keys-2026-11-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 38516,
+      "sha256": "4fd5133aa5221aafd50e5d304257ca4a0c4cde2eeb743b76dc1c3ba4cd41762a",
+      "sourceHash": "723eafa4f6f33f1849282be597b200a9fa5c16497473c4fe46208d3224489aaf",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-react2keys-2026-11-960.webp": {
+      "path": "update-react2keys-2026-11-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 134530,
+      "sha256": "6c601cb2e03a5f49e15dd62b2b58d67c343feb04dc9201f90bbdfe4a6cfc319c",
+      "sourceHash": "aafddb7cfef61edd9412384790c0a334fbb55511040bc12d5a3918e27b4c1547",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-ruby-strutil-2026-11-480.webp": {
       "path": "update-ruby-strutil-2026-11-480.avif",
       "width": 480,

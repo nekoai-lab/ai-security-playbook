@@ -386,3 +386,7 @@ Amazonの事例報告とMONAI Labelの公開勧告を参照し、保存先の制
 Text-only 200% at 320px exposed unbroken technical paths in action-list spans on NuGet, Signal, APIM and Optimizely. DOM text ranges exceeded the viewport while their containing spans did not; action-list wrapping resolves NuGet and Signal. APIM and Optimizely also contain long Latin product names in the H1, requiring the same emergency wrapping on update article headings. Preserve content and font size; add wrapping rather than hide overflow. Validate normal and 200% display, all routes/full widths, keyboard, build and regression checks.
 
 The full audit also identified short Japanese final lines in comparison cells, including the existing MONAI article, and the authorities eyebrow. Comparing normal, pretty, and auto-phrase wrapping showed auto-phrase keeps phrase endings together (last lines increase from about two to 8–17 characters). Use phrase-aware wrapping for these prose cells and update eyebrows without changing text, font sizes or audit thresholds. Rebuild and repeat FULL after the final asset build; earlier diagnostic runs overlapped a build and captured transient missing pages and are not release evidence.
+
+## React2Keys 更新情報（2026-12-02）
+
+CloudSEKの公表と公式修正情報を既存の更新記事枠で案内する。更新一覧には、接続された機器群を探検猫が見渡す承認済みの `field-notes-hero` を全景のまま専用配信用画像に変換して使う。割り当ては `DEC01_ART_ASSIGNMENTS.json`、配信寸法と更新カード間の画像の重複は `scripts/security-updates.test.mjs`、表示検査の対象は `review-map.json` に記録する。

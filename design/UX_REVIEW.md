@@ -421,3 +421,10 @@ Remaining warnings, retained without declaring them errors or silently excluding
 Manual review: all 25 affected articles at 320px and 1280px; initial keyboard Tab reaches a real link; no browser errors or broken images. Text-only 200% at 320px passes for all 25. Header/contact sheets and original card compositions were visually inspected. Wide approved sources were fitted without cropping. Cat anatomy, face, palette, full ears/paws and distinct composition were inspected in the card contact sheet; a repeated workbench composition was replaced. New cards all pass 3:2 dimensions and digest uniqueness at 480×320 / 960×640.
 
 Display corrections: wrap technical paths in action spans and long product names in H1; keep Japanese phrases together in comparison cells/eyebrows. No content shortening to game the audit. Individual-source uncertainties remain explicit, including private Rackspace notifications not obtained and CPython stable-branch fixed release versions not established. CI for the final PR head and Pages/production URL verification are required separately before reporting publication.
+
+## 2026-12-02 React2Keys 更新情報
+
+- `npm run check` はエラー・警告・ヒント各0件。通常の `npm run build` と `npm test` はサンドボックスがtsx CLIのIPCソケットを拒否して中断した。同じ処理を `node --import tsx` で実行し、公開108ページのビルドと全111テストが成功した。
+- `npm run design:audit:quick` はChromiumが起動直後にSIGABRTで終了し、測定結果を取得できなかった。ローカルプレビュー用ポートの確保も環境に拒否された。公開前のFULL、実画面の目視、キーボード操作、文字200%は未確認。
+- 承認済みの `field-notes-hero` からトリミングなしで配信用画像を作成した。480pxの配信画像で猫と機器群の全景を確認し、480×320と960×640のAVIF・WebPの寸法を計測した。更新一覧の専用画像と重複検査は成功した。
+- CloudSEK、React、Next.jsの一次資料に照合した。CloudSEK内の集計単位と数字の対応、活動の帰属、各環境での侵害の有無は未確認。独立レビューは公開前に残る。
