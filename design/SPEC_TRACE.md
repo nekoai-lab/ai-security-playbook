@@ -390,3 +390,9 @@ The full audit also identified short Japanese final lines in comparison cells, i
 ## React2Keys 更新情報（2026-12-02）
 
 CloudSEKの公表と公式修正情報を既存の更新記事枠で案内する。更新一覧には、接続された機器群を探検猫が見渡す承認済みの `field-notes-hero` を全景のまま専用配信用画像に変換して使う。割り当ては `DEC01_ART_ASSIGNMENTS.json`、配信寸法と更新カード間の画像の重複は `scripts/security-updates.test.mjs`、表示検査の対象は `review-map.json` に記録する。
+
+## 2026-12-03 source-verified article updates
+
+Use the existing security-update frame for one new Docker Sandboxes article and matched CISA/React2Keys updates. Preserve factual announcement versus publication dates and researcher demonstrations versus observed incidents. New article title and lead state the product, failure and reader action. Public data only; no private environment inventory. No changes to intake, automation, or shared UI.
+
+New card uses canonical GitHub explorer-cat references, low body proportions, paper/sepia/vermilion palette, 3:2 at 480×320 and 960×640. Original, exact prompt and anatomy inspection in illustration-library/dec03-docker-card.json. Paper-strip interaction provides gentle humor; no text, logo, frame or extra limbs. Mandatory full-route/all-width, keyboard/text200/visual and independent editorial review before release.

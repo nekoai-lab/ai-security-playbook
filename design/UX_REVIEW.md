@@ -430,3 +430,25 @@ Display corrections: wrap technical paths in action spans and long product names
 - CloudSEK、React、Next.jsの一次資料に照合した。CloudSEK内の集計単位と数字の対応、活動の帰属、各環境での侵害の有無は未確認。独立レビューは公開前に残る。
 - 追記（同日夕方、Mac miniの実ブラウザ）：FULLの `npm run design:audit` はerror 0（既存のwarning 8件のみ、PR #81 のコメント参照）。記事ページでキーボード操作を確認した。320・375・768・1024・1280・1440pxで、最初のTabは「本文へスキップ」、全てのTab停止にフォーカス表示と名前があり、画面内に入る。320・375pxでは目次の中のリンクは、閉じた目次をEnterで開くと順に止まる。
 - 文字だけ200%は、ルートの文字サイズ200%と、全要素の文字サイズを2倍にする方法の2通りで測った。全要素2倍の1280pxで、表の確認対象の列（折り返しなし）が長い文（39字）のために本文の幅を33px超え、横スクロールが出た。他の記事の確認対象は最長27字で、同じ検査で崩れない。列の文を版番号だけ（「19.0.1 / 19.1.2 / 19.2.1」）にし、対象の3パッケージ（react-server-dom-webpack・parcel・turbopack）と初回修正であることは同じ行の説明に書いた。「React 19.x」と書くと `react` 本体の版と誤読されるとレビューで指摘され、パッケージ名を列に入れると768pxではみ出したため。320・375・768・1024・1280・1440pxの6幅とも横スクロール・文字の切れ0を確認した。CSSは変えていない。
+
+## 2026-12-03 article release validation
+
+Validated artifact SHA `9d8f448379d8aeac594b0c54a8e0faa8dcf6b600`. Article data unchanged from independent editorial review at 4185783 (Docker first approved at e8d1068, summary-only React revision approved at 4185783). Editor A covers Docker; editor B covers CISA/ARTEX and React2Keys. These are completed-manuscript editorial reviews, separate from display and technical QA.
+
+Local check (0 errors/warnings), production build, full regression suite, authoring-guide build and preview validation pass. Production contains 109 canonical pages, guide-only route excluded. No automation, private reports or environment inventory changes.
+
+FULL `/tmp/playbook-dec03-final-audit`: 109 routes × 320/375/768/1280px = 436 views; 6968 passed, 8 warning/failed-rule results, **0 errors**, 872 manual-review prompts. No threshold relaxation or route exclusions. The earlier run was explicitly stopped after a prose edit and is not release evidence. This final run used the frozen build.
+
+Retained warnings:
+- _learn_commands @ 375px: style.color-count — 375px: 色 14 種類（上限 12）
+- _learn_commands @ 320px: style.color-count — 320px: 色 14 種類（上限 12）
+- _learn_commands @ 768px: style.color-count — 768px: 色 14 種類（上限 12）
+- _learn_commands @ 1280px: style.color-count — 1280px: 色 15 種類（上限 12）
+- _updates_claude-code-settings-backdoor-2026-11 @ 768px: rhythm.line-length — 768px: 1行 40 字超 1 か所: 42字「Google Threat Intelligen」
+- _updates_claude-code-settings-backdoor-2026-11 @ 1280px: rhythm.line-length — 1280px: 1行 40 字超 1 か所: 57字「Google Threat Intelligen」
+- _updates_monai-label-cairn-2026-11 @ 768px: rhythm.line-length — 768px: 1行 40 字超 1 か所: 42字「CJ Moses（AWS Security Bl」
+- _updates_monai-label-cairn-2026-11 @ 1280px: rhythm.line-length — 1280px: 1行 40 字超 1 か所: 57字「CJ Moses（AWS Security Bl」
+
+Manual checks: all three affected articles at 320px/1280px, no horizontal overflow or broken images/browser errors; text-only 200% at 320px, keyboard link focus and mobile table-of-contents Enter open/close pass. Header and actions screenshots visually inspected; new card inspected at original and 480×320 against canonical GitHub references, including shoulder/paw continuity and one tail. Exact prompt and original saved in illustration-library/dec03-docker-card.json. Card is a conceptual illustration, not a screenshot or proof of exploitation.
+
+Primary-source limitations are explicit in each article. Exact-head CI and merge-SHA Pages/normal production URLs are required before reporting publication.

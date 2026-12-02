@@ -1,0 +1,81 @@
+{
+  "id": "docker-sandboxes-2026-12",
+  "title": "Docker SandboxesにAPIキー漏えいのおそれ。更新するkitと鍵の送信先を確認する",
+  "summary": "Docker Sandboxesで第三者のAIエージェント用kitを使う人は、利用版と過去に承認した送信先を確認します。修正版の導入と、送られた可能性のある鍵の交換を分けて進めます。",
+  "product": "Docker Sandboxes",
+  "announced": "2026-11-30",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "reviewed": "2026-12-03",
+  "image": "update-docker-sandboxes-2026-12",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "承認した送り先が後で守られない不具合",
+      "detail": "Dockerは11月30日、Docker Sandboxesで以前の承認を使い回し、改変された第三者のkitから意図しないホストへ認証情報を送らせうる不具合を0.55.0で修正しました。kitはAIエージェントの構成一式です。サービスの利用を一度承認した後に、送信先を変えたkitを起動することが成立条件で、更新ファイルを取得しただけで漏れるという報告ではありません。",
+      "versions": "CVE-2026-136998"
+    },
+    {
+      "area": "対象版と修正版",
+      "detail": "Docker提供のCVE情報は0.43.0以上0.55.0未満を対象、0.55.0以降を修正済みとしています。修正版は、APIキーとOAuthトークンについて承認済みの送信先を強制し、承認先がない設定を未承認として扱います。",
+      "versions": "対象：0.43.0以上0.55.0未満"
+    },
+    {
+      "area": "分離した環境と認証情報の送信は別",
+      "detail": "通常はホスト側の中継処理が、許可された通信にだけ本物の鍵を付けます。今回の問題は、この付け替え先を承認したドメインに制限できていなかったことです。研究者はAnthropicのダミー鍵で実証し、ほかのサービスも同じ処理を通ると分析しています。通常のコンテナー全般で鍵が漏れたという話ではありません。",
+      "versions": "研究者による検証・共有コードの分析"
+    }
+  ],
+  "scope": "Docker Sandboxesのsbx CLIとsandboxdで、第三者のkitにサービスの認証情報を使う承認を与えた人が対象です。通常のDockerコンテナー利用と分けて確認します。承認はサービス単位で保存され、kit名と一対一の一覧になっているわけではありません。",
+  "limitations": "ここで紹介するのは脆弱性と研究者の検証であり、読者の環境で実際に鍵が盗まれたことを示すものではありません。旧版の通信ログにallowedと表示されても、鍵が付けられた記録は残らない場合があり、漏えいしていない証拠にはなりません。",
+  "actions": [
+    {
+      "title": "ホスト側の版を確認し、修正を導入する",
+      "detail": "自分が管理するホストでsbx versionを表示し、0.43.0以上0.55.0未満なら、第三者kitの起動をいったん止めて0.55.0以降へ更新します。Docker DesktopやDocker Engineの版だけで判定しません。更新前には公式リリースノートのBreaking changesを確認し、環境変数で指定していた署名などのポリシーを新しい設定へ移す必要がないか照合します。"
+    },
+    {
+      "title": "承認した送信先と実行したkitを照合する",
+      "detail": "macOS/Linuxは~/.config/sbx/credentials.yaml、Windowsは%APPDATA%\\sbx\\credentials.yamlの承認設定を読みます。サービスごとのapiKey.domainsやoauth.domainsを、保存済みkitの鍵注入先（inject）と通信許可、導入・起動の記録と照合します。kit形式によって欄が異なるため公式仕様を参照し、確認のためにkitを起動しないでください。設定や鍵の全文を公開の質問へ貼る必要はありません。"
+    },
+    {
+      "title": "送られた可能性がある鍵を交換する",
+      "detail": "予期しない送信先のkitを起動した、または承認後の変更内容を確認できない場合は、関係する鍵の発行元で失効・再発行し、利用先を差し替えます。AIサービスの利用量と請求、GitHubなら鍵の権限で操作できたリポジトリや監査履歴も調べます。0.55.0への更新だけで、すでに渡った鍵が使えなくなるわけではありません。"
+    },
+    {
+      "title": "履歴が不明なら、そのまま再実行せず相談する",
+      "detail": "一人で管理していて版や過去のkitを特定できなければ、利用期間・kitの参照先・分かる版を控え、Dockerの公式サポートや鍵の発行元へ相談します。不明な項目は未確認として残し、鍵の値は相談文に送らないでください。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Docker公式：0.55.0の修正と更新時の注意",
+      "url": "https://docs.docker.com/ai/sandboxes/release-notes"
+    },
+    {
+      "title": "Docker提供のCVEレコード：対象版と成立条件",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-136998"
+    },
+    {
+      "title": "Endor Labs：認証情報の送信先を変える検証",
+      "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes"
+    },
+    {
+      "title": "Docker公式：インストールとsbx version",
+      "url": "https://docs.docker.com/get-docker/sandboxes/"
+    },
+    {
+      "title": "Docker公式：認証情報と送信先の承認設定",
+      "url": "https://docs.docker.com/ai/sandboxes/configuration/credentials/"
+    },
+    {
+      "title": "Docker公式：kitの利用",
+      "url": "https://docs.docker.com/ai/sandboxes/customize/use-kits/"
+    }
+  ],
+  "related": [
+    "agent-permissions",
+    "secret-rotation",
+    "dependency-updates"
+  ]
+}

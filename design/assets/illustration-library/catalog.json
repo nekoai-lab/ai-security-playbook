@@ -1010,6 +1010,37 @@
       "height": 809,
       "hasAlpha": false,
       "bytes": 3209717
+    },
+    {
+      "id": "update-docker-sandboxes-2026-12",
+      "title": "送り先の紙が猫の鼻をくすぐる配送装置",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-docker-sandboxes-2026-12.png",
+      "preview": "public/images/update-docker-sandboxes-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-docker-sandboxes-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "d8933f1f8de424cc34af2d0b9890a1fb7ac87b7e6be26f9ed56bf8219559bf7a",
+          "bytes": 73632
+        },
+        {
+          "path": "public/images/update-docker-sandboxes-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "316a2ac108a040414ad1ee679241db783c39ad7176145b5a63da688e2f4c2194",
+          "bytes": 314856
+        }
+      ],
+      "usage": "Docker Sandboxes更新カード。承認済みの黒猫の派生場面。新しい顔の正本ではない。",
+      "authorization": "2026-12-03 記事更新・公開の依頼。既存の猫とカード制作ルールを適用。",
+      "sha256": "a8eb912e04e4aa66f9f7b78ab80cc11925cd471add85fd316d057cc5e4f3f50c",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "bytes": 4595855,
+      "record": "design/assets/illustration-library/dec03-docker-card.json"
     }
   ],
   "deliveryManifest": "public/images/avif-delivery.json"
