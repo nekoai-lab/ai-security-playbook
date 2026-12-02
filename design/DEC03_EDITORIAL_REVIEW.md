@@ -17,3 +17,5 @@ Target SHA: e8d1068792e3f63579d725b530e6b2bc4434e6c0. Editor A reviewed Docker a
 ## Card
 
 Built-in image_gen, canonical GitHub cat originals checked and actually viewed. Original, exact prompt and anatomy inspection are recorded in design/assets/illustration-library/dec03-docker-card.json. Source 1536×1024, delivery 480×320 and 960×640 without crop. Original and actual card-size faces/paws/tail/palette inspected. Paper-strip interaction provides humor while preserving feline anatomy. Final display checks and exact-head CI remain separate release gates.
+
+Focused final review: rendered React2Keys header repeated its event description. Summary alone now identifies audience and the decision supported. Editor B confirmed this one-line change at 4185783ccce4442a8eb21d9a855525952aa72e38; ARTEX/CISA is unchanged. Docker JSON remains identical to editor A’s approved e8d1068 version. The first display run was stopped before completion after this prose edit and is not release evidence. All final display checks use the rebuilt, frozen artifact below.
