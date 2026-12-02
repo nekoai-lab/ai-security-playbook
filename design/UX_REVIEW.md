@@ -421,3 +421,12 @@ Remaining warnings, retained without declaring them errors or silently excluding
 Manual review: all 25 affected articles at 320px and 1280px; initial keyboard Tab reaches a real link; no browser errors or broken images. Text-only 200% at 320px passes for all 25. Header/contact sheets and original card compositions were visually inspected. Wide approved sources were fitted without cropping. Cat anatomy, face, palette, full ears/paws and distinct composition were inspected in the card contact sheet; a repeated workbench composition was replaced. New cards all pass 3:2 dimensions and digest uniqueness at 480×320 / 960×640.
 
 Display corrections: wrap technical paths in action spans and long product names in H1; keep Japanese phrases together in comparison cells/eyebrows. No content shortening to game the audit. Individual-source uncertainties remain explicit, including private Rackspace notifications not obtained and CPython stable-branch fixed release versions not established. CI for the final PR head and Pages/production URL verification are required separately before reporting publication.
+
+## 2026-12-02 React2Keys 更新情報
+
+- `npm run check` はエラー・警告・ヒント各0件。通常の `npm run build` と `npm test` はサンドボックスがtsx CLIのIPCソケットを拒否して中断した。同じ処理を `node --import tsx` で実行し、公開108ページのビルドと全111テストが成功した。
+- `npm run design:audit:quick` はChromiumが起動直後にSIGABRTで終了し、測定結果を取得できなかった。ローカルプレビュー用ポートの確保も環境に拒否された。公開前のFULL、実画面の目視、キーボード操作、文字200%は未確認。
+- 承認済みの `field-notes-hero` からトリミングなしで配信用画像を作成した。480pxの配信画像で猫と機器群の全景を確認し、480×320と960×640のAVIF・WebPの寸法を計測した。更新一覧の専用画像と重複検査は成功した。
+- CloudSEK、React、Next.jsの一次資料に照合した。CloudSEK内の集計単位と数字の対応、活動の帰属、各環境での侵害の有無は未確認。独立レビューは公開前に残る。
+- 追記（同日夕方、Mac miniの実ブラウザ）：FULLの `npm run design:audit` はerror 0（既存のwarning 8件のみ、PR #81 のコメント参照）。記事ページでキーボード操作を確認した。320・375・768・1024・1280・1440pxで、最初のTabは「本文へスキップ」、全てのTab停止にフォーカス表示と名前があり、画面内に入る。320・375pxでは目次の中のリンクは、閉じた目次をEnterで開くと順に止まる。
+- 文字だけ200%は、ルートの文字サイズ200%と、全要素の文字サイズを2倍にする方法の2通りで測った。全要素2倍の1280pxで、表の確認対象の列（折り返しなし）が長い文（39字）のために本文の幅を33px超え、横スクロールが出た。他の記事の確認対象は最長27字で、同じ検査で崩れない。列の文を版番号だけ（「19.0.1 / 19.1.2 / 19.2.1」）にし、対象の3パッケージ（react-server-dom-webpack・parcel・turbopack）と初回修正であることは同じ行の説明に書いた。「React 19.x」と書くと `react` 本体の版と誤読されるとレビューで指摘され、パッケージ名を列に入れると768pxではみ出したため。320・375・768・1024・1280・1440pxの6幅とも横スクロール・文字の切れ0を確認した。CSSは変えていない。
