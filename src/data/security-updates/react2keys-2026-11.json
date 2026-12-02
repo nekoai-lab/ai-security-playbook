@@ -1,7 +1,7 @@
 {
   "id": "react2keys-2026-11",
   "title": "React2Keysの認証情報窃取。React2Shellを修正し、接続先の鍵も交換する",
-  "summary": "CloudSEKは11月30日、Reactのサーバー側の脆弱性を悪用し、アプリからクラウドやAIサービスの認証情報を集める活動を報告しました。稼働中の版を確認し、未修正のまま公開していた場合は鍵の交換とログ調査を進めます。",
+  "summary": "React Server ComponentsやNext.jsのApp Routerを使う公開アプリの運用者向けです。稼働中の版と未修正で公開した期間を確かめ、アプリの更新だけでなく、クラウドやAIサービスの鍵の交換・履歴調査まで進めるかを判断します。",
   "product": "React Server Components・Next.js",
   "announced": "2026-11-30",
   "published": "2026-12-02",
