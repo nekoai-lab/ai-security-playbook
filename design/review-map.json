@@ -115,7 +115,8 @@
     "updates/infratrust-2026-11/",
     "updates/wp-connect-backdoor-2026-11/",
     "updates/react2keys-2026-11/",
-    "updates/docker-sandboxes-2026-12/"
+    "updates/docker-sandboxes-2026-12/",
+    "updates/dompurify-safe-for-templates-2026-12/"
   ],
   "representatives": [
     "",

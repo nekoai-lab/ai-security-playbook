@@ -1,0 +1,75 @@
+{
+  "id": "dompurify-safe-for-templates-2026-12",
+  "title": "DOMPurify の SAFE_FOR_TEMPLATES を回避。3.4.18からも更新を",
+  "summary": "DOMPurify のテンプレート向けの保護設定を使う一部の構成に影響します。前の修正版3.4.18にも今回の問題が残り、3.5.0で修正されました。12月5日の確認時点でnpmのlatestは3.5.1です。間接依存も含め、ロックファイルで実際の版を確認してください。",
+  "product": "DOMPurify",
+  "announced": "2026-12-04",
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
+  "reviewed": "2026-12-05",
+  "image": "update-dompurify-safe-for-templates-2026-12",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "今回の修正",
+      "detail": "GHSA-hrxw-jjj6-2g2j（CVE-2026-144292）はHighで、GitHub Advisory DatabaseにCVSSスコアの記載はありません。影響は3.5.0未満です。3.5.0は11月22日に公開され、アドバイザリは12月4日08:56（日本時間）に公開されました。3.4.18でもChromium・Firefox・WebKitで再現したと報告されています。",
+      "versions": "3.5.0"
+    },
+    {
+      "area": "前の修正",
+      "detail": "GHSA-qm7q-q8h9-jg8q（CVE-2026-140391）はModerate（CVSS 6.1）で、影響は3.4.18未満です。修正版の3.4.18は11月14日に公開され、アドバイザリは12月4日03:07（日本時間）に公開されました。どちらの件も修正版の公開がアドバイザリに先行しています。",
+      "versions": "3.4.18"
+    },
+    {
+      "area": "確認時点の最新版",
+      "detail": "12月2日公開の3.5.1が、12月5日の確認時点でnpmのlatestです。更新するときは、その時点のlatestを確認してください。",
+      "versions": "3.5.1"
+    }
+  ],
+  "scope": "対象は、攻撃者が制御できるHTMLをSAFE_FOR_TEMPLATES: trueでsanitize（危険な要素などを取り除く処理）し、その出力をinnerHTMLなどでDOM（ブラウザーが扱うページの構造）に入れ、さらにテンプレートエンジンが式を解釈する構成です。前の件のアドバイザリでは、Vue 3のDOM内テンプレートとAngularJS 1.8.3で確認されています。今回の件では、処理済みの文字列に式の区切りが見えなくても、ブラウザーが再解析すると出力の構造が変わり、後続のテンプレート処理が式を評価し得ます。普通に書かれたテンプレート式は従来どおり取り除かれます。",
+  "limitations": "SAFE_FOR_TEMPLATESを使っていない処理は、この2件の対象外です。依存ライブラリの内部でこの設定を使うか分からない場合は、対象外と判断せず更新してください。バージョン更新以外の公式回避策は確認できていません。",
+  "actions": [
+    {
+      "title": "ロックファイルで実際の版を確認する",
+      "detail": "開発担当は、依存パッケージの解決結果を記録するロックファイルでdompurifyを探します。直接追加していなくても、mermaidなどを経由する場合があります。複数の版があればそれぞれの依存元を確認し、3.4.18が残っていれば今回の修正が入っていないと判断します。"
+    },
+    {
+      "title": "設定と出力先から影響範囲を確認する",
+      "detail": "入力元、SAFE_FOR_TEMPLATESの設定、sanitizeの出力をDOMに入れる箇所、その後にテンプレートとして解釈する箇所をたどります。依存ライブラリの内部設定が分からない場合は未確認として記録し、更新を進めます。対象外と確認できた場合も、版は更新できます。"
+    },
+    {
+      "title": "更新後の解決結果と画面を確認する",
+      "detail": "直接依存ならdompurifyを、間接依存なら必要に応じて依存元も更新します。更新後のロックファイルで対象のdompurifyがすべて3.5.0以上になったことを確かめ、通常の入力で対象画面の表示を確認します。確認した版とロックファイルの差分を配備担当に共有してください。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GitHub Advisory Database — GHSA-hrxw-jjj6-2g2j",
+      "url": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j"
+    },
+    {
+      "title": "DOMPurify公式アドバイザリ — GHSA-hrxw-jjj6-2g2j",
+      "url": "https://github.com/cure53/DOMPurify/security/advisories/GHSA-hrxw-jjj6-2g2j"
+    },
+    {
+      "title": "DOMPurify 3.5.0のリリース",
+      "url": "https://github.com/cure53/DOMPurify/releases/tag/3.5.0"
+    },
+    {
+      "title": "DOMPurifyの修正PR #1744",
+      "url": "https://github.com/cure53/DOMPurify/pull/1744"
+    },
+    {
+      "title": "DOMPurifyの修正コミット",
+      "url": "https://github.com/cure53/DOMPurify/commit/d05b24333a25f6f2e949493749523563f15230e2"
+    },
+    {
+      "title": "GitHub Advisory Database — GHSA-qm7q-q8h9-jg8q",
+      "url": "https://github.com/advisories/GHSA-qm7q-q8h9-jg8q"
+    }
+  ],
+  "related": [
+    "dependency-updates"
+  ]
+}

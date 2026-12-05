@@ -396,3 +396,9 @@ CloudSEKの公表と公式修正情報を既存の更新記事枠で案内する
 Use the existing security-update frame for one new Docker Sandboxes article and matched CISA/React2Keys updates. Preserve factual announcement versus publication dates and researcher demonstrations versus observed incidents. New article title and lead state the product, failure and reader action. Public data only; no private environment inventory. No changes to intake, automation, or shared UI.
 
 New card uses canonical GitHub explorer-cat references, low body proportions, paper/sepia/vermilion palette, 3:2 at 480×320 and 960×640. Original, exact prompt and anatomy inspection in illustration-library/dec03-docker-card.json. Paper-strip interaction provides gentle humor; no text, logo, frame or extra limbs. Mandatory full-route/all-width, keyboard/text200/visual and independent editorial review before release.
+
+## DOMPurify の更新情報（2026-12-05）
+
+既存の更新記事枠で、3.4.18 と 3.5.0 の修正範囲、確認時点の npm latest、間接依存のロックファイル、対象となるテンプレート処理を案内する。更新カードには承認済みの `review-workbench-scene` を割り当て、480×320・960×640 の専用 WebP と AVIF を配信する。割り当ては `DEC01_ART_ASSIGNMENTS.json`、表示検査の対象は `review-map.json` に記録する。寸法と更新カード間の重複は `scripts/security-updates.test.mjs` の検査対象。
+
+更新一覧（`/updates/`）の 320・375px で確認された横はみ出しに対応し、タイトルの設定名の前後に空白を置いて折り返し位置を確保する。記事ページの概要は設定名を日本語で説明する。全要素の文字サイズを2倍にした際の 320px の計測結果と再確認の担当は `UX_REVIEW.md` に記録する。

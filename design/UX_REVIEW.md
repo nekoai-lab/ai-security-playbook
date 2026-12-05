@@ -452,3 +452,10 @@ Retained warnings:
 Manual checks: all three affected articles at 320px/1280px, no horizontal overflow or broken images/browser errors; text-only 200% at 320px, keyboard link focus and mobile table-of-contents Enter open/close pass. Header and actions screenshots visually inspected; new card inspected at original and 480×320 against canonical GitHub references, including shoulder/paw continuity and one tail. Exact prompt and original saved in illustration-library/dec03-docker-card.json. Card is a conceptual illustration, not a screenshot or proof of exploitation.
 
 Primary-source limitations are explicit in each article. Exact-head CI and merge-SHA Pages/normal production URLs are required before reporting publication.
+
+## DOMPurify の更新情報（2026-12-05）
+
+機械検査・表示の確認は Mac mini の Claude が外で行う（結果は PR に）。
+FULL で `/updates/` の 375・320px に横はみ出しを確認。タイトルの冒頭が一つの句として折り返されなかったため、タイトルの文言に区切りを入れた。
+記事ページで全要素の文字サイズを2倍にしたとき、320px で概要が横に39pxはみ出したため、概要の設定名を日本語に言い換えた。修正後の表示は Claude が再確認する。
+- 追記（同日、Mac miniの実ブラウザ・Claude）：直したあとの版で `npm run check` 0件、`npm run build` 110ページ、`npm test` 全111件成功。FULLの `npm run design:audit` はerror 0（warning 8件はすべて既存の記事・ページで、この記事には無い）。記事ページは320・375・1280pxで最初のTabが「本文へスキップ」、ブラウザーのエラー0。文字だけ200%（ルート200%と全要素2倍の2通り）で320・1280pxとも横スクロール0。一覧 `/updates/` は320・375・1280pxで横スクロール0、カードの画像と見出しの折り返しを目視した。

@@ -799,6 +799,24 @@
       "sourceHash": "5949dc67cfb8f2d596bafc685988b03692fce50975ddb29b68f86b929318c1cf",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-dompurify-safe-for-templates-2026-12-480.webp": {
+      "path": "update-dompurify-safe-for-templates-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 45523,
+      "sha256": "1e8b3c81db5e088413d663bbd7f2e84bc65eda261ca97d716afd6597d8d1ffbf",
+      "sourceHash": "8f8e69055c6105c18e446a6eb3612e013a249b5804ed3ff78c518aea416d9145",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-dompurify-safe-for-templates-2026-12-960.webp": {
+      "path": "update-dompurify-safe-for-templates-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 177528,
+      "sha256": "5c77057709f0f66a5e2dbdd137cbc1323fb0c75a9d126192fec50dcb749fccfe",
+      "sourceHash": "12b4686dc0c320fd5326ef88166a4898fedc742eb4fe2fc4616a0ae62ddc9da2",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-drupal-installer-2026-11-480.webp": {
       "path": "update-drupal-installer-2026-11-480.avif",
       "width": 480,
