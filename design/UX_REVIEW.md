@@ -459,3 +459,16 @@ Primary-source limitations are explicit in each article. Exact-head CI and merge
 FULL で `/updates/` の 375・320px に横はみ出しを確認。タイトルの冒頭が一つの句として折り返されなかったため、タイトルの文言に区切りを入れた。
 記事ページで全要素の文字サイズを2倍にしたとき、320px で概要が横に39pxはみ出したため、概要の設定名を日本語に言い換えた。修正後の表示は Claude が再確認する。
 - 追記（同日、Mac miniの実ブラウザ・Claude）：直したあとの版で `npm run check` 0件、`npm run build` 110ページ、`npm test` 全111件成功。FULLの `npm run design:audit` はerror 0（warning 8件はすべて既存の記事・ページで、この記事には無い）。記事ページは320・375・1280pxで最初のTabが「本文へスキップ」、ブラウザーのエラー0。文字だけ200%（ルート200%と全要素2倍の2通り）で320・1280pxとも横スクロール0。一覧 `/updates/` は320・375・1280pxで横スクロール0、カードの画像と見出しの折り返しを目視した。
+
+## ARTEX の続報（2026-12-08）
+
+Codex の sandbox では tsx の IPC と Chromium が使えず、確認は Claude が Mac mini で実施。
+
+- `npm run check` は 0 errors / 0 warnings / 0 hints。
+- `npm run build` は110ページを生成し、Complete。
+- `npm test` は全111件成功（失敗0）。
+- `npm run design:audit` の FULL（320・375・768・1280px）は error 0。この記事の375・1280pxは failed 0。この worktree の `dist` を `127.0.0.1:4397` の `astro preview` で配信し、`DESIGN_PREVIEW_URL` で指定した。4387番ポートでは12月5日の別 worktree の preview が古い記事を返していた。
+- FULL の警告は、既存3ページ（`learn/commands` の色数と、`claude-code-settings-backdoor`・`monai-label-cairn` の英語の出典名の行長）と、この記事の FBI の出典名の行長（`rhythm.line-length`、768pxで42字・1280pxで57字）。FBI の出典名を短い日本語に変更した（再測定の結果は下の追記）。
+- トップの「新着・更新」と `/updates/` に ARTEX 記事の新しい見出しが出ることを、`dist/index.html` と `dist/updates/index.html` で確認した。一覧のサムネイルは既存の ARTEX 専用画像。
+- `og:title` と `og:description` は記事固有。`og:image` は更新情報共通の `ogp/default.png`（1200×630、生成済み）。すべての更新情報で共通の共有カードを使う既存仕様（#69・#80・#81 と同じ）を適用した。記事専用の共有画像は作成していない。
+- 追記（同日、Mac mini の実ブラウザ・Claude）：出典名を直したあとの版で再測定。check 0件、build 110ページ、test 全111件成功、FULL の design:audit は 7032 passed / 8 failed（error 0）。この記事の警告は消え、残る警告は既存3ページのみ。この記事の 320・375・1280px は横スクロール0、最初の Tab が「本文へスキップ」、Tab で届く要素（26〜30）すべてにフォーカスの枠、ブラウザーのエラー0。文字だけ200%（ルート200%と全要素2倍）で横スクロール0。トップも同条件で0。`/updates/` は全要素2倍の 320・375px で横に265・210px はみ出すが、本番（変更前）も同じ値で、最大の原因は既存の DOMPurify のカード（この変更では悪化していない。次に一覧を触るときに直す）。記事ページ 375・1280px のファーストビューを目視し、新しい見出し・更新日 2026-12-08 を確認した。
