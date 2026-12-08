@@ -418,3 +418,15 @@ Publish twelve source-verified incident/advisory articles and update the existin
 Cards: twelve distinct 3:2 scenes using the canonical GitHub explorer-cat body/face, cream paper, sepia ink and vermilion backpack. Original PNG and exact prompts plus individual limb inspection are retained; 480x320 and 960x640 WebP/AVIF deliveries. Trace two forelegs, two hindlegs and one tail at original and card size. No reused generic card, text/logo/border, cropped ears or extra limbs. Full current route/width audit, manual keyboard/text200/visual review and independent editorial review are required before publication.
 
 Update-index text200 correction: the existing DOMPurify identifier can exceed the intrinsic grid width at 320/375px after text-only enlargement. Keep the two-column/mobile one-column layout and copy; allow card-copy min-width:0 and overflow-wrap:anywhere rather than shortening titles or hiding overflow. Verify the whole index at 320/375/1280px with normal and text-only 200%, all filter buttons and representative long-title card. Rerun FULL after rebuilding.
+
+## HashiCorp CIの続報の追記（掲載 12/8、更新 12/9）
+
+| 要件 | 実装・確認先 |
+| --- | --- |
+| 12月8日の公式更新、Aikidoの観測と認証情報の推定、未公表事項を区別する | `src/data/security-updates/hashicorp-ci-2026-12.json` の事案表・確認範囲・出典。発表は12月7日、#85での掲載は12月8日、続報の追記と確認は12月9日 |
+| 版固定・公式配布元・自動更新の一時停止・ログ確認はHashiCorp、リリース経路の照合はAikidoの推奨として示す | 同JSONの読者別の確認項目と関連教材 |
+| 既存の同一事案のURLと専用カードを使う | `design/review-map.json`、`design/assets/illustration-library/dec08-cards.json`、`public/images/avif-delivery.json` に登録済み。480/960のWebPとAVIFを共用 |
+
+検証記録は `design/UX_REVIEW.md`。公開判定には独立レビュー、FULL検査、キーボード・文字200%・目視確認が必要。
+
+証拠（Claude、2026-12-09）：check・build・test 通過、design:audit CUSTOM 375/1280 error 0、FULL 488画面 error 0（既存警告8）、文字200%・キーボード・目視、OGP は共通カードで og:title/description/alt が記事と一致。詳細は `design/UX_REVIEW.md` の同日の節。

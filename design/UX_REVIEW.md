@@ -504,3 +504,20 @@ Cards: main agent inspected 12 original PNGs and all at 480×320 in a contact sh
 Remaining steps: same final HEAD CI, merge-SHA Pages deployment and all 13 normal production URLs/index/cards must succeed before reporting publication.
 
 Independent focused index review at 362dda5 confirms long identifiers wrap at 320/375px text200 and arrow follows the title. PC captures were repeated after explicit img.decode(); both ARTEX and DOMPurify illustrations then displayed correctly and the reviewer resolved that capture hold. All six index views record complete images with positive natural dimensions. Earlier captures before decode are not used to approve PC image display.
+
+## HashiCorp CIの続報の追記（掲載 12/8、更新 12/9）
+
+- `npm run check` は138ファイルでエラー・警告・ヒント各0件。
+- `npm run build` はサンドボックスが `tsx` の通信用ソケットを拒否したため停止。画像最適化は完了し、OGP生成を `node --import tsx` で実行した後、`astro build` で122ページの生成に成功した。
+- 再ビルド後の `npm test` は `tsx` の起動まで成功し、同じソケット制限で停止。更新記事テストを `node --import tsx --test` で実行して11件、後続の日報下書きテストは18件すべて成功した。
+- 独立レビュー、FULL検査、キーボード、文字200%、画面の目視は今回未実施。
+
+### Claude（チェック担当）が worktree の外の環境で回した検証（2026-12-09）
+
+- `npm run check` 0 error / 0 warning / 0 hint、`npm run build` 122ページ、`npm test` 全通過（サンドボックス外。ラッパーなし）。
+- `npm run design:audit`（CUSTOM：記事・新着一覧・トップ × 375/1280）：初回 error 1（トップの新着カードの要約が375pxで最終行2字＝rhythm.orphans）→ 要約の文言を短くして 96 passed / 0 failed。
+- `npm run design:audit`（FULL：122ページ×4幅＝488画面）：7800 passed / error 0 / 警告8件（#85 時点と同じ既存の8件。今回の記事は含まない）。閾値・除外の変更なし。
+- 文字だけ200%（全要素の計算済み文字サイズを2倍。本文 12px→24px）：記事 320/375、新着一覧 375、トップ 375 で横はみ出し0。
+- キーボード：記事・一覧・トップで Tab 順にスキップリンク→ロゴ→ナビ→本文の操作部品へ進み、フォーカス枠が見える（solid 3px／details・button は既定の枠）。
+- 目視：記事の 375/1280、新着一覧 1280（先頭に 2026-12-09・専用カード）、トップの新着（先頭に表示）。
+- 共有カード（OGP）：更新情報は全件が共通カード `ogp/default.png`（1200×630、サイト名と標語のみ）を使う作り。生成を確認し、記事の内容と食い違う文言は無い。og:title・og:description・og:image:alt は今回の題・要約と一致。
