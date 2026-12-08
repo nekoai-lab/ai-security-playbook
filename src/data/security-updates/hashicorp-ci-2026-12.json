@@ -1,51 +1,74 @@
 {
   "id": "hashicorp-ci-2026-12",
-  "title": "HashiCorpがCIの不審活動を調査。製品の更新と配布元を確認する",
-  "summary": "TerraformなどHashiCorp製品を運用する人は、使う版・配布元・自動更新の設定を確認します。公式はリリースへの影響を調査中で、利用者全員の環境が侵害されたという発表ではありません。",
+  "title": "HashiCorpのCI侵害に続報。Aikidoが認証情報の持ち出しを報告",
+  "summary": "HashiCorpは12月5日のCIで悪意ある活動を確認し、12月8日に調査状況を更新しました。認証情報の持ち出しはAikido Securityの報告で、HashiCorpは公式に確認していません。運用担当者は、公式推奨に沿って依存関係の固定、配布元、自動更新の設定を確認できます。",
   "product": "HashiCorp",
   "announced": "2026-12-07",
   "published": "2026-12-08",
-  "updated": "2026-12-08",
-  "reviewed": "2026-12-08",
+  "updated": "2026-12-09",
+  "reviewed": "2026-12-09",
   "image": "update-hashicorp-ci-2026-12",
   "format": "brief",
   "checker": "none",
   "fixes": [
     {
-      "area": "ビルド・署名・配布の認証情報を調査",
-      "detail": "HashiCorpは12月7日のHCSEC-2026-64で、12月5日にCI（変更を自動で検証・ビルドする仕組み）の不審活動を把握したと発表しました。ビルド・署名・配布に関する認証情報への不正アクセスの可能性と、公開リリースへの影響を調べています。",
+      "area": "HashiCorpが公式に確認した範囲",
+      "detail": "HashiCorpは12月7日、米国時間12月5日にCI（コードの変更を自動で検証・ビルドする仕組み）で悪意ある活動があったと公表しました。12月8日の更新では、Signoreの署名鍵が侵害・持ち出しされた証拠や、公開済みのCommunity・Enterpriseリリースが侵害された証拠は見つかっていないと説明しました。他の認証情報は引き続き調査中です。",
       "versions": "HCSEC-2026-64"
     },
     {
-      "area": "調査時点の状態",
-      "detail": "公式は関係する鍵の特定・交換を進め、新しいリリースを制限しています。公開済みのCommunity・Enterpriseリリースが改ざんされた証拠は確認していないと説明していますが、調査は継続中です。",
-      "versions": "12月7日の公式説明"
+      "area": "12月8日の公式更新で公表された検証結果",
+      "detail": "HashiCorpによると、12月4日〜8日の記録に不正なリリース署名が成功した形跡はなく、VaultのCommunity・Enterprise版のバイナリーの完全性確認でも問題は見つかりませんでした。TerraformプロバイダーとVaultのcredential engines（認証情報を発行・管理する機能）を優先して調査を続けています。",
+      "versions": "12月8日の公式更新"
+    },
+    {
+      "area": "Aikidoが観測したボットと公開ログ",
+      "detail": "Aikidoは、hc-github-team-secure-vault-coreとhashibot-webの2アカウントが12リポジトリへブランチをpushし、GitHub ActionsのワークフローやGoのテストに秘密情報を収集する変更が含まれていたと報告しました。収集された値の一部はBase64や16進表記で公開ジョブログに出力され、ログのマスクで伏せられず読める状態でした。",
+      "versions": "12月7日の調査報告"
+    },
+    {
+      "area": "Aikidoが観測した持ち出しの範囲",
+      "detail": "Aikidoは、Vault、Packer、開発者ポータル、TerraformのAWS・Google・Azureプロバイダーの少なくとも6リポジトリから持ち出しを観測しました。持ち出されたとみられるものには、Googleプロバイダーの本番・ステージング用リリース鍵、Signoreのサービス認証情報、Terraform Registryの同期トークン、GitHubトークン、VaultのArtifactory認証情報、開発者ポータルのVercel APIトークンがあります。認証情報の内訳はAikidoの推定です。",
+      "versions": "12月7日の調査報告"
     }
   ],
-  "scope": "製品の運用担当は、実行中の製品と版、いつどの経路から取得したか、CIや配備で自動更新する箇所を整理します。Terraformではロックファイルが依存先を固定しているか確認します。今回のCI側の認証情報と、自分のクラウドアカウントの鍵は同じものではありません。",
-  "limitations": "研究者が報告したGitHub側の活動と、HashiCorpが公式に確認した範囲を混同しません。この記事では公開済みバイナリーの改ざんや、自分の環境の鍵の流出を確認していません。鍵交換完了・調査終了とも扱いません。",
+  "scope": "Terraform・Vault・PackerなどのHashiCorp製品やTerraformプロバイダーを運用・更新する担当者が対象です。自分のリポジトリでGitHub Actionsに秘密情報を渡している管理者も、ボットの書き込み権限からジョブの実行条件、ログの公開範囲までを点検できます。今回調査されているHashiCorpのCI側の認証情報と、利用者自身のクラウドアカウントの鍵は別です。",
+  "limitations": "ボットを操作できるようになった経路や、個々の鍵・トークンの失効と再発行が完了したかは、12月9日の確認時点で公表されていません。Aikidoが持ち出されたとみるSignoreのサービス認証情報と、HashiCorpが調査したSignoreの署名鍵そのものは別です。HashiCorpは利用者全員の環境が侵害されたとは発表していません。",
   "actions": [
     {
-      "title": "版と取得経路を記録する",
-      "detail": "運用担当は配備記録や製品の版表示で稼働版を確認し、公式の配布元やRegistryから取得しているか照合します。Terraformのロックファイルを保ち、意図しない依存先への変更がないか差分を確認します。署名やチェックサムの一致だけで今回の調査が終わったとは判断しません。"
+      "title": "公式推奨に沿って版・配布元・自動更新を確認する",
+      "detail": "HashiCorpは、Terraformの依存関係をロックファイル（.terraform.lock.hcl）で固定し、プロバイダーをTerraform Registryなど公式の配布元から取得するよう推奨しています。運用担当者は配備記録やロックファイルを見て、稼働版と取得元を照合します。HashiCorpは調査と安全性の確認が続く間、Terraform、プロバイダー、その他のHashiCorp製品の自動アップグレードを一時的に避けるよう推奨しています。固定した版と理由を記録し、公式の続報や修正案内が出たら再判断します。無期限に古い版を使う方針にはしません。"
     },
     {
-      "title": "自動更新の扱いを見直す",
-      "detail": "公式案内に沿って、調査・鍵交換中の自動アップグレードを一時的に避けるか運用担当と判断します。固定した版と一時措置の理由を記録し、公式の調査結果や新たな修正案内が出たときに再判断します。無期限に古い版を使う方針にはしません。"
+      "title": "Aikidoの推奨に沿って新しいリリースの経路を確認する",
+      "detail": "Aikidoは、新しいリリースを導入する際、署名の一致に加えて、通常のリリース経路・タグ・変更履歴・告知がそろっているかを確かめるよう勧めています。署名やチェックサムの一致だけで、今回の調査が終わったとは判断しません。"
     },
     {
-      "title": "不審な変更があれば調査する",
-      "detail": "リリース取得・配備・権限変更のログに不審なものがあれば記録を保全し、社内担当やHashiCorpの窓口へ相談します。個人運用で判断できない場合も、製品名・版・取得日時を伝えます。自分の秘密の値を相談文に含めないでください。"
+      "title": "関連ログを確認し、不審な変更の記録を保全する",
+      "detail": "HashiCorpは、公表済みの侵害指標に関連する活動も含め、不審な活動や未承認の操作がないか関連ログを確認するよう推奨しています。リリース取得・配備・権限変更に不審な記録があれば保全し、製品名・版・取得日時を添えて社内担当者やHashiCorpの窓口に相談します。相談文には秘密の値を含めません。"
+    },
+    {
+      "title": "CIの書き込み権限・実行条件・ログ公開範囲を確認する",
+      "detail": "リポジトリの管理者は、書き込めるボットやトークンを棚卸しします。ワークフローの設定と照合し、一時ブランチへのpushやプルリクエストで、秘密情報を使うジョブが実行されるか確認します。不要な書き込み権限や、レビュー前の変更に秘密情報が渡る設定を見直します。CIの担当者は、テストやビルドの出力に秘密情報が含まれないか、出力設定とログの公開範囲を確認します。マスクは変換された値まで隠すとは限りません。出力の疑いがあれば値を転載せず、該当ジョブと時刻を記録して認証情報の管理担当へ連絡します。"
     }
   ],
   "sources": [
     {
-      "title": "HashiCorp公式：HCSEC-2026-64",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+      "title": "HashiCorp公式 HCSEC-2026-64（12月7日公開、12月8日更新）",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844"
+    },
+    {
+      "title": "Aikido Securityの調査報告（12月7日）",
+      "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"
+    },
+    {
+      "title": "BleepingComputerの報道（12月7日）",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
     }
   ],
   "related": [
     "dependency-updates",
+    "github-guards",
     "secret-rotation"
   ]
 }
