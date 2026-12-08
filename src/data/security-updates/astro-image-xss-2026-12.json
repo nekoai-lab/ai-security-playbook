@@ -1,0 +1,50 @@
+{
+  "id": "astro-image-xss-2026-12",
+  "title": "Astroの画像配信URLでスクリプト実行のおそれ。画像の許可設定と修正版を確認する",
+  "summary": "Astroで外部画像を読み込むサイトの開発・運用者は、画像エンドポイントと許可設定を確認します。許可するホスト名を書いていても、URLの種類を制限できていたかが今回の確認点です。",
+  "product": "Astro画像配信",
+  "announced": "2026-12-02",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "reviewed": "2026-12-08",
+  "image": "update-astro-image-xss-2026-12",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "許可ホストを装ったdata URLが通る",
+      "detail": "Astroは12月2日、画像配信用の/_imageで、許可済みホスト名を含むdata URLを受け入れ、攻撃者のSVGをそのサイトの画像として返し得る問題を公表しました。細工したリンクを利用者が開くと、サイトの文脈でスクリプトが実行される反射型XSSにつながります。",
+      "versions": "GHSA-c335-jqf9-8wmc"
+    },
+    {
+      "area": "修正版",
+      "detail": "修正はAstro 7.4.14と@astrojs/internal-helpers 0.13.3です。対象はそれぞれ7.4.13以下と0.13.2以下です。image.domains、またはprotocolを指定しないimage.remotePatternsで外部ホストを許可した、オンデマンド描画の構成が影響します。",
+      "versions": "7.4.14 / 0.13.3"
+    }
+  ],
+  "scope": "開発担当はastro.configとロックファイルを読み、/_imageを使うか、image.domainsやimage.remotePatternsに何を指定したかを確認します。data URLはファイルの場所ではなくデータ自体をURLへ含める形式です。すべてのremotePatternsにhttpsまたはhttpのprotocolを指定する構成は、この報告では対象外とされています。",
+  "limitations": "許可ホストが侵害されたことを前提とする問題ではありません。利用者が細工したリンクを開くことが悪用の条件であり、Astroを使うすべての静的ページが自動で攻撃されるという報告ではありません。",
+  "actions": [
+    {
+      "title": "依存する版を確認して更新する",
+      "detail": "開発担当はAstroとinternal-helpersの解決版をロックファイルで確認し、修正を含む版へ更新・再配備します。検証環境で通常使う外部画像が表示され、意図しないURLの種類を受け入れない設定になったことを確認します。"
+    },
+    {
+      "title": "許可設定をURLの種類まで読む",
+      "detail": "更新までの暫定対応として、公式はimage.domainsなどを、protocol: 'https'を明示したremotePatternsへ置き換える方法を示しています。画像の正規の入手先を確認してから変更し、業務に必要な画像が消えないか検証します。"
+    },
+    {
+      "title": "不明な場合は構成を確認してもらう",
+      "detail": "一人運用で設定が分からなければ、Astroの版・描画方式・外部画像の入手先を開発担当へ伝えます。未確認を対象外とは扱わず、確認のために攻撃リンクを本番で開かないでください。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Astro公式：画像エンドポイントのXSSと修正",
+      "url": "https://github.com/withastro/astro/security/advisories/GHSA-c335-jqf9-8wmc"
+    }
+  ],
+  "related": [
+    "dependency-updates"
+  ]
+}
