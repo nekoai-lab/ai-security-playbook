@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-08",
+  "mode": "built-in image_gen; reference-guided generation",
+  "canonicalSource": "https://github.com/nekoai-lab/tsukineko-brand/tree/main/characters/playbook-explorer",
+  "rows": [
+    {
+      "id": "gskill",
+      "prompt": "Create one landscape 3:2 editorial card illustration, no text or logo or border. Reference 1 maintenance-lookout is exact character/texture/palette baseline; reference 2 API scene confirms face. Same small black feline explorer, natural cat muzzle/triangular ears, short feline limbs and paws, vermilion backpack and rolled mat. Cream paper, very fine near-black sepia engraved lines, only backpack and tiny props vermilion, no large colored sky. Scene about a compromised official software download: alpine supply counter, cat crouches at right, both front paws planted on counter, rear legs naturally behind low body, one curling tail. Cat suspiciously sniffs an enormous sealed parcel where a tiny coiled spring pokes out under its perfectly neat seal; funny discrepancy of tiny suspicious spring and oversized formal parcel. Three-quarter feline face faithful to references, no human anatomy. Exactly TWO front legs and TWO hind legs, one tail, all visible limbs traceable, do not add an extra holding paw. Wide composition, entire ears paws parcel inside frame, no letters/symbolic arrows. Not a literal depiction or safety certification.",
+      "articleId": "gskill-downloads-2026-12",
+      "source": "design/assets/illustration-library/sources/update-gskill-downloads-2026-12.png",
+      "sourceSha256": "4d824b7448e0f9816d3ae53b1161d7c9a754bb103c0b8e0f6ee0afc7a85142bd",
+      "references": [
+        "maintenance-lookout",
+        "api-key-scene",
+        "explorer-cat-expressions-original-style"
+      ],
+      "inspection": {
+        "method": "Self visual review at original and 480x320 contact-sheet size; not user approval",
+        "anatomy": "Two forelegs planted by parcel, both hind paws behind torso, one curling tail; ears and paws inside.",
+        "face": "Compared with canonical low-body explorer and natural feline face; no human hands or face",
+        "palette": "Cream paper, near-sepia engraved ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/tail/main props inside 3:2 frame",
+        "repair": "No raster repair applied"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-gskill-downloads-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "509c4aa705255c3cf230a8940026a3451e58b2053224861694c4455b4bdd5fb9",
+          "bytes": 64770
+        },
+        {
+          "path": "public/images/update-gskill-downloads-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "ef76820938801ffce239e2c9bab361ce5cd73485878b1f8779cf797bc482a480",
+          "bytes": 292104
+        }
+      ]
+    },
+    {
+      "id": "teamcity",
+      "prompt": "Single landscape 3:2 illustration, no text/logos/borders. Exact same BLACK EXPLORER CAT as references: natural feline face, pointed ears, short cat legs and rounded paws, vermilion backpack and rolled mat. Cream paper, fine near-black sepia engraved ink, limited vermilion props, monochrome mountains and room. Reference1 maintenance-lookout is primary face/body/texture baseline, reference2 API scene facial reference. No human hands, face, broad shoulders or clothing. Exactly 2 front legs, 2 hind legs, one tail; anatomically traceable, no duplicated planted paw beside a raised paw. All ears/paws/main props inside frame. Gentle humorous interaction with a physical prop, not smiles, no safety claims. Cat seated on a low stool on LEFT, one front paw carefully touching a giant mechanical doorbell at a mountain workshop gate; OTHER front paw resting on stool, hind paws below on stool. A comically tiny blank admission token hangs from the huge doorbell, cat looks up skeptically. Machine/workshop and distant alpine valley; no workbench or magnifying glass.",
+      "articleId": "teamcity-agents-2026-12",
+      "source": "design/assets/illustration-library/sources/update-teamcity-agents-2026-12.png",
+      "sourceSha256": "dc6976159f7f930e6196a18076729a4261e5d40d413e686fbb0f4d340c21e658",
+      "references": [
+        "maintenance-lookout",
+        "api-key-scene",
+        "explorer-cat-expressions-original-style"
+      ],
+      "inspection": {
+        "method": "Self visual review at original and 480x320 contact-sheet size; not user approval",
+        "anatomy": "One foreleg raised to bell, other planted centrally; near hind paw left and far hind paw tucked right; one tail. No third foreleg.",
+        "face": "Compared with canonical low-body explorer and natural feline face; no human hands or face",
+        "palette": "Cream paper, near-sepia engraved ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/tail/main props inside 3:2 frame",
+        "repair": "No raster repair applied"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-teamcity-agents-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "e19355bb8de04ab42eda1f9305cf239c66a8418bec7b1576f9655372211ef058",
+          "bytes": 68876
+        },
+        {
+          "path": "public/images/update-teamcity-agents-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "1e411c37983ba4284bd03d83cbff34d653c3a956cc38b8f4825f846ac5b0c362",
+          "bytes": 288396
+        }
+      ]
+    },
+    {
+      "id": "hashicorp",
+      "prompt": "Single landscape 3:2 illustration, no text/logos/borders. Exact same BLACK EXPLORER CAT as references: natural feline face, pointed ears, short cat legs and rounded paws, vermilion backpack and rolled mat. Cream paper, fine near-black sepia engraved ink, limited vermilion props, monochrome mountains and room. Reference1 maintenance-lookout is primary face/body/texture baseline, reference2 API scene facial reference. No human hands, face, broad shoulders or clothing. Exactly 2 front legs, 2 hind legs, one tail; anatomically traceable, no duplicated planted paw beside a raised paw. All ears/paws/main props inside frame. Gentle humorous interaction with a physical prop, not smiles, no safety claims. Cat low on RIGHT with BOTH front paws resting on floor of a mountain printshop, head tilted toward a very long tangled string of blank wax seals rolling from a small brass stamp machine. Hind paws naturally behind torso, one tail. The last blank seal has stuck to the cat's backpack strap; subtle humor. Keep feline original face and low build.",
+      "articleId": "hashicorp-ci-2026-12",
+      "source": "design/assets/illustration-library/sources/update-hashicorp-ci-2026-12.png",
+      "sourceSha256": "e85580bce8a8ed29c80fd23246ab22cd25a9ba85d10c532a217b2dbfe4706df3",
+      "references": [
+        "maintenance-lookout",
+        "api-key-scene",
+        "explorer-cat-expressions-original-style"
+      ],
+      "inspection": {
+        "method": "Self visual review at original and 480x320 contact-sheet size; not user approval",
+        "anatomy": "Two forepaws planted before chest, near rear paw right, far rear leg hidden by low body; one tail; seal is attached to strap, not held by another paw.",
+        "face": "Compared with canonical low-body explorer and natural feline face; no human hands or face",
+        "palette": "Cream paper, near-sepia engraved ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/tail/main props inside 3:2 frame",
+        "repair": "No raster repair applied"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-hashicorp-ci-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "6451cb0f1a1acd8b627ce644022ad103e5c23f698973c66213dcb59f572004a8",
+          "bytes": 73560
+        },
+        {
+          "path": "public/images/update-hashicorp-ci-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "5ee46d9438087a9cf72c0d6a5a9b24db7a7cc5f4014f9b654b14940c1c12559e",
+          "bytes": 301178
+        }
+      ]
+    },
+    {
+      "id": "releak",
+      "prompt": "Single landscape 3:2 illustration, no text/logos/borders. Exact same BLACK EXPLORER CAT as references: natural feline face, pointed ears, short cat legs and rounded paws, vermilion backpack and rolled mat. Cream paper, fine near-black sepia engraved ink, limited vermilion props, monochrome mountains and room. Reference1 maintenance-lookout is primary face/body/texture baseline, reference2 API scene facial reference. No human hands, face, broad shoulders or clothing. Exactly 2 front legs, 2 hind legs, one tail; anatomically traceable, no duplicated planted paw beside a raised paw. All ears/paws/main props inside frame. Gentle humorous interaction with a physical prop, not smiles, no safety claims. Cat crouches beside a rustic alpine mail sorter, both front paws flat on shelf, hind legs behind low body, single tail. A long blank envelope ribbon winds out of a mail slot and has softly draped over the cat's nose; cat squints cross-eyed at the paper, no human expression. No letters or symbols. Distinct side-on composition.",
+      "articleId": "releak-copilot-2026-12",
+      "source": "design/assets/illustration-library/sources/update-releak-copilot-2026-12.png",
+      "sourceSha256": "9a3abab21014177a27b716258f8179ca09f08cfcffe7cd37d70562162428c747",
+      "references": [
+        "maintenance-lookout",
+        "api-key-scene",
+        "explorer-cat-expressions-original-style"
+      ],
+      "inspection": {
+        "method": "Self visual review at original and 480x320 contact-sheet size; not user approval",
+        "anatomy": "Two forepaws on shelf, near hind paw to right, far hind leg hidden by low torso, one curling tail.",
+        "face": "Compared with canonical low-body explorer and natural feline face; no human hands or face",
+        "palette": "Cream paper, near-sepia engraved ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/tail/main props inside 3:2 frame",
+        "repair": "No raster repair applied"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-releak-copilot-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "4aac78ee190cb6360cc84e8ff4d75c1eb24e9fedc67c38b2b3b85b0409c5653b",
+          "bytes": 62752
+        },
+        {
+          "path": "public/images/update-releak-copilot-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "5d307b07e45a5051904d46ba99ccd5fcdc4642b992c069bc0292c4f1c5d6dd8d",
+          "bytes": 262732
+        }
+      ]
+    },
+    {
+      "id": "perplexity",
+      "prompt": "Single landscape 3:2 illustration, no text/logos/borders. Exact same BLACK EXPLORER CAT as references: natural feline face, pointed ears, short cat legs and rounded paws, vermilion backpack and rolled mat. Cream paper, fine near-black sepia engraved ink, limited vermilion props, monochrome mountains and room. Reference1 maintenance-lookout is primary face/body/texture baseline, reference2 API scene facial reference. No human hands, face, broad shoulders or clothing. Exactly 2 front legs, 2 hind legs, one tail; anatomically traceable, no duplicated planted paw beside a raised paw. All ears/paws/main props inside frame. Gentle humorous interaction with a physical prop, not smiles, no safety claims. Cat lies low across a mountain balcony floor, both front paws at edge of an open old map case, peering at a tiny key balanced in a huge telescope eyepiece facing the mountains. Humor from telescope finding key at its own tip. Hind legs naturally under back body, single tail across floor. No magnifying glass, no stamps, no workbench.",
+      "articleId": "perplexity-cloud-keys-2026-12",
+      "source": "design/assets/illustration-library/sources/update-perplexity-cloud-keys-2026-12.png",
+      "sourceSha256": "51b54b5ca7c3b4a37e3dabf2440475f53f19762b7fcf7c87f39b4eafa31651e9",
+      "references": [
+        "maintenance-lookout",
+        "api-key-scene",
+        "explorer-cat-expressions-original-style"
+      ],
+      "inspection": {
+        "method": "Self visual review at original and 480x320 contact-sheet size; not user approval",
+        "anatomy": "Two forepaws on case rim, near rear paw under hip, far rear leg hidden by low body, one tail on floor.",
+        "face": "Compared with canonical low-body explorer and natural feline face; no human hands or face",
+        "palette": "Cream paper, near-sepia engraved ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/tail/main props inside 3:2 frame",
+        "repair": "No raster repair applied"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-perplexity-cloud-keys-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "05595a1786d7f792609cd8bb211ac04110f99b310d319f532e24c5bb9da5603d",
+          "bytes": 63674
+        },
+        {
+          "path": "public/images/update-perplexity-cloud-keys-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "93185476fdf0eb838392b91968e5c16d40f01b4bbfb59b24a58987ed74bf8b08",
+          "bytes": 259968
+        }
+      ]
+    },
+    {
+      "id": "cyberstrike",
+      "prompt": "Single landscape 3:2 illustration, no text/logos/borders. Exact same BLACK EXPLORER CAT as references: natural feline face, pointed ears, short cat legs and rounded paws, vermilion backpack and rolled mat. Cream paper, fine near-black sepia engraved ink, limited vermilion props, monochrome mountains and room. Reference1 maintenance-lookout is primary face/body/texture baseline, reference2 API scene facial reference. No human hands, face, broad shoulders or clothing. Exactly 2 front legs, 2 hind legs, one tail; anatomically traceable, no duplicated planted paw beside a raised paw. All ears/paws/main props inside frame. Gentle humorous interaction with a physical prop, not smiles, no safety claims. Cat in side view low on a rocky mountain relay station step at LEFT, both front paws braced on step, two rear legs below low torso (far rear naturally obscured), one tail. Head watches three brass relay boxes in a row on RIGHT joined by an orange cable; a tiny loose bell on cable has startled only its ears. Long distance diagonal composition, minimal props, alpine woods.",
+      "articleId": "cyberstrikeai-linux-2026-12",
+      "source": "design/assets/illustration-library/sources/update-cyberstrikeai-linux-2026-12.png",
+      "sourceSha256": "4a0f5fb7c6e6feeef8e51c2e525cc368d6344a7467148e74b06ac92939cc7d2f",
+      "references": [
+        "maintenance-lookout",
+        "api-key-scene",
+        "explorer-cat-expressions-original-style"
+      ],
+      "inspection": {
+        "method": "Self visual review at original and 480x320 contact-sheet size; not user approval",
+        "anatomy": "Two forepaws on upper step, near hind foot lower step, far hind leg hidden by side-on torso; one tail, no extra foothold.",
+        "face": "Compared with canonical low-body explorer and natural feline face; no human hands or face",
+        "palette": "Cream paper, near-sepia engraved ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/tail/main props inside 3:2 frame",
+        "repair": "No raster repair applied"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-cyberstrikeai-linux-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "93f05ba89c2a33f6bbcc3b7c37bb5ba42ab496ede98d4c9e03d0af85dfdc0232",
+          "bytes": 63102
+        },
+        {
+          "path": "public/images/update-cyberstrikeai-linux-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "49b8754ebbd991be2ad91791963724f9b2062ef1267346fc4a04e2ddb9e9601b",
+          "bytes": 257110
+        }
+      ]
+    },
+    {
+      "id": "astro-actions",
+      "prompt": "Single landscape 3:2 illustration, no text/logos/borders. Exact same BLACK EXPLORER CAT as references: natural feline face, pointed ears, short cat legs and rounded paws, vermilion backpack and rolled mat. Cream paper, fine near-black sepia engraved ink, limited vermilion props, monochrome mountains and room. Reference1 maintenance-lookout is primary face/body/texture baseline, reference2 API scene facial reference. No human hands, face, broad shoulders or clothing. Exactly 2 front legs, 2 hind legs, one tail; anatomically traceable, no duplicated planted paw beside a raised paw. All ears/paws/main props inside frame. Gentle humorous interaction with a physical prop, not smiles, no safety claims. Cat stands on all four paws on a low wooden platform, seen three-quarter front, at a mountain railway ticket gate. Two nearly identical blank brass tokens hang side by side, but one casts a long curly ribbon shadow; cat leans its head between them with skeptical feline eyes. TWO forepaws on platform, hind paws behind; ONE tail. No holding limbs, no letters. Gate fills left half, cat right half.",
+      "articleId": "astro-actions-auth-2026-12",
+      "source": "design/assets/illustration-library/sources/update-astro-actions-auth-2026-12.png",
+      "sourceSha256": "b6f532eb349c405c2ed800a5f59f41e096716c79bfbbe1250f27ccb6caf06974",
+      "references": [
+        "maintenance-lookout",
+        "api-key-scene",
+        "explorer-cat-expressions-original-style"
+      ],
+      "inspection": {
+        "method": "Self visual review at original and 480x320 contact-sheet size; not user approval",
+        "anatomy": "Two forelegs in front and two hind legs behind on platform, one tail. No holding limb.",
+        "face": "Compared with canonical low-body explorer and natural feline face; no human hands or face",
+        "palette": "Cream paper, near-sepia engraved ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/tail/main props inside 3:2 frame",
+        "repair": "No raster repair applied"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-astro-actions-auth-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "3ae02fdf7afa51f3906bd6449fe207eb34dc78d965b8983276debea603b89039",
+          "bytes": 66202
+        },
+        {
+          "path": "public/images/update-astro-actions-auth-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "c980956b8fad071667c3e59b4a50cb41bfce1181d1c8dad7ea007364b3a400dd",
+          "bytes": 284376
+        }
+      ]
+    },
+    {
+      "id": "astro-image",
+      "prompt": "Single landscape 3:2 illustration, no text/logos/borders. Exact same BLACK EXPLORER CAT as references: natural feline face, pointed ears, short cat legs and rounded paws, vermilion backpack and rolled mat. Cream paper, fine near-black sepia engraved ink, limited vermilion props, monochrome mountains and room. Reference1 maintenance-lookout is primary face/body/texture baseline, reference2 API scene facial reference. No human hands, face, broad shoulders or clothing. Exactly 2 front legs, 2 hind legs, one tail; anatomically traceable, no duplicated planted paw beside a raised paw. All ears/paws/main props inside frame. Gentle humorous interaction with a physical prop, not smiles, no safety claims. Cat sits compactly on a mountain cabin windowsill at LEFT, both forepaws resting next to each other on sill, hind paws tucked behind, one tail. On right a vintage picture projector projects a little mountain view on paper, but a curled strip of paper has mischievously emerged from its lens; cat looks at the strip with one ear tilted. Natural cat facial proportions, large paper and ink areas, tiny orange projector knob.",
+      "articleId": "astro-image-xss-2026-12",
+      "source": "design/assets/illustration-library/sources/update-astro-image-xss-2026-12.png",
+      "sourceSha256": "6771cdbe7ee1f6f641000f9ba54c92202b09d496d57db384cee37a300b71841e",
+      "references": [
+        "maintenance-lookout",
+        "api-key-scene",
+        "explorer-cat-expressions-original-style"
+      ],
+      "inspection": {
+        "method": "Self visual review at original and 480x320 contact-sheet size; not user approval",
+        "anatomy": "Two central forelegs end in separate paws; near hind paw left, far hind leg behind seated body; one tail.",
+        "face": "Compared with canonical low-body explorer and natural feline face; no human hands or face",
+        "palette": "Cream paper, near-sepia engraved ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/tail/main props inside 3:2 frame",
+        "repair": "No raster repair applied"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-astro-image-xss-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "72a2d76e9fa32f1b848f3b195746f2dc688e69fb7463da2dba00b30a6eea47e2",
+          "bytes": 60632
+        },
+        {
+          "path": "public/images/update-astro-image-xss-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "e79fd3efe6ea237c226811a271f47abd627e9e23eebc9000748293603a612e14",
+          "bytes": 259292
+        }
+      ]
+    },
+    {
+      "id": "websocket",
+      "prompt": "Single landscape 3:2 illustration, no text/logos/borders. Exact same BLACK EXPLORER CAT as references: natural feline face, pointed ears, short cat legs and rounded paws, vermilion backpack and rolled mat. Cream paper, fine near-black sepia engraved ink, limited vermilion props, monochrome mountains and room. Reference1 maintenance-lookout is primary face/body/texture baseline, reference2 API scene facial reference. No human hands, face, broad shoulders or clothing. Exactly 2 front legs, 2 hind legs, one tail; anatomically traceable, no duplicated planted paw beside a raised paw. All ears/paws/main props inside frame. Gentle humorous interaction with a physical prop, not smiles, no safety claims. A compact cat seated on RIGHT in alpine timber boathouse, both front paws on floor, hind paws tucked behind and one tail. A large spool of thin paper tape on LEFT has unrolled a comically oversized soft paper coil across the room toward its nose; cat studies the tiny spool and huge coil, one ear curious. Different low wide-room view, no stamps no doorbell.",
+      "articleId": "websocket-driver-2026-12",
+      "source": "design/assets/illustration-library/sources/update-websocket-driver-2026-12.png",
+      "sourceSha256": "18233eaac0d216f48285f36569d27c049cb7adb36175210a48db36572acee70f",
+      "references": [
+        "maintenance-lookout",
+        "api-key-scene",
+        "explorer-cat-expressions-original-style"
+      ],
+      "inspection": {
+        "method": "Self visual review at original and 480x320 contact-sheet size; not user approval",
+        "anatomy": "Two straight forelegs to front paws, near hind paw right, far hind paw partly behind the left foreleg; one tail.",
+        "face": "Compared with canonical low-body explorer and natural feline face; no human hands or face",
+        "palette": "Cream paper, near-sepia engraved ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/tail/main props inside 3:2 frame",
+        "repair": "No raster repair applied"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-websocket-driver-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "32adc07a2b07e519e191c8a7abe62f03ed3e0fc12de26e26f8e14685e7b8b7e9",
+          "bytes": 65216
+        },
+        {
+          "path": "public/images/update-websocket-driver-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "551c9e96724b794ce6bef85514c81b22020dcac68cbb52e98fab9fc108e4bd06",
+          "bytes": 281874
+        }
+      ]
+    },
+    {
+      "id": "cross-spawn",
+      "prompt": "Single landscape 3:2 illustration, no text/logos/borders. Exact same BLACK EXPLORER CAT as references: natural feline face, pointed ears, short cat legs and rounded paws, vermilion backpack and rolled mat. Cream paper, fine near-black sepia engraved ink, limited vermilion props, monochrome mountains and room. Reference1 maintenance-lookout is primary face/body/texture baseline, reference2 API scene facial reference. No human hands, face, broad shoulders or clothing. Exactly 2 front legs, 2 hind legs, one tail; anatomically traceable, no duplicated planted paw beside a raised paw. All ears/paws/main props inside frame. Gentle humorous interaction with a physical prop, not smiles, no safety claims. Cat walking low left-to-right along a mountain signpost junction, four anatomically correct short feline legs with near front and near rear planted, far front and rear naturally visible behind, single upright curved tail. A blank wooden direction pointer is absurdly twisted back toward its own post; cat stops with nose nearly touching curl. Alpine path, no human hands, no written words on pointer.",
+      "articleId": "cross-spawn-windows-2026-12",
+      "source": "design/assets/illustration-library/sources/update-cross-spawn-windows-2026-12.png",
+      "sourceSha256": "f11b97e864a473f7d8a29738e766a60ba55b6e39749edf751974fd54ad4d858a",
+      "references": [
+        "maintenance-lookout",
+        "api-key-scene",
+        "explorer-cat-expressions-original-style"
+      ],
+      "inspection": {
+        "method": "Self visual review at original and 480x320 contact-sheet size; not user approval",
+        "anatomy": "Four short walking legs traceable, two under chest and two under hips, one tail.",
+        "face": "Compared with canonical low-body explorer and natural feline face; no human hands or face",
+        "palette": "Cream paper, near-sepia engraved ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/tail/main props inside 3:2 frame",
+        "repair": "No raster repair applied"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-cross-spawn-windows-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "5fb28c54ef71a8ffa83d135bc10f20f7a34a9c3b67fc65500ae605167ade7684",
+          "bytes": 65544
+        },
+        {
+          "path": "public/images/update-cross-spawn-windows-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "6e8b9b4a923196b7bcae053fe29e40037297cf700afcbfe078f59a08ce653b04",
+          "bytes": 265910
+        }
+      ]
+    },
+    {
+      "id": "unzipper",
+      "prompt": "Single landscape 3:2 illustration, no text/logos/borders. Exact same BLACK EXPLORER CAT as references: natural feline face, pointed ears, short cat legs and rounded paws, vermilion backpack and rolled mat. Cream paper, fine near-black sepia engraved ink, limited vermilion props, monochrome mountains and room. Reference1 maintenance-lookout is primary face/body/texture baseline, reference2 API scene facial reference. No human hands, face, broad shoulders or clothing. Exactly 2 front legs, 2 hind legs, one tail; anatomically traceable, no duplicated planted paw beside a raised paw. All ears/paws/main props inside frame. Gentle humorous interaction with a physical prop, not smiles, no safety claims. Cat crouching on LEFT of an alpine archive room, two front paws on low floor, two hind legs under rear body (far leg obscured naturally), one tail. Two adjacent open shallow wooden boxes, one large one narrow; a long blank paper map has spilled from large box and uncoiled neatly into the narrow neighbor. Cat leans head over the low box wall with a quizzical feline look. Warm paper, ink, orange box latch only.",
+      "articleId": "unzipper-extraction-2026-12",
+      "source": "design/assets/illustration-library/sources/update-unzipper-extraction-2026-12.png",
+      "sourceSha256": "9420ae66ceda3ca58caf6830ecbc874f89494a5bb9582cc8939b317f8d4a1341",
+      "references": [
+        "maintenance-lookout",
+        "api-key-scene",
+        "explorer-cat-expressions-original-style"
+      ],
+      "inspection": {
+        "method": "Self visual review at original and 480x320 contact-sheet size; not user approval",
+        "anatomy": "Two forelegs with paws centered, near hind paw left, far hind leg obscured by seated torso, one tail.",
+        "face": "Compared with canonical low-body explorer and natural feline face; no human hands or face",
+        "palette": "Cream paper, near-sepia engraved ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/tail/main props inside 3:2 frame",
+        "repair": "No raster repair applied"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-unzipper-extraction-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "819a962da1c9f7707215444a75ef23d6189f693d6ff9482a5e2ce1341101b30b",
+          "bytes": 68752
+        },
+        {
+          "path": "public/images/update-unzipper-extraction-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "db3665d457ccf6b8d717b01abb324c8378e04ea48431af5bd160edf3bcfbb90c",
+          "bytes": 285364
+        }
+      ]
+    },
+    {
+      "id": "tar",
+      "prompt": "Single landscape 3:2 illustration, no text/logos/borders. Exact same BLACK EXPLORER CAT as references: natural feline face, pointed ears, short cat legs and rounded paws, vermilion backpack and rolled mat. Cream paper, fine near-black sepia engraved ink, limited vermilion props, monochrome mountains and room. Reference1 maintenance-lookout is primary face/body/texture baseline, reference2 API scene facial reference. No human hands, face, broad shoulders or clothing. Exactly 2 front legs, 2 hind legs, one tail; anatomically traceable, no duplicated planted paw beside a raised paw. All ears/paws/main props inside frame. Gentle humorous interaction with a physical prop, not smiles, no safety claims. Cat seated compactly on RIGHT of an alpine packing room floor, both forepaws planted in front, two hind legs tucked behind, one tail. Tiny open traveling trunk at LEFT releases a tremendously tall springlike accordion folded paper strip almost as tall as ceiling. Cat tilts its natural feline head up following folds; humorous scale, not danger or fear. Vertical strip stays within wide landscape3:2 frame, all paws and ears fully inside, no letters.",
+      "articleId": "node-tar-linkpath-2026-12",
+      "source": "design/assets/illustration-library/sources/update-node-tar-linkpath-2026-12.png",
+      "sourceSha256": "9ef18e6a54e537df04f412ce2fca8174204eaa816446da99e66c4fec7bb810f6",
+      "references": [
+        "maintenance-lookout",
+        "api-key-scene",
+        "explorer-cat-expressions-original-style"
+      ],
+      "inspection": {
+        "method": "Self visual review at original and 480x320 contact-sheet size; not user approval",
+        "anatomy": "Two forelegs planted together, near hind paw right, far hind leg hidden by seated body, one tail.",
+        "face": "Compared with canonical low-body explorer and natural feline face; no human hands or face",
+        "palette": "Cream paper, near-sepia engraved ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/tail/main props inside 3:2 frame",
+        "repair": "No raster repair applied"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-node-tar-linkpath-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "fdd8c19d697f225a24e315e6d4c0e98242ea1a99cbac8aa7d1b612b26d3e3b0c",
+          "bytes": 70906
+        },
+        {
+          "path": "public/images/update-node-tar-linkpath-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "bd6d69dffe30f5a1e188063f0f8ad3057f176705af834bb1d0abe7f2ec551b3b",
+          "bytes": 297298
+        }
+      ]
+    }
+  ]
+}

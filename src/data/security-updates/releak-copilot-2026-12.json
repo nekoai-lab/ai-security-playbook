@@ -49,7 +49,6 @@
     }
   ],
   "related": [
-    "prompt-injection",
     "agent-permissions"
   ]
 }

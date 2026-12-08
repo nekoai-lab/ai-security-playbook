@@ -592,6 +592,42 @@
       "sourceHash": "69edfb48978fdcc9fbee1b9333ada4f5799498fcbb896f790b5e8e6808582816",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-astro-actions-auth-2026-12-480.webp": {
+      "path": "update-astro-actions-auth-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 49455,
+      "sha256": "b0ec02f3576ff71db484199574276aa19d8fc96a78b2e2ed108873a9e40143f3",
+      "sourceHash": "3ae02fdf7afa51f3906bd6449fe207eb34dc78d965b8983276debea603b89039",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-astro-actions-auth-2026-12-960.webp": {
+      "path": "update-astro-actions-auth-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 211006,
+      "sha256": "8a3d01a8c196cae2f2ce8222f607f06de9458932b2841962d98cc9833503b24f",
+      "sourceHash": "c980956b8fad071667c3e59b4a50cb41bfce1181d1c8dad7ea007364b3a400dd",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-astro-image-xss-2026-12-480.webp": {
+      "path": "update-astro-image-xss-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 45285,
+      "sha256": "9dfd88b666e3461c909da85d53974a461ab06252683e217740c72d635e31bfe4",
+      "sourceHash": "72a2d76e9fa32f1b848f3b195746f2dc688e69fb7463da2dba00b30a6eea47e2",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-astro-image-xss-2026-12-960.webp": {
+      "path": "update-astro-image-xss-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 193346,
+      "sha256": "cebe4f4a1950524ed2326d2bce468409b11616c59d3ec2a56bf5989ee6dc82be",
+      "sourceHash": "e79fd3efe6ea237c226811a271f47abd627e9e23eebc9000748293603a612e14",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-azure-apim-2026-11-480.webp": {
       "path": "update-azure-apim-2026-11-480.avif",
       "width": 480,
@@ -727,6 +763,24 @@
       "sourceHash": "b210b0cc7c665bf67010837f2c2d99ddca04de514c622f1ca495d26320c144a6",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-cross-spawn-windows-2026-12-480.webp": {
+      "path": "update-cross-spawn-windows-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 54034,
+      "sha256": "1a766fe04f2eaaf8c8dcada2108b3acae5d656f92e7e77230e93b8a5325e1ba9",
+      "sourceHash": "5fb28c54ef71a8ffa83d135bc10f20f7a34a9c3b67fc65500ae605167ade7684",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-cross-spawn-windows-2026-12-960.webp": {
+      "path": "update-cross-spawn-windows-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 217685,
+      "sha256": "f47e87dfe9226fbad5596eb636c41b42bbb39966f17a0bc2bcbe486cbf84a23f",
+      "sourceHash": "6e8b9b4a923196b7bcae053fe29e40037297cf700afcbfe078f59a08ce653b04",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-cursor-extension-2026-10-480.webp": {
       "path": "update-cursor-extension-2026-10-480.avif",
       "width": 480,
@@ -761,6 +815,24 @@
       "bytes": 223917,
       "sha256": "38a874d138be3f6bff561a388461a6d23f8ed3efc60110a8ca15f37e949d1805",
       "sourceHash": "5599213305e225a05207d39a6ee9b1241d0d1729d8a7cea5773c960a48cf34e7",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-cyberstrikeai-linux-2026-12-480.webp": {
+      "path": "update-cyberstrikeai-linux-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 51177,
+      "sha256": "01e6cda416919963f7a8344ef05c207c359b1467e43ae5078b991e0ca2b3b226",
+      "sourceHash": "93f05ba89c2a33f6bbcc3b7c37bb5ba42ab496ede98d4c9e03d0af85dfdc0232",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-cyberstrikeai-linux-2026-12-960.webp": {
+      "path": "update-cyberstrikeai-linux-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 210929,
+      "sha256": "794d8984ac064e739e3c81a2f917c1d385bb77824c81a1390373b3684696524b",
+      "sourceHash": "49b8754ebbd991be2ad91791963724f9b2062ef1267346fc4a04e2ddb9e9601b",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
     "update-docker-sandboxes-2026-12-480.webp": {
@@ -961,6 +1033,42 @@
       "sourceHash": "469212c7ea66abe92e121e64819b9fcb16221f04c094d5ac3e4c48b3ea2426bb",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-gskill-downloads-2026-12-480.webp": {
+      "path": "update-gskill-downloads-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 48932,
+      "sha256": "7613ae95294e3fb4bc216da6801f496079cb81ca322f9f7563cd991965287688",
+      "sourceHash": "509c4aa705255c3cf230a8940026a3451e58b2053224861694c4455b4bdd5fb9",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-gskill-downloads-2026-12-960.webp": {
+      "path": "update-gskill-downloads-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 215241,
+      "sha256": "5531280d4f1e641cfa290ace0bc6c9314690c7333abc9a2e41c63526eeee4a5b",
+      "sourceHash": "ef76820938801ffce239e2c9bab361ce5cd73485878b1f8779cf797bc482a480",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-hashicorp-ci-2026-12-480.webp": {
+      "path": "update-hashicorp-ci-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 56424,
+      "sha256": "43a64355cdf2b8db13fa87c2cd5e550b1f7457cd9bbc161708169bbb9a01938c",
+      "sourceHash": "6451cb0f1a1acd8b627ce644022ad103e5c23f698973c66213dcb59f572004a8",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-hashicorp-ci-2026-12-960.webp": {
+      "path": "update-hashicorp-ci-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 230400,
+      "sha256": "0d6a41764bc177d4e8ed44237ba0735e31f5c8be00a82f3a9933d4486cfbb3e9",
+      "sourceHash": "5ee46d9438087a9cf72c0d6a5a9b24db7a7cc5f4014f9b654b14940c1c12559e",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-ill-staging-2026-11-960.webp": {
       "path": "update-ill-staging-2026-11-960.avif",
       "width": 960,
@@ -1105,6 +1213,24 @@
       "sourceHash": "28b9955b93467d92a1ca1e4342098dccfa4b8ef049a30d37e2a9dd41db2e3a5e",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-node-tar-linkpath-2026-12-480.webp": {
+      "path": "update-node-tar-linkpath-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 52931,
+      "sha256": "6ededd6bb2b5eef68b0eeadc9f6deab8d4a122cc6bc54cad447dbacd980621f9",
+      "sourceHash": "fdd8c19d697f225a24e315e6d4c0e98242ea1a99cbac8aa7d1b612b26d3e3b0c",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-node-tar-linkpath-2026-12-960.webp": {
+      "path": "update-node-tar-linkpath-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 229103,
+      "sha256": "eb4ee77521970972763e65c6f1a1bc6ac931cfe86abd9db7fdcc154455c56ee0",
+      "sourceHash": "bd6d69dffe30f5a1e188063f0f8ad3057f176705af834bb1d0abe7f2ec551b3b",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-nodejs-2026-11-480.webp": {
       "path": "update-nodejs-2026-11-480.avif",
       "width": 480,
@@ -1193,6 +1319,24 @@
       "bytes": 155948,
       "sha256": "e0ec5d4c1ee8432212fd64b815485ff988d26ca71a3f16d175a7e375420e1302",
       "sourceHash": "22cf274b6ce42f092a7a7bb1a16aced8adb5b89dcc99dfb33ed90368688fdea7",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-perplexity-cloud-keys-2026-12-480.webp": {
+      "path": "update-perplexity-cloud-keys-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 48559,
+      "sha256": "a467e920a59910516beee84e56346145c7cdfe08768164b3544c92aefae1e770",
+      "sourceHash": "05595a1786d7f792609cd8bb211ac04110f99b310d319f532e24c5bb9da5603d",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-perplexity-cloud-keys-2026-12-960.webp": {
+      "path": "update-perplexity-cloud-keys-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 198762,
+      "sha256": "ca93f5780f12a57957ff2011c9e850b6842e4f6e78396938436a9b1523475fdc",
+      "sourceHash": "93185476fdf0eb838392b91968e5c16d40f01b4bbfb59b24a58987ed74bf8b08",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
     "update-pip-emudhra-2026-11-480.webp": {
@@ -1321,6 +1465,24 @@
       "sourceHash": "aafddb7cfef61edd9412384790c0a334fbb55511040bc12d5a3918e27b4c1547",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-releak-copilot-2026-12-480.webp": {
+      "path": "update-releak-copilot-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 46533,
+      "sha256": "c1eb00d7f2a38e76f38a6e2a2fe6eb18c17e1dfcf924e945930d87ad31a3f438",
+      "sourceHash": "4aac78ee190cb6360cc84e8ff4d75c1eb24e9fedc67c38b2b3b85b0409c5653b",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-releak-copilot-2026-12-960.webp": {
+      "path": "update-releak-copilot-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 197301,
+      "sha256": "acf36ae9ffb5ef3bb2b67510b71162af97945c9ce80908f149d2c97919ce59dd",
+      "sourceHash": "5d307b07e45a5051904d46ba99ccd5fcdc4642b992c069bc0292c4f1c5d6dd8d",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-ruby-strutil-2026-11-480.webp": {
       "path": "update-ruby-strutil-2026-11-480.avif",
       "width": 480,
@@ -1411,6 +1573,24 @@
       "sourceHash": "301906216b3e03e904fc7f192db1b4aea313df40dbf50be46567e9f668076484",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-teamcity-agents-2026-12-480.webp": {
+      "path": "update-teamcity-agents-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 52873,
+      "sha256": "538f58d24aa1ed25c8aef8ad273a537bdad5dd1f46d4952fcaaf6c1e0ccc78eb",
+      "sourceHash": "e19355bb8de04ab42eda1f9305cf239c66a8418bec7b1576f9655372211ef058",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-teamcity-agents-2026-12-960.webp": {
+      "path": "update-teamcity-agents-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 225365,
+      "sha256": "1797d6c00689472392d2c3f34f2a876cdd1fa6cc333e27a2b859e1b72c972210",
+      "sourceHash": "1e411c37983ba4284bd03d83cbff34d653c3a956cc38b8f4825f846ac5b0c362",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-truffle-secrets-2026-11-480.webp": {
       "path": "update-truffle-secrets-2026-11-480.avif",
       "width": 480,
@@ -1447,6 +1627,24 @@
       "sourceHash": "dd03c6d01921bd02c4596f15066f2cdc4791b6c7b1d516f4332112bea557c6bb",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-unzipper-extraction-2026-12-480.webp": {
+      "path": "update-unzipper-extraction-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 50995,
+      "sha256": "a151dafad90ff8e6b6a9bf583db81c5a9cfe2823ce839b0d7526e521b80d012d",
+      "sourceHash": "819a962da1c9f7707215444a75ef23d6189f693d6ff9482a5e2ce1341101b30b",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-unzipper-extraction-2026-12-960.webp": {
+      "path": "update-unzipper-extraction-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 211992,
+      "sha256": "1ac7c6403f3c6d2b7b30b4d7d60ffc1cb1afb1efeee43e07fd2a03a5ea56da67",
+      "sourceHash": "db3665d457ccf6b8d717b01abb324c8378e04ea48431af5bd160edf3bcfbb90c",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-vite-beta-files-2026-11-480.webp": {
       "path": "update-vite-beta-files-2026-11-480.avif",
       "width": 480,
@@ -1481,6 +1679,24 @@
       "bytes": 221550,
       "sha256": "9f31da8d36b3154d770b31046f8b8d965ab53f72fac5c333606006ecb2c32954",
       "sourceHash": "174249eecf91898309ac99a8ca6e6a581bc2a3fae39203239c5cba89477b3367",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-websocket-driver-2026-12-480.webp": {
+      "path": "update-websocket-driver-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 46888,
+      "sha256": "47360b1876ccb22b59fc90a359ce4fc48acc46334cf2424ef7b8c35d7562c70f",
+      "sourceHash": "32adc07a2b07e519e191c8a7abe62f03ed3e0fc12de26e26f8e14685e7b8b7e9",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-websocket-driver-2026-12-960.webp": {
+      "path": "update-websocket-driver-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 204095,
+      "sha256": "fd9b5e2099519f219f63aae265d4f30c16f090b2db7f8c36af0e5058a035ab00",
+      "sourceHash": "551c9e96724b794ce6bef85514c81b22020dcac68cbb52e98fab9fc108e4bd06",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
     "update-wfx-github-2026-11-480.webp": {
