@@ -46,6 +46,10 @@
     {
       "title": "公式の境界確認の修正コミット",
       "url": "https://github.com/ZJONSSON/node-unzipper/commit/dd164d828787396d3b657ec08291dac885c11c87"
+    },
+    {
+      "title": "npm公式レジストリ：公開版と実行要件",
+      "url": "https://registry.npmjs.org/unzipper"
     }
   ],
   "related": [

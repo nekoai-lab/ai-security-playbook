@@ -50,6 +50,10 @@
     {
       "title": "公式：8.0.0のリリース",
       "url": "https://github.com/isaacs/node-tar/releases/tag/v8.0.0"
+    },
+    {
+      "title": "npm公式レジストリ：公開版と実行要件",
+      "url": "https://registry.npmjs.org/tar"
     }
   ],
   "related": [

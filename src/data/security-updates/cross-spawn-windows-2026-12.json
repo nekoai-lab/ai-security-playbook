@@ -50,6 +50,10 @@
     {
       "title": "公式：命令名の形式による修正回避",
       "url": "https://github.com/moxystudio/node-cross-spawn/security/advisories/GHSA-w3gc-668g-rf8f"
+    },
+    {
+      "title": "npm公式レジストリ：公開版と実行要件",
+      "url": "https://registry.npmjs.org/cross-spawn"
     }
   ],
   "related": [

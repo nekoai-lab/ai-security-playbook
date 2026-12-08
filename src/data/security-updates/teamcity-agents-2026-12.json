@@ -46,6 +46,10 @@
     {
       "title": "JetBrains公式：対象版・修正と調査手順",
       "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/"
+    },
+    {
+      "title": "watchTowr：悪用試行の観測",
+      "url": "https://www.linkedin.com/posts/as-we-speak-the-watchtowr-team-is-rapidly-share-7534358646856630272-L7Xc/"
     }
   ],
   "related": [
