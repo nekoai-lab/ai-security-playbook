@@ -1041,6 +1041,366 @@
       "hasAlpha": false,
       "bytes": 4595855,
       "record": "design/assets/illustration-library/dec03-docker-card.json"
+    },
+    {
+      "id": "update-gskill-downloads-2026-12",
+      "title": "gskill-downloads editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-gskill-downloads-2026-12.png",
+      "preview": "public/images/update-gskill-downloads-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-gskill-downloads-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "509c4aa705255c3cf230a8940026a3451e58b2053224861694c4455b4bdd5fb9",
+          "bytes": 64770
+        },
+        {
+          "path": "public/images/update-gskill-downloads-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "ef76820938801ffce239e2c9bab361ce5cd73485878b1f8779cf797bc482a480",
+          "bytes": 292104
+        }
+      ],
+      "sha256": "4d824b7448e0f9816d3ae53b1161d7c9a754bb103c0b8e0f6ee0afc7a85142bd",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "bytes": 4691231,
+      "record": "design/assets/illustration-library/dec08-cards.json",
+      "authorization": "2026-12-08 direct request to publish pending articles; canonical character and card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-teamcity-agents-2026-12",
+      "title": "teamcity-agents editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-teamcity-agents-2026-12.png",
+      "preview": "public/images/update-teamcity-agents-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-teamcity-agents-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "e19355bb8de04ab42eda1f9305cf239c66a8418bec7b1576f9655372211ef058",
+          "bytes": 68876
+        },
+        {
+          "path": "public/images/update-teamcity-agents-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "1e411c37983ba4284bd03d83cbff34d653c3a956cc38b8f4825f846ac5b0c362",
+          "bytes": 288396
+        }
+      ],
+      "sha256": "dc6976159f7f930e6196a18076729a4261e5d40d413e686fbb0f4d340c21e658",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "bytes": 4602743,
+      "record": "design/assets/illustration-library/dec08-cards.json",
+      "authorization": "2026-12-08 direct request to publish pending articles; canonical character and card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-hashicorp-ci-2026-12",
+      "title": "hashicorp-ci editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-hashicorp-ci-2026-12.png",
+      "preview": "public/images/update-hashicorp-ci-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-hashicorp-ci-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "6451cb0f1a1acd8b627ce644022ad103e5c23f698973c66213dcb59f572004a8",
+          "bytes": 73560
+        },
+        {
+          "path": "public/images/update-hashicorp-ci-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "5ee46d9438087a9cf72c0d6a5a9b24db7a7cc5f4014f9b654b14940c1c12559e",
+          "bytes": 301178
+        }
+      ],
+      "sha256": "e85580bce8a8ed29c80fd23246ab22cd25a9ba85d10c532a217b2dbfe4706df3",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "bytes": 4519925,
+      "record": "design/assets/illustration-library/dec08-cards.json",
+      "authorization": "2026-12-08 direct request to publish pending articles; canonical character and card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-releak-copilot-2026-12",
+      "title": "releak-copilot editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-releak-copilot-2026-12.png",
+      "preview": "public/images/update-releak-copilot-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-releak-copilot-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "4aac78ee190cb6360cc84e8ff4d75c1eb24e9fedc67c38b2b3b85b0409c5653b",
+          "bytes": 62752
+        },
+        {
+          "path": "public/images/update-releak-copilot-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "5d307b07e45a5051904d46ba99ccd5fcdc4642b992c069bc0292c4f1c5d6dd8d",
+          "bytes": 262732
+        }
+      ],
+      "sha256": "9a3abab21014177a27b716258f8179ca09f08cfcffe7cd37d70562162428c747",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "bytes": 4350452,
+      "record": "design/assets/illustration-library/dec08-cards.json",
+      "authorization": "2026-12-08 direct request to publish pending articles; canonical character and card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-perplexity-cloud-keys-2026-12",
+      "title": "perplexity-cloud-keys editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-perplexity-cloud-keys-2026-12.png",
+      "preview": "public/images/update-perplexity-cloud-keys-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-perplexity-cloud-keys-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "05595a1786d7f792609cd8bb211ac04110f99b310d319f532e24c5bb9da5603d",
+          "bytes": 63674
+        },
+        {
+          "path": "public/images/update-perplexity-cloud-keys-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "93185476fdf0eb838392b91968e5c16d40f01b4bbfb59b24a58987ed74bf8b08",
+          "bytes": 259968
+        }
+      ],
+      "sha256": "51b54b5ca7c3b4a37e3dabf2440475f53f19762b7fcf7c87f39b4eafa31651e9",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "bytes": 4399434,
+      "record": "design/assets/illustration-library/dec08-cards.json",
+      "authorization": "2026-12-08 direct request to publish pending articles; canonical character and card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-cyberstrikeai-linux-2026-12",
+      "title": "cyberstrikeai-linux editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-cyberstrikeai-linux-2026-12.png",
+      "preview": "public/images/update-cyberstrikeai-linux-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-cyberstrikeai-linux-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "93f05ba89c2a33f6bbcc3b7c37bb5ba42ab496ede98d4c9e03d0af85dfdc0232",
+          "bytes": 63102
+        },
+        {
+          "path": "public/images/update-cyberstrikeai-linux-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "49b8754ebbd991be2ad91791963724f9b2062ef1267346fc4a04e2ddb9e9601b",
+          "bytes": 257110
+        }
+      ],
+      "sha256": "4a0f5fb7c6e6feeef8e51c2e525cc368d6344a7467148e74b06ac92939cc7d2f",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "bytes": 4405102,
+      "record": "design/assets/illustration-library/dec08-cards.json",
+      "authorization": "2026-12-08 direct request to publish pending articles; canonical character and card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-astro-actions-auth-2026-12",
+      "title": "astro-actions-auth editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-astro-actions-auth-2026-12.png",
+      "preview": "public/images/update-astro-actions-auth-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-astro-actions-auth-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "3ae02fdf7afa51f3906bd6449fe207eb34dc78d965b8983276debea603b89039",
+          "bytes": 66202
+        },
+        {
+          "path": "public/images/update-astro-actions-auth-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "c980956b8fad071667c3e59b4a50cb41bfce1181d1c8dad7ea007364b3a400dd",
+          "bytes": 284376
+        }
+      ],
+      "sha256": "b6f532eb349c405c2ed800a5f59f41e096716c79bfbbe1250f27ccb6caf06974",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "bytes": 4471005,
+      "record": "design/assets/illustration-library/dec08-cards.json",
+      "authorization": "2026-12-08 direct request to publish pending articles; canonical character and card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-astro-image-xss-2026-12",
+      "title": "astro-image-xss editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-astro-image-xss-2026-12.png",
+      "preview": "public/images/update-astro-image-xss-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-astro-image-xss-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "72a2d76e9fa32f1b848f3b195746f2dc688e69fb7463da2dba00b30a6eea47e2",
+          "bytes": 60632
+        },
+        {
+          "path": "public/images/update-astro-image-xss-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "e79fd3efe6ea237c226811a271f47abd627e9e23eebc9000748293603a612e14",
+          "bytes": 259292
+        }
+      ],
+      "sha256": "6771cdbe7ee1f6f641000f9ba54c92202b09d496d57db384cee37a300b71841e",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "bytes": 4458544,
+      "record": "design/assets/illustration-library/dec08-cards.json",
+      "authorization": "2026-12-08 direct request to publish pending articles; canonical character and card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-websocket-driver-2026-12",
+      "title": "websocket-driver editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-websocket-driver-2026-12.png",
+      "preview": "public/images/update-websocket-driver-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-websocket-driver-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "32adc07a2b07e519e191c8a7abe62f03ed3e0fc12de26e26f8e14685e7b8b7e9",
+          "bytes": 65216
+        },
+        {
+          "path": "public/images/update-websocket-driver-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "551c9e96724b794ce6bef85514c81b22020dcac68cbb52e98fab9fc108e4bd06",
+          "bytes": 281874
+        }
+      ],
+      "sha256": "18233eaac0d216f48285f36569d27c049cb7adb36175210a48db36572acee70f",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "bytes": 4616823,
+      "record": "design/assets/illustration-library/dec08-cards.json",
+      "authorization": "2026-12-08 direct request to publish pending articles; canonical character and card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-cross-spawn-windows-2026-12",
+      "title": "cross-spawn-windows editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-cross-spawn-windows-2026-12.png",
+      "preview": "public/images/update-cross-spawn-windows-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-cross-spawn-windows-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "5fb28c54ef71a8ffa83d135bc10f20f7a34a9c3b67fc65500ae605167ade7684",
+          "bytes": 65544
+        },
+        {
+          "path": "public/images/update-cross-spawn-windows-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "6e8b9b4a923196b7bcae053fe29e40037297cf700afcbfe078f59a08ce653b04",
+          "bytes": 265910
+        }
+      ],
+      "sha256": "f11b97e864a473f7d8a29738e766a60ba55b6e39749edf751974fd54ad4d858a",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "bytes": 4334142,
+      "record": "design/assets/illustration-library/dec08-cards.json",
+      "authorization": "2026-12-08 direct request to publish pending articles; canonical character and card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-unzipper-extraction-2026-12",
+      "title": "unzipper-extraction editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-unzipper-extraction-2026-12.png",
+      "preview": "public/images/update-unzipper-extraction-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-unzipper-extraction-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "819a962da1c9f7707215444a75ef23d6189f693d6ff9482a5e2ce1341101b30b",
+          "bytes": 68752
+        },
+        {
+          "path": "public/images/update-unzipper-extraction-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "db3665d457ccf6b8d717b01abb324c8378e04ea48431af5bd160edf3bcfbb90c",
+          "bytes": 285364
+        }
+      ],
+      "sha256": "9420ae66ceda3ca58caf6830ecbc874f89494a5bb9582cc8939b317f8d4a1341",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "bytes": 4416745,
+      "record": "design/assets/illustration-library/dec08-cards.json",
+      "authorization": "2026-12-08 direct request to publish pending articles; canonical character and card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-node-tar-linkpath-2026-12",
+      "title": "node-tar-linkpath editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-node-tar-linkpath-2026-12.png",
+      "preview": "public/images/update-node-tar-linkpath-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-node-tar-linkpath-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "fdd8c19d697f225a24e315e6d4c0e98242ea1a99cbac8aa7d1b612b26d3e3b0c",
+          "bytes": 70906
+        },
+        {
+          "path": "public/images/update-node-tar-linkpath-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "bd6d69dffe30f5a1e188063f0f8ad3057f176705af834bb1d0abe7f2ec551b3b",
+          "bytes": 297298
+        }
+      ],
+      "sha256": "9ef18e6a54e537df04f412ce2fca8174204eaa816446da99e66c4fec7bb810f6",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "bytes": 4705146,
+      "record": "design/assets/illustration-library/dec08-cards.json",
+      "authorization": "2026-12-08 direct request to publish pending articles; canonical character and card rules applied. Not a new canonical character approval."
     }
   ],
   "deliveryManifest": "public/images/avif-delivery.json"

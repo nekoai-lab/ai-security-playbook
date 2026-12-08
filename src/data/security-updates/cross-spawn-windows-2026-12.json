@@ -1,0 +1,63 @@
+{
+  "id": "cross-spawn-windows-2026-12",
+  "title": "cross-spawnでWindowsの命令が混入する問題。7.1.0からも後続修正を確認する",
+  "summary": "Windows上でNode.jsから外部コマンドを呼ぶアプリやCIを管理する人に関係します。入力を配列で渡していても、その先がバッチファイルなら変換の処理まで確認します。",
+  "product": "cross-spawn",
+  "announced": "2026-12-01",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "reviewed": "2026-12-08",
+  "image": "update-cross-spawn-windows-2026-12",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "Windowsのバッチ呼び出しで入力の扱いに問題",
+      "detail": "cross-spawnは、Windowsでバッチファイルへ未信頼の入力を渡す際、引数を守る処理の不備から命令の実行や引数の混入が起こり得ると公表しました。cmd.exeでの解釈が関係します。引数だけの混入の影響は、呼び出すプログラムがその引数をどう使うかで変わります。",
+      "versions": "Windowsでの実行条件あり"
+    },
+    {
+      "area": "最初の修正から後続修正へ",
+      "detail": "GHSA-ghv9-86vm-4v8mとGHSA-m6qr-m48x-3xhhの修正は7.1.0・6.0.7ですが、呼び出す命令名の形式による回避を扱うGHSA-w3gc-668g-rf8fには7.1.1・6.0.8が必要です。更新時は現在の系列の案内も確認し、最初の修正版で止めません。",
+      "versions": "3件を含む初回到達版：7.1.1 / 6.0.8"
+    }
+  ],
+  "scope": "開発担当はWindowsで動くアプリ・CIのロックファイルからcross-spawnを探し、入力元、呼び出すプログラム、バッチファイル（.cmd・.bat）を通るかを確認します。手元がmacOSでも、WindowsのCIや配布先があれば別に確認が必要です。複数の依存版があればそれぞれ追います。",
+  "limitations": "これらはWindowsでcmd.exeを通る経路が条件です。他のOSが同じ不具合を受けるという説明ではありません。shellオプションを使う処理にはもともとの入力検証が必要で、今回の更新で任意の文字列を安全に実行できるわけではありません。",
+  "actions": [
+    {
+      "title": "系列と後続修正を確認して更新する",
+      "detail": "依存元の更新を含め、対象3件の修正を含む対応版へ更新します。12月8日時点のnpmのlatestは8.0.0です。既存の系列から変更する場合は、互換性と必要なNode.jsの版を確認して選びます。ロックファイルと配備後の解決版を証拠として残します。"
+    },
+    {
+      "title": "命令と入力を分けて検証する",
+      "detail": "開発担当は命令名を単一のプログラム名またはパスとして扱い、引数を別に渡す実装か確認します。更新後は、通常使うパスや空白を含む入力が正しく渡るかを検証環境で確かめます。入力を限定し、必要ならバッチを経由せず実行ファイルを直接呼ぶ方法も検討します。"
+    },
+    {
+      "title": "間接依存が分からない場合",
+      "detail": "一人管理で呼び出し元が分からなければ、OS・依存ツリー・対象アラートを開発支援先へ伝えます。Linuxで動作確認できたことだけでWindowsの確認も済んだとは扱わず、未確認の経路を残します。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "公式：バッチファイルの命令注入",
+      "url": "https://github.com/moxystudio/node-cross-spawn/security/advisories/GHSA-ghv9-86vm-4v8m"
+    },
+    {
+      "title": "公式：引用符付近の引数注入",
+      "url": "https://github.com/moxystudio/node-cross-spawn/security/advisories/GHSA-m6qr-m48x-3xhh"
+    },
+    {
+      "title": "公式：命令名の形式による修正回避",
+      "url": "https://github.com/moxystudio/node-cross-spawn/security/advisories/GHSA-w3gc-668g-rf8f"
+    },
+    {
+      "title": "npm公式レジストリ：公開版と実行要件",
+      "url": "https://registry.npmjs.org/cross-spawn"
+    }
+  ],
+  "related": [
+    "dependency-updates",
+    "commands"
+  ]
+}

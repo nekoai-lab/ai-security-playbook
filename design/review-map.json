@@ -116,7 +116,19 @@
     "updates/wp-connect-backdoor-2026-11/",
     "updates/react2keys-2026-11/",
     "updates/docker-sandboxes-2026-12/",
-    "updates/dompurify-safe-for-templates-2026-12/"
+    "updates/dompurify-safe-for-templates-2026-12/",
+    "updates/gskill-downloads-2026-12/",
+    "updates/teamcity-agents-2026-12/",
+    "updates/hashicorp-ci-2026-12/",
+    "updates/releak-copilot-2026-12/",
+    "updates/perplexity-cloud-keys-2026-12/",
+    "updates/cyberstrikeai-linux-2026-12/",
+    "updates/astro-actions-auth-2026-12/",
+    "updates/astro-image-xss-2026-12/",
+    "updates/websocket-driver-2026-12/",
+    "updates/cross-spawn-windows-2026-12/",
+    "updates/unzipper-extraction-2026-12/",
+    "updates/node-tar-linkpath-2026-12/"
   ],
   "representatives": [
     "",

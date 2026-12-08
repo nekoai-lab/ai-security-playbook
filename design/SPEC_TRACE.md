@@ -410,3 +410,11 @@ New card uses canonical GitHub explorer-cat references, low body proportions, pa
 既存の記事枠・画像・URLと初回公開日を使い、更新日と確認日を12月8日とする。型・ビルド・テスト、FULL の全画面・全幅、生成 HTML のトップと更新一覧、共有カードの参照先と寸法を確認する。機械検査と公開前の確認は UX_REVIEW に記録する。
 
 OGP 画像には更新情報共通の共有カード（既存仕様）を使う。
+
+## 2026-12-08 public backlog
+
+Publish twelve source-verified incident/advisory articles and update the existing Node.js article with the December release announcement. Preserve the existing brief frame, public-only facts, event-first lead, affected usage and conditional actions. Separate Astro authorization from image XSS; reconcile already published DOMPurify and ARTEX without duplication. No intake, automatic publishing or shared UI changes.
+
+Cards: twelve distinct 3:2 scenes using the canonical GitHub explorer-cat body/face, cream paper, sepia ink and vermilion backpack. Original PNG and exact prompts plus individual limb inspection are retained; 480x320 and 960x640 WebP/AVIF deliveries. Trace two forelegs, two hindlegs and one tail at original and card size. No reused generic card, text/logo/border, cropped ears or extra limbs. Full current route/width audit, manual keyboard/text200/visual review and independent editorial review are required before publication.
+
+Update-index text200 correction: the existing DOMPurify identifier can exceed the intrinsic grid width at 320/375px after text-only enlargement. Keep the two-column/mobile one-column layout and copy; allow card-copy min-width:0 and overflow-wrap:anywhere rather than shortening titles or hiding overflow. Verify the whole index at 320/375/1280px with normal and text-only 200%, all filter buttons and representative long-title card. Rerun FULL after rebuilding.

@@ -1,0 +1,58 @@
+{
+  "id": "websocket-driver-2026-12",
+  "title": "websocket-driverでサーバー停止のおそれ。0.8.2からも更新を確認する",
+  "summary": "WebSocketを受け付けるNode.jsサービスを運用する人は、直接・間接の依存と本番で使う版を確認します。最初の修正版0.8.2だけでは、後から公表された2件の修正が入りません。",
+  "product": "websocket-driver",
+  "announced": "2026-12-03",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "reviewed": "2026-12-08",
+  "image": "update-websocket-driver-2026-12",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "小さな断片でもメモリーを保持し続ける問題",
+      "detail": "websocket-driverは、細かいメッセージ断片から大きな受信バッファーへの参照が残り、認証のない接続元からメモリー枯渇と停止を引き起こされ得る問題を公表しました。GHSA-j7r2-xppq-m353は0.8.2未満が対象で、0.8.2で修正されました。",
+      "versions": "初回修正：0.8.2"
+    },
+    {
+      "area": "終了要求後の受信と接続開始時にも修正",
+      "detail": "追加の2件は0.8.3未満が対象です。終了を求めても送信を続ける相手から上限を超えるデータを蓄積する問題と、HTTPの接続開始データを処理する順序によって例外で停止する問題で、0.8.3に修正が含まれます。",
+      "versions": "追加修正：0.8.3"
+    }
+  ],
+  "scope": "開発担当は依存ツリーやロックファイルでwebsocket-driverとその依存元を探し、本番でWebSocket接続を受ける処理に使うかを確認します。WebSocketは接続を保って双方向にやり取りする仕組みです。開発用だけの依存と、公開サービスで動く依存を分けます。",
+  "limitations": "公表内容は主にサービスを停止させる問題で、認証情報の窃取やコード実行が確認されたという報告ではありません。通常のメッセージサイズ制限があることだけでは、今回のすべての経路への防御を確認できません。",
+  "actions": [
+    {
+      "title": "0.8.3の修正を含む版へ更新する",
+      "detail": "直接依存ならwebsocket-driver、間接依存なら必要に応じて依存元を更新します。ロックファイルに古い複数版が残っていないか確認し、修正を含むアプリを再配備して稼働版を記録します。"
+    },
+    {
+      "title": "普通の接続と切断を検証する",
+      "detail": "検証環境で通常の接続・メッセージ送受信・切断ができることを確かめます。公開サービスに大量のデータを送る実証は不要です。メモリー増大や異常終了の記録があれば、接続時刻と合わせて調べ、脆弱性が原因と即断しません。"
+    },
+    {
+      "title": "利用箇所が不明なら依存元を相談する",
+      "detail": "一人管理でも、分かるロックファイルの版・依存元・公開サービス名を開発支援先へ伝えます。間接依存の更新方法が分からないまま、強制的な置き換えだけで完了としないでください。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "公式：断片によるメモリー保持",
+      "url": "https://github.com/faye/websocket-driver-node/security/advisories/GHSA-j7r2-xppq-m353"
+    },
+    {
+      "title": "公式：終了要求後のメモリー枯渇",
+      "url": "https://github.com/faye/websocket-driver-node/security/advisories/GHSA-pgmr-8h6h-x8vv"
+    },
+    {
+      "title": "公式：接続開始時の例外",
+      "url": "https://github.com/faye/websocket-driver-node/security/advisories/GHSA-mxfr-rg9v-vp3c"
+    }
+  ],
+  "related": [
+    "dependency-updates"
+  ]
+}
