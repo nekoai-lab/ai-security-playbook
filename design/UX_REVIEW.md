@@ -472,3 +472,35 @@ Codex の sandbox では tsx の IPC と Chromium が使えず、確認は Claud
 - トップの「新着・更新」と `/updates/` に ARTEX 記事の新しい見出しが出ることを、`dist/index.html` と `dist/updates/index.html` で確認した。一覧のサムネイルは既存の ARTEX 専用画像。
 - `og:title` と `og:description` は記事固有。`og:image` は更新情報共通の `ogp/default.png`（1200×630、生成済み）。すべての更新情報で共通の共有カードを使う既存仕様（#69・#80・#81 と同じ）を適用した。記事専用の共有画像は作成していない。
 - 追記（同日、Mac mini の実ブラウザ・Claude）：出典名を直したあとの版で再測定。check 0件、build 110ページ、test 全111件成功、FULL の design:audit は 7032 passed / 8 failed（error 0）。この記事の警告は消え、残る警告は既存3ページのみ。この記事の 320・375・1280px は横スクロール0、最初の Tab が「本文へスキップ」、Tab で届く要素（26〜30）すべてにフォーカスの枠、ブラウザーのエラー0。文字だけ200%（ルート200%と全要素2倍）で横スクロール0。トップも同条件で0。`/updates/` は全要素2倍の 320・375px で横に265・210px はみ出すが、本番（変更前）も同じ値で、最大の原因は既存の DOMPurify のカード（この変更では悪化していない。次に一覧を触るときに直す）。記事ページ 375・1280px のファーストビューを目視し、新しい見出し・更新日 2026-12-08 を確認した。
+
+## 2026-12-08 backlog publication validation
+
+Validated artifact SHA `362dda5426c7a5540acc687af539abc237d96089`. Twelve new incident/advisory articles and one Node.js announcement update; private-environment-only reports excluded and already published DOMPurify/ARTEX reconciled. No intake or automatic publishing changes.
+
+Independent 月猫Article editorial reviews cover all thirteen manuscripts at `1fb8b7b884f255a4d1610110ebcae17643a927f9`. Reviewer A covers ReLeak, Perplexity, CyberStrikeAI, both Astro articles and Node.js; reviewer B covers G.SKILL, TeamCity, HashiCorp, websocket-driver, cross-spawn, unzipper and node-tar. No blocking issues. Perplexity exposed-server wording corrected and sources supplemented at `5cb726cbd066a18b021a9e1d17fdc8a9a6f2e0e2`; reviewer A focused rereview confirms the correction and final title/lead/body connection. Reviewer B explicitly allowed the optional source additions without another round. Subsequent article-data change only removes a nonexistent related-lesson ID in ReLeak; the real agent-permissions link remains. No manuscript prose changes after review.
+
+`npm run check`: 0 errors/warnings/hints; `npm run build`: 122 canonical public pages; `npm test`: 111 passed; `npm run build:design` and `npm run check:design-preview`: success.
+
+Final frozen-build FULL `/tmp/playbook-dec08-release-audit`: 122 routes × 4 widths (320/375/768/1280) = 488 views, 7800 passed, 8 failed-rule warnings, 0 measurement errors, 976 manual-review prompts. No route exclusions or threshold changes. This final result supersedes the earlier pre-index-wrap audit, which is not release evidence.
+
+Retained existing public warnings:
+- _learn_commands @ 375px: style.color-count — 375px: 色 14 種類（上限 12）
+- _learn_commands @ 320px: style.color-count — 320px: 色 14 種類（上限 12）
+- _learn_commands @ 768px: style.color-count — 768px: 色 14 種類（上限 12）
+- _learn_commands @ 1280px: style.color-count — 1280px: 色 15 種類（上限 12）
+- _updates_claude-code-settings-backdoor-2026-11 @ 768px: rhythm.line-length — 768px: 1行 40 字超 1 か所: 42字「Google Threat Intelligen」
+- _updates_claude-code-settings-backdoor-2026-11 @ 1280px: rhythm.line-length — 1280px: 1行 40 字超 1 か所: 57字「Google Threat Intelligen」
+- _updates_monai-label-cairn-2026-11 @ 768px: rhythm.line-length — 768px: 1行 40 字超 1 か所: 42字「CJ Moses（AWS Security Bl」
+- _updates_monai-label-cairn-2026-11 @ 1280px: rhythm.line-length — 1280px: 1行 40 字超 1 か所: 57字「CJ Moses（AWS Security Bl」
+
+Current GUIDE FULL `/tmp/playbook-dec08-final-guide-audit`: 60 passed, 4 failed-rule results, 0 errors. The four retained results are style.color-count, 14 colors versus 12, one per width on the existing authoring color/example page. The guide, shared stylesheet and thresholds are unchanged in this patch. Do not report the guide as warning-free or use the public-page result to replace it. It is a non-public authoring-page warning, not a newly introduced article failure.
+
+Manual measurement: all 13 changed article pages at 320/1280px, keyboard first real link and mobile table-of-contents Enter open/close; no horizontal overflow, broken images or browser page errors. Text-only 200% at 320px has no overflow. Independent visual reviewer actually inspected all 13 top/actions/text200 screenshots. Astro image-XSS and unzipper long fullPage captures had repeated-header capture corruption; focused recapture `/tmp/dec08-segmented` (17 overlapping viewport segments per page with scroll positions and one H1) showed continuous title/body/actions/sources/footer. Reviewer verified all segments and resolved both holds. Do not reuse the corrupted fullPage captures as evidence.
+
+Update index: a pre-existing long identifier overflow at text200 was fixed with min-width:0 and overflow-wrap:anywhere on the card-copy container, keeping the arrow with the final short title fragment; no clipping or shortened text. Current 320/375/1280 × normal/text200 (6 views), keyboard activation of all three filter buttons, count and visibility state pass; no overflow. Main agent visually inspected normal mobile index and the formerly overflowing long-title card at text200.
+
+Cards: main agent inspected 12 original PNGs and all at 480×320 in a contact sheet against canonical maintenance-lookout/API-key face and approved expressions. Two forelegs/two hindlegs/one tail traced, naturally hidden far legs documented. Palette, face, ears/paws inside frame and distinct compositions checked. 480×320/960×640 WebP/AVIF and digest uniqueness pass tests. Exact prompts, reference roles and individual anatomy notes are in illustration-library/dec08-cards.json; these derived scenes are not asserted to be newly user-approved character masters.
+
+Remaining steps: same final HEAD CI, merge-SHA Pages deployment and all 13 normal production URLs/index/cards must succeed before reporting publication.
+
+Independent focused index review at 362dda5 confirms long identifiers wrap at 320/375px text200 and arrow follows the title. PC captures were repeated after explicit img.decode(); both ARTEX and DOMPurify illustrations then displayed correctly and the reviewer resolved that capture hold. All six index views record complete images with positive natural dimensions. Earlier captures before decode are not used to approve PC image display.
