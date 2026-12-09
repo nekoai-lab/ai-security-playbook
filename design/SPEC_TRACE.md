@@ -430,3 +430,15 @@ Update-index text200 correction: the existing DOMPurify identifier can exceed th
 検証記録は `design/UX_REVIEW.md`。公開判定には独立レビュー、FULL検査、キーボード・文字200%・目視確認が必要。
 
 証拠（Claude、2026-12-09）：check・build・test 通過、design:audit CUSTOM 375/1280 error 0、FULL 488画面 error 0（既存警告8）、文字200%・キーボード・目視、OGP は共通カードで og:title/description/alt が記事と一致。詳細は `design/UX_REVIEW.md` の同日の節。
+
+## GitHub の偽ダウンロードと偽スキル（2026-12-09）
+
+| 要件 | 実装・確認先 |
+| --- | --- |
+| Socket と AIR Security の観測、各社の推定、未確認の影響を区別する | `src/data/security-updates/github-mops-stealer-2026-12.json` の事案表・確認範囲・出典。掲載日・確認日は12月9日 |
+| 導入前の配布元・同梱物・実行内容の確認と、実行後の復旧を案内する | 同JSONの対応欄。侵害指標は Socket の報告へリンクする |
+| 既存の更新記事枠で記事・一覧・トップの導線を確認する | `design/review-map.json` と生成HTML |
+
+カード画像の原本・生成指示は `design/assets/illustration-library/dec09-mops-card.json` に記録する。配信画像は480×320・960×640のWebPとAVIFを使う。
+
+証拠（Claude、2026-12-09）：一次資料（Socket・AIR Security）を Codex と Claude の両方が本文で照合。check 0/0/0・build 123ページ・test 全通過、design:audit CUSTOM（記事・新着一覧・トップ × 375/1280）96 passed / error 0、FULL（123ページ×4幅＝492画面）7864 passed / error 0（既存の警告8件のみ。この記事は含まない）、文字200%・キーボード（320/375/1280）・目視、OGP は共通カード `ogp/default.png`（1200×630）で og:title・description・alt が記事と一致。詳細は `design/UX_REVIEW.md` の同日の節。

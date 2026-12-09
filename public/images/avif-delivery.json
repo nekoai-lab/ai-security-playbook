@@ -997,6 +997,24 @@
       "sourceHash": "121dccac667e0cae1fdac2c3d0af4f360d027a47d530495c9ea479881bc15990",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-github-mops-stealer-2026-12-480.webp": {
+      "path": "update-github-mops-stealer-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 42370,
+      "sha256": "eeca8c00828ffb5f09a6c6340474921ba6c964a559de40af79bf82cd7c1086b8",
+      "sourceHash": "7fcc3425f815682d9c44ff918cf0a6b9179113631019a26bbd134e7cf28d2a24",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-github-mops-stealer-2026-12-960.webp": {
+      "path": "update-github-mops-stealer-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 182093,
+      "sha256": "cf221520a5d770243eaf71cebe4c9fa22d7879a1f5507d236545208db7acdd69",
+      "sourceHash": "66f8e98e4007bf29c34d5d835799bf3da23a5605b120b8f723655ffcc738312c",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-glinet-goodcloud-2026-11-480.webp": {
       "path": "update-glinet-goodcloud-2026-11-480.avif",
       "width": 480,
