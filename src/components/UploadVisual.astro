@@ -11,3 +11,12 @@ const { kind } = Astro.props;
 ---
 
 <LessonDiagram spec={uploadDiagrams[kind]} name={`upload-${kind}`} />
+
+<style is:global>
+  [data-lesson-diagram^="upload-"] .diagram-arrow {
+    position: static;
+    grid-column: 1 / -1;
+    line-height: 1;
+    margin: 0 0 4px 16px;
+  }
+</style>
