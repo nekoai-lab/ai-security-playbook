@@ -1401,6 +1401,126 @@
       "bytes": 4705146,
       "record": "design/assets/illustration-library/dec08-cards.json",
       "authorization": "2026-12-08 direct request to publish pending articles; canonical character and card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-ws-pong-memory-2026-12",
+      "title": "ws-pong-memory editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-ws-pong-memory-2026-12.png",
+      "preview": "public/images/update-ws-pong-memory-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-ws-pong-memory-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "2bcef6dd021e6a7db5eac0207395141aa877f7c5339ee6eec6070db94fcc49dd",
+          "bytes": 71824
+        },
+        {
+          "path": "public/images/update-ws-pong-memory-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "edefbb17e10d07cc46096cf910c6ceb046a6e2a8388e2e1f605135fe109ed618",
+          "bytes": 290604
+        }
+      ],
+      "sha256": "7b18dfdcb46cd724027b289445d477a5094c7fdc7d67d8c0c04df9087a9cede3",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 4426297,
+      "hasAlpha": false,
+      "record": "design/assets/illustration-library/dec09-cards.json",
+      "authorization": "Direct request to publish pending articles; canonical explorer and individual card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-kubio-notifications-2026-12",
+      "title": "kubio-notifications editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-kubio-notifications-2026-12.png",
+      "preview": "public/images/update-kubio-notifications-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-kubio-notifications-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "8d86b3eab0428e4e92043b56491c4161e27d523d14587ff46b39c83d2ad15c9f",
+          "bytes": 61258
+        },
+        {
+          "path": "public/images/update-kubio-notifications-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "77ba4f9a988c7ce4228baf57857eaeedee261ca5edc6607fc60ab4e64fe92a7e",
+          "bytes": 261992
+        }
+      ],
+      "sha256": "f59bc74acec38ec3395fd98a0238d67443927ce04f1831728da17446bcbda3ed",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 4369638,
+      "hasAlpha": false,
+      "record": "design/assets/illustration-library/dec09-cards.json",
+      "authorization": "Direct request to publish pending articles; canonical explorer and individual card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-apereo-cas-auth-secrets-2026-12",
+      "title": "apereo-cas-auth-secrets editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-apereo-cas-auth-secrets-2026-12.png",
+      "preview": "public/images/update-apereo-cas-auth-secrets-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-apereo-cas-auth-secrets-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "3883b11a1e9847298ca3a5e894612adb5745ef018c23f8f22a6dd1f9e605690d",
+          "bytes": 72352
+        },
+        {
+          "path": "public/images/update-apereo-cas-auth-secrets-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "ddc61d70dca8789f5346eb517fc4660765592f1f30520bdfe52db2ffe20feb64",
+          "bytes": 313646
+        }
+      ],
+      "sha256": "e9df2e3683cd233a105d319a3f2c71b6709eea3c07e816eaca1086c23becf749",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 4743710,
+      "hasAlpha": false,
+      "record": "design/assets/illustration-library/dec09-cards.json",
+      "authorization": "Direct request to publish pending articles; canonical explorer and individual card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-fortra-license-reissuance-2026-12",
+      "title": "fortra-license-reissuance editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-fortra-license-reissuance-2026-12.png",
+      "preview": "public/images/update-fortra-license-reissuance-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-fortra-license-reissuance-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "f4f9882da3689cb266fec19c8368753138df82aa4a34b98788c3638f39c24970",
+          "bytes": 71968
+        },
+        {
+          "path": "public/images/update-fortra-license-reissuance-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "3ad8a2dbc2a6f263c722d558d5783bbc070440d562670fcbaf8b23abbdcf5249",
+          "bytes": 300400
+        }
+      ],
+      "sha256": "963a1e73d6f96de077a8eb47e46cf354130a46c66e3f99dc7aa006e390862f5e",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 4574156,
+      "hasAlpha": false,
+      "record": "design/assets/illustration-library/dec09-cards.json",
+      "authorization": "Direct request to publish pending articles; canonical explorer and individual card rules applied. Not a new canonical character approval."
     }
   ],
   "deliveryManifest": "public/images/avif-delivery.json"

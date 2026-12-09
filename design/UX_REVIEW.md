@@ -537,3 +537,31 @@ Codex が追記し、確認は Claude が Mac mini で実施。初回の追記�
 - 機械検査（Claude）: `npm run check` 0/0/0、`npm run build` 123ページ、`npm test` 全通過。`npm run design:audit` CUSTOM（記事・新着一覧・トップ × 375/1280）96 passed / 0 failed。FULL（123ページ×4幅＝492画面）7864 passed / 8 failed（error 0）。8件は既存の learn/commands の色数と、claude-code-settings-backdoor・monai-label-cairn の行長で、今回の記事は含まない。この worktree の `dist` を `127.0.0.1:4399` の `astro preview` で配信し、`DESIGN_PREVIEW_URL` で指定した（確認後に PID で停止）。
 - 画面確認（Claude）: 記事・新着一覧・トップ × 320/375/1280 で横スクロール0、最初の Tab は「本文へスキップ」、40回の Tab で枠の無い要素は無し、ブラウザーのエラー0。文字200%（html の font-size 200%）で横スクロール0。目視：新着一覧 1280 の先頭に 2026-12-09 の ARTEX 続報（既存の画像）、記事 375 で最終更新 2026-12-09。
 - 共有カード（OGP）: 更新情報は全件が共通カード `ogp/default.png`（1200×630）を使う作り。og:title は今回の題と一致。
+
+## 2026-12-10 article publication
+
+Validated artifact SHA `3848bbb24283e950c56a6230642afb91f019cffd`. Four new individual incidents/advisories (ws, Kubio, Apereo CAS, Fortra), Node.js release update, and restoration of ARTEX-specific coverage. Mops was already published and reconciled without duplicate. No intake, automatic publication, operational configuration or main checkout changes.
+
+Independent 月猫Article reviews: initial `3786709b3880b52e5af1d734ede96634504caf62`; final `e36dd6e6e4410dfcde61a9e761c7f8fa5c05ab3e`. Editor A approved Node.js, focused ws date/old-series fixes, full new CAS manuscript and ARTEX restoration (equal to 808ab55 except review/update dates). Editor B approved focused Kubio administrator-condition and residue/recovery fixes plus full standalone Fortra manuscript. Facts, affected usage, conditional actions and unknown/solo-operator next steps reviewed separately from technical and UI QA. Article JSON after final editorial review differs only in publication/update metadata set to actual December 10; source/editorial reviewed date remains December 9. No later prose edits.
+
+`npm run check`: zero errors/warnings/hints. Build: 127 canonical public pages. `npm test`: 111 passed. `npm run build:design` and `npm run check:design-preview` succeeded.
+
+Frozen-build FULL `/tmp/playbook-dec09-audit`: 127 routes × 320/375/768/1280 = 508 views; 8120 passed, 8 retained failed-rule warnings, 0 measurement errors, 1016 manual-review prompts. No thresholds relaxed, routes excluded, or earlier results substituted. Retained existing warnings:
+- _learn_commands @ 375px: style.color-count — 375px: 色 14 種類（上限 12）
+- _learn_commands @ 320px: style.color-count — 320px: 色 14 種類（上限 12）
+- _learn_commands @ 768px: style.color-count — 768px: 色 14 種類（上限 12）
+- _learn_commands @ 1280px: style.color-count — 1280px: 色 15 種類（上限 12）
+- _updates_claude-code-settings-backdoor-2026-11 @ 768px: rhythm.line-length — 768px: 1行 40 字超 1 か所: 42字「Google Threat Intelligen」
+- _updates_claude-code-settings-backdoor-2026-11 @ 1280px: rhythm.line-length — 1280px: 1行 40 字超 1 か所: 57字「Google Threat Intelligen」
+- _updates_monai-label-cairn-2026-11 @ 768px: rhythm.line-length — 768px: 1行 40 字超 1 か所: 42字「CJ Moses（AWS Security Bl」
+- _updates_monai-label-cairn-2026-11 @ 1280px: rhythm.line-length — 1280px: 1行 40 字超 1 か所: 57字「CJ Moses（AWS Security Bl」
+
+Current GUIDE FULL `/tmp/playbook-dec09-guide-audit`: 60 passed / 4 failed-rule results / 0 errors. Four retained results are the existing authoring page's 14 colors versus 12 at each width. Guide sources, shared stylesheet and rules unchanged. It is not reported as warning-free and is not replaced by public FULL results.
+
+Manual measurements: all six affected article pages at 320/1280; first keyboard Tab reaches a real link, mobile contents toggles with Enter; no broken images, page errors or horizontal overflow. Text-only 200% at 320 has no overflow. Index at 320/375/1280 normal/text200 (six views) has no overflow; all three filter buttons activate with keyboard, counts/visibility match. Images are decoded before index screenshots and have positive natural dimensions. Independent visual review of actual current screenshots is recorded separately below.
+
+Main agent compared four original PNGs and 480x320 contact sheet against GitHub canonical maintenance-lookout, API-key scene and approved A/F facial proportions. Individual shoulder/hip-to-paw trace, two forelegs/two hindlegs/one tail, naturally hidden far legs, crop and palette recorded in illustration-library/dec09-cards.json. Distinct scenes, 480x320/960x640 WebP/AVIF and digest uniqueness pass tests. Derived scenes are not claimed to be newly approved canonical character masters.
+
+Same final HEAD CI, matching merge tree, merge-SHA Pages deployment and all six normal production URLs/index/cards must succeed before reporting publication.
+
+Independent visual review at 3848bbb: all six top/actions and text200 page views, plus index six width/zoom conditions, have no blocking overlap/crop/readability issue. ARTEX and Kubio long fullPage captures showed repeated headers; these images are not approval evidence. Focused viewport recapture at /tmp/dec09-segmented produced 36 ARTEX and 24 Kubio segments. Reviewer actually inspected all 60 segments, confirmed continuous content from lead to footer with no repeated header, clipping or overlap, and resolved both holds. Each segment records one H1 and no horizontal overflow. Earlier fullPage repetition is capture corruption, not application rendering. Article/data/UI unchanged during recapture.

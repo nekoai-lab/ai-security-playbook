@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-10",
+  "mode": "built-in image_gen; reference-guided generation",
+  "canonical": "https://github.com/nekoai-lab/tsukineko-brand/tree/main/characters/playbook-explorer",
+  "rows": [
+    {
+      "id": "ws",
+      "prompt": "One landscape 3:2 editorial illustration, no text/logos/numbers/borders. References: 1 maintenance-lookout is exact low body/build/texture/palette baseline; 2 API-key-scene is original face; 3 approved expressions is facial consistency only (A/F natural gaze). Same small black feline explorer, natural muzzle and eyes, triangular ears, short feline limbs, round paws, vermilion backpack and rolled mat. Cream paper and near-black sepia fine engraved ink; only backpack and tiny props vermilion, large sky/room monochrome ink. No human fingers/face/shoulders/clothes, no giant kitten eyes. EXACTLY TWO forelegs TWO hind legs and ONE tail, traceable shoulder/hip connections, no duplicated holding or planted paw, full ears/paws/tail inside frame. Subtle situational humor, not victims or safety certification. Alpine pneumatic-post station, cat crouches low at LEFT, BOTH forepaws planted on the floor, hind legs behind low body (far hind naturally hidden), one curling tail. On RIGHT a tiny brass input funnel has accepted a single wooden ball, while the paired wide exit chute comically pours many little wooden balls into an overfull shallow basket. Cat stares at the single incoming ball and excessive replies, head tilted, no stamps, no paper spool, no magnifying glass. Spacious diagonal composition with alpine window.",
+      "articleId": "ws-pong-memory-2026-12",
+      "source": "design/assets/illustration-library/sources/update-ws-pong-memory-2026-12.png",
+      "sha256": "7b18dfdcb46cd724027b289445d477a5094c7fdc7d67d8c0c04df9087a9cede3",
+      "references": {
+        "maintenance-lookout": "generation reference 1; low body/palette/texture",
+        "api-key-scene": "generation reference 2; original face",
+        "explorer-cat-expressions-original-style": "generation reference 3 and visual inspection; A/F facial consistency"
+      },
+      "inspection": {
+        "anatomy": "Two forepaws planted before chest, near hind paw at left hip, far hind leg hidden by low body, one tail.",
+        "method": "Main agent visual inspection at original and 480x320; not user approval",
+        "face": "Natural feline muzzle, eyes, ears, short paws compared with canonical references",
+        "palette": "Cream paper, near-black sepia ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/main props inside 3:2 frame",
+        "repairs": "No raster repair needed"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-ws-pong-memory-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "2bcef6dd021e6a7db5eac0207395141aa877f7c5339ee6eec6070db94fcc49dd",
+          "bytes": 71824
+        },
+        {
+          "path": "public/images/update-ws-pong-memory-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "edefbb17e10d07cc46096cf910c6ceb046a6e2a8388e2e1f605135fe109ed618",
+          "bytes": 290604
+        }
+      ]
+    },
+    {
+      "id": "extendthemes",
+      "prompt": "One landscape 3:2 editorial illustration, no text/logos/numbers/borders. References: 1 maintenance-lookout is exact low body/build/texture/palette baseline; 2 API-key-scene is original face; 3 approved expressions is facial consistency only (A/F natural gaze). Same small black feline explorer, natural muzzle and eyes, triangular ears, short feline limbs, round paws, vermilion backpack and rolled mat. Cream paper and near-black sepia fine engraved ink; only backpack and tiny props vermilion, large sky/room monochrome ink. No human fingers/face/shoulders/clothes, no giant kitten eyes. EXACTLY TWO forelegs TWO hind legs and ONE tail, traceable shoulder/hip connections, no duplicated holding or planted paw, full ears/paws/tail inside frame. Subtle situational humor, not victims or safety certification. At a rustic mountain lodge notice-board on RIGHT, compact cat seated low on a wooden bench at LEFT, one forepaw raised gently pinning the lifted corner of an oversized BLANK paper notice, OTHER forepaw planted on bench. Two hind paws tucked beside hips with clear separation from planted forepaw; ONE tail curled behind. Lifting paper reveals a tiny unexpected brass key hanging behind it; cat peers sideways with skeptical natural feline eyes. The huge formal paper hides the tiny key, gentle visual joke. No written words, no repeated machine or workbench, monochrome alpine background.",
+      "articleId": "kubio-notifications-2026-12",
+      "source": "design/assets/illustration-library/sources/update-kubio-notifications-2026-12.png",
+      "sha256": "f59bc74acec38ec3395fd98a0238d67443927ce04f1831728da17446bcbda3ed",
+      "references": {
+        "maintenance-lookout": "generation reference 1; low body/palette/texture",
+        "api-key-scene": "generation reference 2; original face",
+        "explorer-cat-expressions-original-style": "generation reference 3 and visual inspection; A/F facial consistency"
+      },
+      "inspection": {
+        "anatomy": "One forepaw raised to paper and one planted in front of chest; two hind paws beside seated hips; one tail. No third foreleg.",
+        "method": "Main agent visual inspection at original and 480x320; not user approval",
+        "face": "Natural feline muzzle, eyes, ears, short paws compared with canonical references",
+        "palette": "Cream paper, near-black sepia ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/main props inside 3:2 frame",
+        "repairs": "No raster repair needed"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-kubio-notifications-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "8d86b3eab0428e4e92043b56491c4161e27d523d14587ff46b39c83d2ad15c9f",
+          "bytes": 61258
+        },
+        {
+          "path": "public/images/update-kubio-notifications-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "77ba4f9a988c7ce4228baf57857eaeedee261ca5edc6607fc60ab4e64fe92a7e",
+          "bytes": 261992
+        }
+      ]
+    },
+    {
+      "id": "cas",
+      "prompt": "One landscape 3:2 editorial illustration, no text/logos/numbers/borders. References: 1 maintenance-lookout is exact low body/build/texture/palette baseline; 2 API-key-scene is original face; 3 approved expressions is facial consistency only (A/F natural gaze). Same small black feline explorer, natural muzzle and eyes, triangular ears, short feline limbs, round paws, vermilion backpack and rolled mat. Cream paper and near-black sepia fine engraved ink; only backpack and tiny props vermilion, large sky/room monochrome ink. No human fingers/face/shoulders/clothes, no giant kitten eyes. EXACTLY TWO forelegs TWO hind legs and ONE tail, traceable shoulder/hip connections, no duplicated holding or planted paw, full ears/paws/tail inside frame. Subtle situational humor, not victims or safety certification. In an alpine lodge key room, compact cat lies low at RIGHT on stone floor, BOTH front paws braced on floor, one near hind paw visible at hip and far hind leg naturally hidden behind torso, ONE tail curled behind. On LEFT a large wall key rack has a single empty hook and a ridiculously long connected chain of small brass keys extending toward multiple little doors in the distance. Cat follows the keychain with narrowed curious eyes, noticing one tiny orange thread at the empty hook. No paper spools, no letters, no theft depiction or scary villains.",
+      "articleId": "apereo-cas-auth-secrets-2026-12",
+      "source": "design/assets/illustration-library/sources/update-apereo-cas-auth-secrets-2026-12.png",
+      "sha256": "e9df2e3683cd233a105d319a3f2c71b6709eea3c07e816eaca1086c23becf749",
+      "references": {
+        "maintenance-lookout": "generation reference 1; low body/palette/texture",
+        "api-key-scene": "generation reference 2; original face",
+        "explorer-cat-expressions-original-style": "generation reference 3 and visual inspection; A/F facial consistency"
+      },
+      "inspection": {
+        "anatomy": "Two forepaws on floor, near hind paw by right hip and far hind leg hidden by low body; one tail.",
+        "method": "Main agent visual inspection at original and 480x320; not user approval",
+        "face": "Natural feline muzzle, eyes, ears, short paws compared with canonical references",
+        "palette": "Cream paper, near-black sepia ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/main props inside 3:2 frame",
+        "repairs": "No raster repair needed"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-apereo-cas-auth-secrets-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "3883b11a1e9847298ca3a5e894612adb5745ef018c23f8f22a6dd1f9e605690d",
+          "bytes": 72352
+        },
+        {
+          "path": "public/images/update-apereo-cas-auth-secrets-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "ddc61d70dca8789f5346eb517fc4660765592f1f30520bdfe52db2ffe20feb64",
+          "bytes": 313646
+        }
+      ]
+    },
+    {
+      "id": "fortra",
+      "prompt": "One landscape 3:2 editorial illustration, no text/logos/numbers/borders. References: 1 maintenance-lookout is exact low body/build/texture/palette baseline; 2 API-key-scene is original face; 3 approved expressions is facial consistency only (A/F natural gaze). Same small black feline explorer, natural muzzle and eyes, triangular ears, short feline limbs, round paws, vermilion backpack and rolled mat. Cream paper and near-black sepia fine engraved ink; only backpack and tiny props vermilion, large sky/room monochrome ink. No human fingers/face/shoulders/clothes, no giant kitten eyes. EXACTLY TWO forelegs TWO hind legs and ONE tail, traceable shoulder/hip connections, no duplicated holding or planted paw, full ears/paws/tail inside frame. Subtle situational humor, not victims or safety certification. At a rustic mountain equipment depot, compact explorer cat seated on a low bench at LEFT, both forepaws planted side by side on bench, two hind legs tucked beside hips, one tail. On RIGHT a small brass ticket press displays two blank key-shaped tickets: a comically oversized OLD key lies useless beside a tiny newly cut key neatly fitting a small device. Cat tilts its head toward the disproportionate keys, no human gesture, no text, no labels, no stamps or repeated workbench. Cream paper engraved environment, black feline anatomy faithful to reference.",
+      "articleId": "fortra-license-reissuance-2026-12",
+      "source": "design/assets/illustration-library/sources/update-fortra-license-reissuance-2026-12.png",
+      "sha256": "963a1e73d6f96de077a8eb47e46cf354130a46c66e3f99dc7aa006e390862f5e",
+      "references": {
+        "maintenance-lookout": "generation reference 1; low body/palette/texture",
+        "api-key-scene": "generation reference 2; original face",
+        "explorer-cat-expressions-original-style": "generation reference 3 and visual inspection; A/F facial consistency"
+      },
+      "inspection": {
+        "anatomy": "Two forelegs planted centrally, near hind paw at left hip and far hind leg behind seated body, one tail.",
+        "method": "Main agent visual inspection at original and 480x320; not user approval",
+        "face": "Natural feline muzzle, eyes, ears, short paws compared with canonical references",
+        "palette": "Cream paper, near-black sepia ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/main props inside 3:2 frame",
+        "repairs": "No raster repair needed"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-fortra-license-reissuance-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "f4f9882da3689cb266fec19c8368753138df82aa4a34b98788c3638f39c24970",
+          "bytes": 71968
+        },
+        {
+          "path": "public/images/update-fortra-license-reissuance-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "3ad8a2dbc2a6f263c722d558d5783bbc070440d562670fcbaf8b23abbdcf5249",
+          "bytes": 300400
+        }
+      ]
+    }
+  ]
+}
