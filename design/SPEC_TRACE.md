@@ -450,3 +450,9 @@ Update-index text200 correction: the existing DOMPurify identifier can exceed th
 既存の記事枠・画像・URL・初回公開日を使い、更新日と確認日を12月9日とする。公開前の検証は UX_REVIEW に記録する。
 
 証拠（Claude、2026-12-09）：CAS の件は CrowdStrike（12月7日）と Apereo（9月8日）の本文を Codex と Claude の両方が照合。Fortra の2ページは Codex が本文を読み、Claude の取得は HTTP 403 で照合できなかった。check 0/0/0・build 123ページ・test 全通過、design:audit CUSTOM（記事・新着一覧・トップ × 375/1280）96 passed / error 0、FULL（123ページ×4幅＝492画面）7864 passed / error 0（既存の警告8件のみ。この記事は含まない）、文字200%・キーボード（320/375/1280）・目視、OGP は共通カード `ogp/default.png`（1200×630）で og:title が記事と一致。詳細は `design/UX_REVIEW.md` の同日の節。
+
+## 2026-12-10: source-verified pending articles
+
+Publish four individual incidents/advisories (ws, Kubio, Apereo CAS, Fortra). Update Node.js from announcement to available security releases; restore ARTEX to its own incident/research coverage, moving CAS/Fortra into standalone pages instead of mixing mechanisms. Preserve existing URLs, canonical illustration style and article frame. New publication/update date is December 10; primary-source/editorial review date remains the actual December 9 review date. Facts are attributed and scoped, not safety guarantees. No intake, automatic-publication, main checkout or operational configuration changes.
+
+Four distinct 3:2 cards at 480x320/960x640, cream/sepia/vermilion, exact canonical explorer references. Original PNG, prompts, roles and individual limb trace saved in dec09-cards.json. Check two forelegs, two hindlegs, one tail; face/palette/crop at original and card size. All current routes and four widths FULL, manual keyboard/text200/visual, independent manuscript and visual review, exact-head CI and normal production URLs required.

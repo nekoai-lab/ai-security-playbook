@@ -574,6 +574,24 @@
       "sourceHash": "2ea4a56e3bbb7d1549942c1f464613f1c5f66fb2ed30647f3828b585958c86b5",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-apereo-cas-auth-secrets-2026-12-480.webp": {
+      "path": "update-apereo-cas-auth-secrets-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 54395,
+      "sha256": "79abceb6b3ab516b6812fadd514d276466905f3f5fc2572a970d1e948e783d85",
+      "sourceHash": "3883b11a1e9847298ca3a5e894612adb5745ef018c23f8f22a6dd1f9e605690d",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-apereo-cas-auth-secrets-2026-12-960.webp": {
+      "path": "update-apereo-cas-auth-secrets-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 233086,
+      "sha256": "9e29dcdfa05738a23376c0ed241db227657d87daa67159d2cde6e439f1c0fa1b",
+      "sourceHash": "ddc61d70dca8789f5346eb517fc4660765592f1f30520bdfe52db2ffe20feb64",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-artex-crowdstrike-2026-11-480.webp": {
       "path": "update-artex-crowdstrike-2026-11-480.avif",
       "width": 480,
@@ -979,6 +997,24 @@
       "sourceHash": "8a4658a1f1587419de12fbee29f9079c689f7763a8989b2c38eec40ab0258943",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-fortra-license-reissuance-2026-12-480.webp": {
+      "path": "update-fortra-license-reissuance-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 56057,
+      "sha256": "0661d997ff19004ceae74553e4842339cf62e307191db4802b178d81111428a3",
+      "sourceHash": "f4f9882da3689cb266fec19c8368753138df82aa4a34b98788c3638f39c24970",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-fortra-license-reissuance-2026-12-960.webp": {
+      "path": "update-fortra-license-reissuance-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 232542,
+      "sha256": "413cbcda34ed699c5d9ca34f00033193202071d4f0606541861f2ff33e36b48f",
+      "sourceHash": "3ad8a2dbc2a6f263c722d558d5783bbc070440d562670fcbaf8b23abbdcf5249",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-github-actions-2026-11-480.webp": {
       "path": "update-github-actions-2026-11-480.avif",
       "width": 480,
@@ -1148,6 +1184,24 @@
       "bytes": 136929,
       "sha256": "22e241919707a67c8ae6932ffd9a2b59eeeaf6b1b00b71de70af1e1c20f332f3",
       "sourceHash": "cad02490f8c0e2876ac7ceb9aab82fdc6c9498dcbde81e9db70ed86d33bb1fe6",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-kubio-notifications-2026-12-480.webp": {
+      "path": "update-kubio-notifications-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 47016,
+      "sha256": "d91ba83830f5f04cf94567646fc7a4a8e3589c5fdf757053cd60d5df8a11b8eb",
+      "sourceHash": "8d86b3eab0428e4e92043b56491c4161e27d523d14587ff46b39c83d2ad15c9f",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-kubio-notifications-2026-12-960.webp": {
+      "path": "update-kubio-notifications-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 203089,
+      "sha256": "d1435631ef674ba020cd3a30aa7b4c4bbbdddff1d5b18f6dfff27f0d576292dd",
+      "sourceHash": "77ba4f9a988c7ce4228baf57857eaeedee261ca5edc6607fc60ab4e64fe92a7e",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
     "update-m365-outage-phishing-2026-11-480.webp": {
@@ -1769,6 +1823,24 @@
       "bytes": 175701,
       "sha256": "303dc12ac619d2f624f91631f17390c8028ce432ea3cccf940285a07aa10aeff",
       "sourceHash": "764c0284cc21f83833f9cad0140c664e011ea8e08e20de86bab2affc82728af6",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-ws-pong-memory-2026-12-480.webp": {
+      "path": "update-ws-pong-memory-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 54300,
+      "sha256": "2f5ffac8c3be1f5c2b1f64c09147b545999f838d81d1a6ebc823fb59669a7c6b",
+      "sourceHash": "2bcef6dd021e6a7db5eac0207395141aa877f7c5339ee6eec6070db94fcc49dd",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-ws-pong-memory-2026-12-960.webp": {
+      "path": "update-ws-pong-memory-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 218514,
+      "sha256": "8663691f0a5ae6454c8b1a72f92e2c52961e11532c5bd8cebad1661233ed6fb0",
+      "sourceHash": "edefbb17e10d07cc46096cf910c6ceb046a6e2a8388e2e1f605135fe109ed618",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     }
   }
