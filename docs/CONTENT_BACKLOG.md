@@ -20,7 +20,7 @@
 - approved-ai-data: 公開済み（PR25/Pages40096505211、記事と入口のURL確認済み）。企業で使う個人情報と、個人向け有料版/非学習の違い。ai-data-boundariesも改訂。
 - cloud-account-safety: 実装・検証済み、公開はCI/Pages/URL確認。個人開発のクラウド管理アカウント、MFA、日常権限、復旧と料金の分離。
 - ai-review-trust: 実装・検証済み、公開はCI/Pages/URL確認。AIレビューの合格が照らす範囲、同じ版でのぶれ、確認項目と使い回しのルール（research/ai-review-replay の再現実験）。
-- uploads-and-input: 後続候補。入力と添付の保存先、種類/サイズ、公開権限、処理境界。
+- uploads-and-input: 2026-12-10、PR68の旧稿から改訂中。画像の受付・解析・保存・署名付きURL発行と取得の境界。公開は新規の独立PR・CI/Pages/通常URL確認で確定する。
 - usage-and-billing: 後続候補。APIの利用量、予算通知と利用制限、異常時の停止と復旧。
 
 前回8テーマは完了済みで、上記の深掘りまで完了したという意味ではない。次の制作順は読者の必要性と一次資料・検証可能な例で決める。

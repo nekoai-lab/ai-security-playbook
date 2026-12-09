@@ -85,6 +85,7 @@ export const series = [
       "github-guards",
       "ai-review-trust",
       "cloud-account-safety",
+      "uploads-and-input",
       "launch-checklist",
       "external-service-failures",
       "incident-response",
