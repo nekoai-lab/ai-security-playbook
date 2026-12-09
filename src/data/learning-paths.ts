@@ -18,8 +18,8 @@ export const learningPaths = [
     kind: "layers" as const,
     title: "利用者のデータと、運用を守る。",
     text: "ログインと権限を分け、公開範囲・料金・復旧の備えを確かめたい方へ。",
-    ids: ["access-control", "release-artifacts", "launch-checklist"],
-    time: "約42分",
+    ids: ["access-control", "uploads-and-input", "release-artifacts", "launch-checklist"],
+    time: "約62分",
   },
   {
     id: "ai-connections",

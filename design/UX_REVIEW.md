@@ -565,3 +565,12 @@ Main agent compared four original PNGs and 480x320 contact sheet against GitHub 
 Same final HEAD CI, matching merge tree, merge-SHA Pages deployment and all six normal production URLs/index/cards must succeed before reporting publication.
 
 Independent visual review at 3848bbb: all six top/actions and text200 page views, plus index six width/zoom conditions, have no blocking overlap/crop/readability issue. ARTEX and Kubio long fullPage captures showed repeated headers; these images are not approval evidence. Focused viewport recapture at /tmp/dec09-segmented produced 36 ARTEX and 24 Kubio segments. Reviewer actually inspected all 60 segments, confirmed continuous content from lead to footer with no repeated header, clipping or overlap, and resolved both holds. Each segment records one H1 and no horizontal overflow. Earlier fullPage repetition is capture corruption, not application rendering. Article/data/UI unchanged during recapture.
+
+## 2026-12-10 アップロード教材の残件
+
+対象原稿: 94f1dc3f909a02c72e2c7aefb57f8b06aaa06a9f。独立編集レビューはdabeeb6、図の矢印修正と冒頭短文化の独立表示再確認は32d5d801。最後の対象読者段落の短文化は主担当が意味の同一性を確認。
+
+- check/build/test成功。図・署名URL表・比較details、320/1280、文字200%の実viewport、JS無効、キーボードを独立検品。表右列へ到達可能。fullPage撮影の反復は実表示で再現せず、実viewportで確認。
+- 公開FULL:128経路×4幅、8184 passed / 8 failed / errors0 / review1024。新教材のfailed0。既存8件はcommandsの色数4幅、Claude設定とMONAIの長い英語出典各2幅。しきい値・対象は変更していない。
+- GUIDE FULL:60 passed / 4 failed / errors0。既存の色数4幅。全合格とは扱わない。
+- 証拠はmini /tmp/playbook-remaining-release、/tmp/playbook-remaining-guide-final、/tmp/remaining-independent-live。公開教材の確認項目と私的ハーネス本体は分離。

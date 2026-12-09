@@ -138,7 +138,8 @@
     "updates/zod-collection-limits-2026-12/",
     "updates/nextjs-root-param-cache-2026-12/",
     "updates/satori-svg-escape-2026-12/",
-    "updates/glob-abort-2026-12/"
+    "updates/glob-abort-2026-12/",
+    "learn/uploads-and-input/"
   ],
   "representatives": [
     "",
