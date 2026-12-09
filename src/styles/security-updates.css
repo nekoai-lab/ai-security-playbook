@@ -150,7 +150,7 @@
 .article-wrap--update .security-update--version-detail .fix-table td:last-child{white-space:normal;overflow-wrap:anywhere}
 @media(max-width:760px){
 .article-wrap--update .security-update--version-detail .fix-table tr{grid-template-columns:minmax(0,1fr)}
-.article-wrap--update .security-update--version-detail .fix-table tbody th{grid-column:1;grid-row:1;width:auto}
+.article-wrap--update .security-update--version-detail .fix-table tbody th:first-child{grid-column:1;grid-row:1;width:auto}
 .article-wrap--update .security-update--version-detail .fix-table td:last-child{grid-column:1;grid-row:2}
 .article-wrap--update .security-update--version-detail .fix-table td:nth-child(2){grid-column:1;grid-row:3}
 }
