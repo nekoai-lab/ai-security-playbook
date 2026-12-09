@@ -529,3 +529,11 @@ Independent focused index review at 362dda5 confirms long identifiers wrap at 32
 - 機械検査（Claude）: `npm run check` 0/0/0、`npm run build` 123ページ、`npm test` 全通過。`npm run design:audit` CUSTOM（記事・新着一覧・トップ × 375/1280）96 passed / 0 failed。FULL（123ページ×4幅＝492画面）7864 passed / 8 failed（error 0）。8件は既存の learn/commands の色数と、claude-code-settings-backdoor・monai-label-cairn などの行長で、今回の記事は含まない。この worktree の `dist` を `127.0.0.1:4398` の `astro preview` で配信し、`DESIGN_PREVIEW_URL` で指定した（確認後に PID で停止）。
 - 画面確認（Claude）: 記事・新着一覧・トップ × 320/375/1280 で横スクロール0、最初の Tab は「本文へスキップ」、40回の Tab で枠の無い要素は無し（最後の要素の後に body へ戻る1回のみ）、ブラウザーのエラー0。文字200%（html の font-size 200%）で横スクロール0。目視：記事 375/1280 のファーストビュー、新着一覧 1280 の先頭に 2026-12-09・専用カード（荷札を調べる猫。記事の「入手元を確かめる」と合う）。
 - 共有カード（OGP）: 更新情報は全件が共通カード `ogp/default.png`（1200×630）を使う作り。生成を確認し、og:title・og:description・og:image:alt は今回の題・要約と一致。
+
+## ARTEX の続報（2026-12-09）
+
+Codex が追記し、確認は Claude が Mac mini で実施。初回の追記は fixes 9件・actions 5件で schema の上限（8件・4件）を超えて build が落ちたため、Codex が FBI FLASH の2項目を1つにまとめ、認証基盤の確認を既存の行動項目に統合した。
+
+- 機械検査（Claude）: `npm run check` 0/0/0、`npm run build` 123ページ、`npm test` 全通過。`npm run design:audit` CUSTOM（記事・新着一覧・トップ × 375/1280）96 passed / 0 failed。FULL（123ページ×4幅＝492画面）7864 passed / 8 failed（error 0）。8件は既存の learn/commands の色数と、claude-code-settings-backdoor・monai-label-cairn の行長で、今回の記事は含まない。この worktree の `dist` を `127.0.0.1:4399` の `astro preview` で配信し、`DESIGN_PREVIEW_URL` で指定した（確認後に PID で停止）。
+- 画面確認（Claude）: 記事・新着一覧・トップ × 320/375/1280 で横スクロール0、最初の Tab は「本文へスキップ」、40回の Tab で枠の無い要素は無し、ブラウザーのエラー0。文字200%（html の font-size 200%）で横スクロール0。目視：新着一覧 1280 の先頭に 2026-12-09 の ARTEX 続報（既存の画像）、記事 375 で最終更新 2026-12-09。
+- 共有カード（OGP）: 更新情報は全件が共通カード `ogp/default.png`（1200×630）を使う作り。og:title は今回の題と一致。
