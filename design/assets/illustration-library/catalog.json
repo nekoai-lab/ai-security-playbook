@@ -1521,6 +1521,29 @@
       "hasAlpha": false,
       "record": "design/assets/illustration-library/dec09-cards.json",
       "authorization": "Direct request to publish pending articles; canonical explorer and individual card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "upload-processing-scene",
+      "title": "画像を受け取り解析して保存する場面",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/upload-processing-scene.png",
+      "preview": "public/images/upload-processing-scene-480.webp",
+      "record": "design/assets/illustration-library/upload-processing-scene-prompt.json",
+      "usage": "PR68既存個別素材を再描画せず再利用。元の顔・手足を原寸とカードサイズで検品。",
+      "deliveries": [
+        {
+          "path": "public/images/upload-processing-scene-480.webp",
+          "width": 480,
+          "height": 320
+        },
+        {
+          "path": "public/images/upload-processing-scene-960.webp",
+          "width": 960,
+          "height": 640
+        }
+      ],
+      "width": 1536,
+      "height": 1024
     }
   ],
   "deliveryManifest": "public/images/avif-delivery.json"

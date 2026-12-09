@@ -390,6 +390,21 @@
       "focalX": 0.5,
       "sourceHash": "5949dc67cfb8f2d596bafc685988b03692fce50975ddb29b68f86b929318c1cf",
       "pngHash": "c43d5822762480398e2ab377e12f3df9d6fcc227a755353e462b24b59044aa00"
+    },
+    {
+      "id": "uploads-and-input",
+      "file": "public/ogp/uploads-and-input.png",
+      "title": "アップロードの検査・保存・公開",
+      "lines": [
+        "アップロードの検査",
+        "・保存・公開"
+      ],
+      "fontSize": 64,
+      "theme": "アプリの仕組み",
+      "source": "public/images/upload-processing-scene-960.webp",
+      "focalX": 0.5,
+      "sourceHash": "9c2d5395467fb04831237a271013a2bbcf413cc5bab3baa9facf360e0f157447",
+      "pngHash": "86218d97f7b0348cdae63b8498e85a72abfaa3e95c40b623703053a505f88ce6"
     }
   ]
 }

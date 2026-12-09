@@ -43,6 +43,7 @@ export const topicGuides = {
     intro:
       "画面が動いたら、その裏で情報がどこへ渡り、どこに保存されるかをたどります。サービス名より役割を先に理解すると、秘密・権限・更新の確認先が分かります。",
     questions: [
+      { title: "画像を送れた後、誰が取り出せる？", text: "受付・解析・保存・URL発行を分け、A/Bの結果を確かめます。", lesson: "uploads-and-input", anchor: "storage" },
       {
         title: "ブラウザ・サーバー・DBは、何が違う？",
         text: "画面、処理、保存、外部APIを分けます。同じ提供元でも担当する役割は複数あります。",
@@ -165,6 +166,7 @@ export const topicGuides = {
     intro:
       "コードが動くだけでなく、相手に何が届き、どの権限で使えるかを確認します。ファイルの範囲と、サービス全体の公開・料金・復旧を分けて点検します。",
     questions: [
+      { title: "画像を送れた後、誰が取り出せる？", text: "受付・解析・保存・URL発行を分け、A/Bの結果を確かめます。", lesson: "uploads-and-input", anchor: "storage" },
       {
         title: "AIレビューが合格なら、マージしていい？",
         text: "1回の合格が照らした範囲、同じ版でのぶれ、確認項目と使い回しのルールを見ます。",

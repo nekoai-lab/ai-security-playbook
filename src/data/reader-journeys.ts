@@ -27,6 +27,7 @@ export const readerJourneys = [
       "basics",
       "api-keys",
       "access-control",
+      "uploads-and-input",
       "agent-permissions",
       "mcp-permissions",
       "release-artifacts",

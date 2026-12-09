@@ -1842,6 +1842,24 @@
       "sha256": "8663691f0a5ae6454c8b1a72f92e2c52961e11532c5bd8cebad1661233ed6fb0",
       "sourceHash": "edefbb17e10d07cc46096cf910c6ceb046a6e2a8388e2e1f605135fe109ed618",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "upload-processing-scene-480.webp": {
+      "path": "upload-processing-scene-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 37832,
+      "sha256": "9dcaf436c9802e82e5f0be9e8a040f68d2aebcb62ce4a1ccfd50c4b8386791b2",
+      "sourceHash": "27c583e65b989be09febdc8a6b4af983ee00eff545b66518adb730e179ff480e",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "upload-processing-scene-960.webp": {
+      "path": "upload-processing-scene-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 151047,
+      "sha256": "001de5d86ed2bea66579b3ece0c082544cfb847607302d5dfa44c671bcdcfd5f",
+      "sourceHash": "9c2d5395467fb04831237a271013a2bbcf413cc5bab3baa9facf360e0f157447",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     }
   }
 }
