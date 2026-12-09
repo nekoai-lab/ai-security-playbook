@@ -442,3 +442,11 @@ Update-index text200 correction: the existing DOMPurify identifier can exceed th
 カード画像の原本・生成指示は `design/assets/illustration-library/dec09-mops-card.json` に記録する。配信画像は480×320・960×640のWebPとAVIFを使う。
 
 証拠（Claude、2026-12-09）：一次資料（Socket・AIR Security）を Codex と Claude の両方が本文で照合。check 0/0/0・build 123ページ・test 全通過、design:audit CUSTOM（記事・新着一覧・トップ × 375/1280）96 passed / error 0、FULL（123ページ×4幅＝492画面）7864 passed / error 0（既存の警告8件のみ。この記事は含まない）、文字200%・キーボード（320/375/1280）・目視、OGP は共通カード `ogp/default.png`（1200×630）で og:title・description・alt が記事と一致。詳細は `design/UX_REVIEW.md` の同日の節。
+
+## ARTEX の続報（2026-12-09）
+
+既存の ARTEX 更新記事に、CrowdStrike が報告した Apereo CAS の侵害、Apereo の修正告知、Fortra の Cobalt Strike ライセンス失効を追加する。CAS の観測事実と侵入口・AI 利用に関する評価を区別し、Fortra での AI の具体的な使われ方は未公表と記す。認証基盤の更新確認、秘密の入れ替えの準備、通信制限と監視を読者の確認項目に加える。
+
+既存の記事枠・画像・URL・初回公開日を使い、更新日と確認日を12月9日とする。公開前の検証は UX_REVIEW に記録する。
+
+証拠（Claude、2026-12-09）：CAS の件は CrowdStrike（12月7日）と Apereo（9月8日）の本文を Codex と Claude の両方が照合。Fortra の2ページは Codex が本文を読み、Claude の取得は HTTP 403 で照合できなかった。check 0/0/0・build 123ページ・test 全通過、design:audit CUSTOM（記事・新着一覧・トップ × 375/1280）96 passed / error 0、FULL（123ページ×4幅＝492画面）7864 passed / error 0（既存の警告8件のみ。この記事は含まない）、文字200%・キーボード（320/375/1280）・目視、OGP は共通カード `ogp/default.png`（1200×630）で og:title が記事と一致。詳細は `design/UX_REVIEW.md` の同日の節。
