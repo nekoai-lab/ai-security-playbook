@@ -456,3 +456,6 @@ Update-index text200 correction: the existing DOMPurify identifier can exceed th
 Publish four individual incidents/advisories (ws, Kubio, Apereo CAS, Fortra). Update Node.js from announcement to available security releases; restore ARTEX to its own incident/research coverage, moving CAS/Fortra into standalone pages instead of mixing mechanisms. Preserve existing URLs, canonical illustration style and article frame. New publication/update date is December 10; primary-source/editorial review date remains the actual December 9 review date. Facts are attributed and scoped, not safety guarantees. No intake, automatic-publication, main checkout or operational configuration changes.
 
 Four distinct 3:2 cards at 480x320/960x640, cream/sepia/vermilion, exact canonical explorer references. Original PNG, prompts, roles and individual limb trace saved in dec09-cards.json. Check two forelegs, two hindlegs, one tail; face/palette/crop at original and card size. All current routes and four widths FULL, manual keyboard/text200/visual, independent manuscript and visual review, exact-head CI and normal production URLs required.
+
+## 残件の独立した脆弱性5件（2026-12-10）
+一次資料の対象・修正版、既出との差を確認。事実→読者→確認→結果別対応を独立編集レビュー。原本の探検猫を参照した別場面5枚、横3:2・480/960px・手足と顔を原寸とカード寸法で検品。全経路4幅、文字200%、キーボード、制作見本は新状態で確認する。日報や自動公開とは分離。
