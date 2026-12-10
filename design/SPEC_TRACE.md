@@ -463,3 +463,11 @@ Four distinct 3:2 cards at 480x320/960x640, cream/sepia/vermilion, exact canonic
 ## 2026-12-10 uploads lesson
 
 Complete the remaining PR68 manuscript in an isolated current-main worktree. Copy only the new lesson/diagrams/comparison/example and existing individual art; do not overwrite old shared files or reuse old audits. Start with the historical GitLab/ExifTool fact, then reader task, acceptance/processing/storage boundaries, safe dummy observation and expected results. Separate URL issuance authorization from bearer possession, mark unknowns and solo-operator escalation. Preserve current FIELD NOTES components; add real paths/series/reader journey and upload visual validation rather than exempting the lesson. Reuse existing character without redrawing; 3:2 deliveries and full ears/paws. Full route/width audit, JS-disabled functionality, keyboard, text200, images, independent editorial/visual review, exact-head CI and deployed URL evidence required.
+
+## 2026-12-10 ClickFix・暗号解析ポリシー・HCP Terraform続報
+
+| 要件 | 対象 | 確認方法 |
+| --- | --- | --- |
+| 公式発表、報道、未確認事項を出典と時点で示す | 新規2件とHashiCorp既存記事への続報 | 提供された事実確認メモとの独立編集照合 |
+| 新規2件に承認済みの異なる場面を割り当て、HashiCorpは既存画を使う | 更新一覧・詳細・素材台帳 | 480/960のWebP・AVIFと更新カード間の重複を検査 |
+| 新規の詳細2経路を公開検査に含める | review-map.json | check・build・testと公開FULL。表示、キーボード、文字200%の確認状況はUX_REVIEWに記録 |

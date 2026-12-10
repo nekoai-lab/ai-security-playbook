@@ -587,3 +587,10 @@ Independent visual review at 3848bbb: all six top/actions and text200 page views
 - 全頁JPEG撮影は長い更新一覧でChromiumのencode上限に達し停止。ハーネス既存の--no-screenshotsで同じ全経路・4幅・全判定を完走。ルールやしきい値の緩和、ページ除外はなし。目視は実viewportの分割画像と別検査で実施。
 - GUIDE FULL:60 passed / 4 failed / errors0（既存色数）。全合格とは扱わない。
 - 証拠はmini /tmp/playbook-advisories-complete、/tmp/playbook-advisories-guide-final、/tmp/advisories-table-final、/tmp/advisories-manual、/tmp/advisories-index。NIKKE/Vercel DBSCは公式現状の確認待ちで保留。
+
+## 2026-12-10 ClickFix・暗号解析ポリシー・HCP Terraform続報
+
+- 機械検査。 `npm run check` は142ファイルでエラー・警告・ヒント各0。 `npm run build` と `npm test` は `tsx` のIPCソケットで `EPERM`。該当する呼び出しを `node --import tsx` に置き換えて同じ処理を実行し、135ページのビルドと全テスト群（テスト114件、失敗0）が完了。更新カードのサイズ・重複およびAVIF配信の検査を含む。
+- 素材確認。 `agent-field-tools` と `keys-and-records` の原本SHAを台帳と照合し、台帳に登録された既存更新カードの原本と重複なし。480×320のWebP単体で構図と主要な小物の収まりを目視した。
+- 公開FULL。 `npm run design:audit -- --no-screenshots --out /tmp/kage154-full` はChromium起動時にSIGABRTで停止。プレビューも起動せず、全画面・4幅の測定、実ページの目視、キーボード、文字200%は未検証。独立編集レビューはチェック担当へ引き継ぐ。
+- チェック担当の指摘1・2を修正

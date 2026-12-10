@@ -1673,6 +1673,68 @@
       "authorization": "Direct request to publish pending articles; canonical explorer and individual card rules applied. Not a new canonical character approval."
     },
     {
+      "id": "update-clickfix-opencode-2026-12",
+      "title": "地図と道具を広げて任せる操作を考える",
+      "status": "approved-scene",
+      "approvedAt": "2026-10-25",
+      "approval": "ユーザーがcard-world-preview.htmlを確認し「いいね差し替えて」と承認。",
+      "source": "design/assets/illustration-library/sources/agent-field-tools.png",
+      "preview": "public/images/update-clickfix-opencode-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-clickfix-opencode-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "a8f94fe4118a9387e9fe8918de43dd96f410e57e911d00c7be78745b589c6b62",
+          "bytes": 67114
+        },
+        {
+          "path": "public/images/update-clickfix-opencode-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "996785b674add55a81f5690f6c69eaee046cd17424fbfc68e0a65d73349c6254",
+          "bytes": 269088
+        }
+      ],
+      "usage": "承認済みの agent-field-tools を clickfix-opencode-2026-12 の更新カードに使用。記事の概念的な挿絵。",
+      "sha256": "51a95ae08ca04395f527c73d0fdee54c124835f6354e9230267cd01927e0abf1",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 4240319,
+      "hasAlpha": false
+    },
+    {
+      "id": "update-anthropic-cryptanalysis-policy-2026-12",
+      "title": "山小屋の棚からキーと記録を見渡す",
+      "status": "approved-scene",
+      "approvedAt": "2026-10-25",
+      "approval": "ユーザーがcard-world-preview.htmlを確認し「いいね差し替えて」と承認。",
+      "source": "design/assets/illustration-library/sources/keys-and-records.png",
+      "preview": "public/images/update-anthropic-cryptanalysis-policy-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-anthropic-cryptanalysis-policy-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "a1924b404cecf61a9576d19d31a4ccc5f13f7e46e6ca4d11e7022347c2e4fd3f",
+          "bytes": 65250
+        },
+        {
+          "path": "public/images/update-anthropic-cryptanalysis-policy-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "10927c99c42c127b7152952f54d2694ab03b9e7da2a522a9b0195e4aa5fcdbe3",
+          "bytes": 261376
+        }
+      ],
+      "usage": "承認済みの keys-and-records を anthropic-cryptanalysis-policy-2026-12 の更新カードに使用。記事の概念的な挿絵。",
+      "sha256": "27dd72f2de965ee06ba59c7e1f351c01f8a7feaec0f1601a4f20a5b06971b7b2",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 4264502,
+      "hasAlpha": false
+    },
+    {
       "id": "upload-processing-scene",
       "title": "画像を受け取り解析して保存する場面",
       "status": "derived-for-authorized-article",
