@@ -1,0 +1,76 @@
+{
+  "id": "anthropic-cryptanalysis-policy-2026-12",
+  "title": "Anthropic、暗号への新しい攻撃手法の開発を利用ポリシーで禁止",
+  "summary": "Anthropicは12月8日、広く使われる暗号への新しい攻撃手法の開発を禁止し、Claudeの3モデルで安全対策を有効にしました。通常の実装・設定作業が止まったときの確認先も整理します。",
+  "product": "Anthropic・Claude",
+  "announced": "2026-12-08",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "reviewed": "2026-12-10",
+  "image": "update-anthropic-cryptanalysis-policy-2026-12",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "禁止される作業と適用モデル",
+      "detail": "Anthropicは、実際に広く使われる暗号を破る新規・改良手法や、その安全性が依存する数学的問題を解く新規・改良手法の開発を禁止しました。Claude Opus 5.5、Fable 5.2、Mythos 5.2で安全対策を有効にし、Cyber Verification Programの参加者を含む全顧客に適用すると説明しています。",
+      "versions": "Anthropic利用ポリシー・変更告知（12月8日）"
+    },
+    {
+      "area": "実装や設定の作業も一部止まる可能性",
+      "detail": "Anthropicは、暗号を使う実装の脆弱性発見、設定修正、暗号化の追加を制限する意図はないと説明しています。許容される作業の一部もブロックされ得ます。同社は安全対策の影響を受けるOpusセッション全体を0.006%未満と予測しています。誤ブロック単独の割合や実測値は示していません。",
+      "versions": "Anthropicの変更告知（12月8日）"
+    },
+    {
+      "area": "共同声明と耐量子暗号への移行勧告",
+      "detail": "OpenAIとAnthropicは、未公開モデルの試験中に各社が暗号の基礎となる数学の弱点を独立に見つけたと共同声明で発表しました。両社はNISTの耐量子暗号標準には影響しないと説明しています。米国家安全保障局（NSA）は12月2日、国家安全保障システムの所有者・運用者・ベンダーに、量子計算機による攻撃に備える耐量子暗号への移行を急ぐよう勧告しました。",
+      "versions": "OpenAI・Anthropic共同声明（12月5日）、NSA発表（12月2日）"
+    }
+  ],
+  "scope": "AIサービスを使って暗号の実装や設定を扱う開発者・運用担当者が対象です。",
+  "limitations": "共同声明は具体的な方式や弱点の詳細を明らかにしておらず、通信や署名への実用上の影響は確認できていません。楕円曲線暗号（ECC）への言及は、BleepingComputerがThe New York Timesの報道として伝えたものです。確認した公式発表では方式を特定していません。",
+  "actions": [
+    {
+      "title": "利用中のサービスのポリシー変更を追う",
+      "detail": "利用ポリシーと変更告知で、発効日、対象モデル、禁止される作業を確認します。チームで使う場合は、作業手順の参照先も更新します。"
+    },
+    {
+      "title": "実装や設定の作業が止まったら対象範囲を確認する",
+      "detail": "正当な実装や設定の作業が止まったら、作業の目的と該当するポリシーを照合し、秘密情報を除いて状況を記録します。担当者やサービスのサポートに確認し、必要な作業は製品の公式文書や担当者レビューで進めます。"
+    },
+    {
+      "title": "耐量子暗号への移行計画を確認する",
+      "detail": "暗号の運用担当は、自組織で使う暗号と依存先を把握し、製品ベンダーの対応予定や自組織の移行計画を確認します。今回のNSA勧告は国家安全保障システムが対象です。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anthropic利用ポリシー（12月8日発効）",
+      "url": "https://www.anthropic.com/legal/aup"
+    },
+    {
+      "title": "Anthropicの安全対策告知（12月8日）",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    },
+    {
+      "title": "共同声明（Anthropic、12月5日）",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "title": "共同声明（OpenAI、12月5日）",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+      "title": "NSAの耐量子暗号への移行勧告（12月2日）",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+      "title": "BleepingComputerの報道（12月8日）",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+    }
+  ],
+  "related": [
+    "approved-ai-data",
+    "dependency-updates"
+  ]
+}

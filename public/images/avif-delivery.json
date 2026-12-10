@@ -574,6 +574,24 @@
       "sourceHash": "2ea4a56e3bbb7d1549942c1f464613f1c5f66fb2ed30647f3828b585958c86b5",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-anthropic-cryptanalysis-policy-2026-12-480.webp": {
+      "path": "update-anthropic-cryptanalysis-policy-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 48325,
+      "sha256": "598a300d8aff174f4f882729fe89fdc449f24fae633d9b616229e60dfc6bd33f",
+      "sourceHash": "a1924b404cecf61a9576d19d31a4ccc5f13f7e46e6ca4d11e7022347c2e4fd3f",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-anthropic-cryptanalysis-policy-2026-12-960.webp": {
+      "path": "update-anthropic-cryptanalysis-policy-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 195606,
+      "sha256": "0c02a652d2a5ccb07ead39d472cec331c5e90cb76a34eb1fac8d2d0ef24431e5",
+      "sourceHash": "10927c99c42c127b7152952f54d2694ab03b9e7da2a522a9b0195e4aa5fcdbe3",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-apereo-cas-auth-secrets-2026-12-480.webp": {
       "path": "update-apereo-cas-auth-secrets-2026-12-480.avif",
       "width": 480,
@@ -743,6 +761,24 @@
       "bytes": 213005,
       "sha256": "ce6afe87c51d57882d3fdeb12c16f7f4b09556300a2bcd673f5687690f4f43a4",
       "sourceHash": "cff51ace8df31b0af766e6177641865af2eaeaa4532046b6a1d772c5f6b3e4d6",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-clickfix-opencode-2026-12-480.webp": {
+      "path": "update-clickfix-opencode-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 52398,
+      "sha256": "e7b0d609d04c4461928e1cc2ce315391c683ad69ed59e4f693df8baf096eb55e",
+      "sourceHash": "a8f94fe4118a9387e9fe8918de43dd96f410e57e911d00c7be78745b589c6b62",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-clickfix-opencode-2026-12-960.webp": {
+      "path": "update-clickfix-opencode-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 207629,
+      "sha256": "451bc816f00a1624596ec8d1a41fd2880c92820526fd75198587eaaa8ab29773",
+      "sourceHash": "996785b674add55a81f5690f6c69eaee046cd17424fbfc68e0a65d73349c6254",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
     "update-coinbase-deepfake-2026-11-480.webp": {

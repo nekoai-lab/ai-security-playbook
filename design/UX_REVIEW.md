@@ -587,3 +587,16 @@ Independent visual review at 3848bbb: all six top/actions and text200 page views
 - 全頁JPEG撮影は長い更新一覧でChromiumのencode上限に達し停止。ハーネス既存の--no-screenshotsで同じ全経路・4幅・全判定を完走。ルールやしきい値の緩和、ページ除外はなし。目視は実viewportの分割画像と別検査で実施。
 - GUIDE FULL:60 passed / 4 failed / errors0（既存色数）。全合格とは扱わない。
 - 証拠はmini /tmp/playbook-advisories-complete、/tmp/playbook-advisories-guide-final、/tmp/advisories-table-final、/tmp/advisories-manual、/tmp/advisories-index。NIKKE/Vercel DBSCは公式現状の確認待ちで保留。
+
+## 2026-12-10 ClickFix・暗号解析ポリシー・HCP Terraform続報
+
+- 機械検査。 `npm run check` は142ファイルでエラー・警告・ヒント各0。 `npm run build` と `npm test` は `tsx` のIPCソケットで `EPERM`。該当する呼び出しを `node --import tsx` に置き換えて同じ処理を実行し、135ページのビルドと全テスト群（テスト114件、失敗0）が完了。更新カードのサイズ・重複およびAVIF配信の検査を含む。
+- 素材確認。 `agent-field-tools` と `keys-and-records` の原本SHAを台帳と照合し、台帳に登録された既存更新カードの原本と重複なし。480×320のWebP単体で構図と主要な小物の収まりを目視した。
+- 公開FULL。 `npm run design:audit -- --no-screenshots --out /tmp/kage154-full` はChromium起動時にSIGABRTで停止。プレビューも起動せず、全画面・4幅の測定、実ページの目視、キーボード、文字200%は未検証。独立編集レビューはチェック担当へ引き継ぐ。
+- チェック担当の指摘1・2を修正
+- チェック担当（Claude）の検証（Mac mini、preview 127.0.0.1:4541）。`npm run check` 0/0/0、`npm run build` 135ページ、`npm test` 全通過（tsx の IPC 制約は作る担当のサンドボックスだけで、通常の実行では発生しない）。
+- design:audit 375・1280：トップ・新規2件・HashiCorp の詳細は各 32 passed / error 0。更新一覧は全頁撮影が 375 幅で高さ 65,550px になり Chromium の上限（65,535px）で停止（本番の一覧は 64,200px で通る）。一覧は FULL `--no-screenshots` で確認。
+- FULL `--no-screenshots`（全経路・4幅）：8632 passed / 8 failed（error 0、既存の警告）/ 1080 review。
+- 更新一覧 375・1280：横はみ出し 0、新規2件と HashiCorp のカード画像が読み込まれる。トップの新着（最新1件）は Anthropic の記事。文字200%（320・375、詳細3件）横はみ出し 0。キーボードのフォーカス枠 3px。カードの目視（1280）で構図・余白に崩れなし。
+- OGP：更新情報は共通の `ogp/default.png`（1200×630）。og:title は記事の題と一致。
+- 残る課題：更新一覧が長く、375 幅の全頁撮影が Chromium の上限を超える。一覧の分割か撮影方法の見直しが要る（この変更では扱わない）。

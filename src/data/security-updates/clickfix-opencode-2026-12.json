@@ -1,0 +1,61 @@
+{
+  "id": "clickfix-opencode-2026-12",
+  "title": "偽の認証を入口に、正規のAIエージェントOpenCodeを悪用",
+  "summary": "Microsoftは、偽の認証でWindowsの利用者にコマンドを実行させ、正規のOpenCodeに自然文で情報収集を指示する手口を報告しました。見覚えのない拡張機能や自動実行の設定を確認します。",
+  "product": "Windows・OpenCode",
+  "announced": "2026-12-08",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "reviewed": "2026-12-10",
+  "image": "update-clickfix-opencode-2026-12",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "コマンド実行を求める偽の認証",
+      "detail": "Microsoft Threat Intelligenceは、暗号資産の価格ページへ進むように見せかけた偽のCAPTCHA（人間かどうかを確かめる認証）を報告しました。利用者をコマンド実行へ誘導するClickFixと呼ばれる手口です。",
+      "versions": "Microsoftの調査（12月8日）"
+    },
+    {
+      "area": "正規のエージェントに自然文で情報収集を指示",
+      "detail": "Microsoftによると、偽のブラウザー拡張機能とともに正規のコーディングエージェントOpenCodeが導入され、自然文の指示で情報収集に使われました。解析した指示の一つは、システム情報とChrome・EdgeのCookieデータの収集・送信を求めていました。OpenCode自体の脆弱性ではなく、正規アプリの悪用です。",
+      "versions": "Microsoftの調査（12月8日）、BleepingComputerの報道（12月9日）"
+    },
+    {
+      "area": "自動実行の設定も調べる理由",
+      "detail": "Microsoftは、スケジュールタスク（決まった時刻や間隔で処理を実行する設定）が拡張機能やAIタスクランナーを維持する仕組みを確認しました。",
+      "versions": "Microsoftの調査（12月8日）"
+    }
+  ],
+  "scope": "ブラウザーでコマンド実行を求める認証画面を見た人と、Windows端末を管理する人が対象です。",
+  "limitations": "解析された指示どおりにデータの送信が成功したかは確認できていません。パスワードやウォレット、二要素認証の情報を狙う別の指示も見つかりましたが、Microsoftは調査対象のWindowsでその使用を観測していません。macOSでの観測は確認できていません。",
+  "actions": [
+    {
+      "title": "コマンド実行を求める認証を拒否する",
+      "detail": "認証画面から端末でのコマンド実行を求められたら、実行せずに画面を閉じます。すでに実行した場合は繰り返さず、表示された画面や時刻を記録して端末の管理担当へ連絡します。"
+    },
+    {
+      "title": "拡張機能・AIエージェント・スケジュールタスクを棚卸しする",
+      "detail": "端末の一覧を承認済みの構成と照合し、見覚えのない拡張機能、AIエージェント、その自動実行設定を管理担当と確認します。Microsoftは完全な除去には拡張機能、AIタスクランナー、スケジュールタスクの3つの削除が必要と説明しています。Microsoftの原報に削除順の指定はありません。"
+    },
+    {
+      "title": "Windowsのスクリプト実行とログ設定を確認する",
+      "detail": "Microsoftは未許可スクリプトの実行制限とPowerShellのスクリプトブロックログ（実行されたスクリプトの内容を記録する機能）の有効化を推奨しています。管理担当は、適用可能な環境ではConstrained Language Mode（PowerShellで使える機能を制限するモード）も検討します。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Threat Intelligenceの調査（12月8日）",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+      "title": "BleepingComputerの報道（12月9日）",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+    }
+  ],
+  "related": [
+    "commands",
+    "agent-permissions",
+    "incident-response"
+  ]
+}
