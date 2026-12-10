@@ -25,7 +25,7 @@ const isReport=isBrief||isExternal||isCursor||update.id==="tailworm-2026-10"||is
 const headings=[{slug:"fixes-title",text:isBrief?"何が分かった？":isReport?"報告と確認の状況":"主な修正"},{slug:"scope-title",text:isBrief?"まず確認する場所":isCursor?"画面で確認する":"自分にも関係する？"},{slug:"actions-title",text:"必要な対応"},{slug:"related-title",text:"詳しい手順"},{slug:"official",text:isBrief||isWarp||isExternal?"出典と確認範囲":"公式情報"}];
 ---
 <Shell title={update.title} description={update.summary} articleId={`update-${update.id}`} articleMetadata={{published:update.published,updated:update.updated}} breadcrumbs={[{name:"新着・更新",path:`${base}/updates/`},{name:update.product,path:`${base}/updates/${update.id}/`}] }>
-<ArticleFrame variant="update" headings={headings} bodyClass={`security-update${isBrief ? " security-update--brief" : ""}${isReport ? " security-update--tailworm" : ""}`} headerClass="article-header--narrative">
+<ArticleFrame variant="update" headings={headings} bodyClass={`security-update${["vite-deny-2026-12","zod-collection-limits-2026-12","nextjs-root-param-cache-2026-12","satori-svg-escape-2026-12","glob-abort-2026-12"].includes(update.id) ? " security-update--version-detail" : ""}${isBrief ? " security-update--brief" : ""}${isReport ? " security-update--tailworm" : ""}`} headerClass="article-header--narrative">
 <nav slot="breadcrumbs" class="crumbs" aria-label="パンくず"><a href={`${base}/updates/`}>新着・更新</a><span aria-hidden="true">/</span><span aria-current="page">{update.product}</span></nav>
 <Fragment slot="header">
 <p class="eyebrow">SECURITY UPDATE / {update.product}</p>

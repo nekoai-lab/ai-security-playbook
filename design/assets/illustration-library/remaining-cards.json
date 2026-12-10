@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-10",
+  "mode": "built-in image_gen; reference-guided generation",
+  "canonical": "https://github.com/nekoai-lab/tsukineko-brand/tree/main/characters/playbook-explorer",
+  "rows": [
+    {
+      "id": "vite-deny",
+      "prompt": "Create one landscape 3:2 editorial illustration for AI Security Playbook, no text, no logo, no border. Match the SAME black explorer kitten in references: reference1 maintenance-lookout is canonical low compact body, fine engraved fur and cream paper texture; reference2 API scene and reference3 approved six faces are feline facial identity. Cream paper, near-black sepia engraved ink, vermilion ONLY backpack, rolled mat, tiny props. No blue sky, broad colored surfaces, human hands, human shoulders, clothing, long human body. Exactly two front paws, two hind paws, one unbranched tail, each limb anatomically continuous, no extra gripping arm or duplicated grounded paw. Cute serious naturally feline face, short muzzle, triangular ears. Mountain woodland mechanical hut world. Humorous physical interaction with prop, never laughing at victims. Keep all ears/paws/main props inside generous edges. Cat low on all FOUR paws at a small fenced archive window, a surprisingly long blank paper ribbon sneaks around closed shutters and tickles its whiskers; cat scrutinizes ribbon with head, not hands. Two front paws planted visibly, two hind paws supporting low body, tail curved once. Oblique view of hut veranda, no generic workbench.",
+      "articleId": "vite-deny-2026-12",
+      "source": "design/assets/illustration-library/sources/update-vite-deny-2026-12.png",
+      "sha256": "d4e1a6789eae742eca7ec629fbcaa7fc7ca302649d08bae878c92c26689710e0",
+      "references": {
+        "maintenance-lookout": "generation reference 1; low body/palette/texture",
+        "api-key-scene": "generation reference 2; original face",
+        "explorer-cat-expressions-original-style": "generation reference 3 and visual inspection; A/F facial consistency"
+      },
+      "inspection": {
+        "anatomy": "Two forelegs and two hind legs traced to shoulders/hips; one unbranched tail. Standing scenes have four supported paws; seated scenes have two forepaws only on prop and hind paws under hips. No third foreleg.",
+        "method": "Main agent visual inspection at original and 480x320; not user approval",
+        "face": "Natural feline muzzle, eyes, ears, short paws compared with canonical references",
+        "palette": "Cream paper, near-black sepia ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/main props inside 3:2 frame",
+        "repairs": "No raster repair needed"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-vite-deny-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "07d5ce1d632b7784ef383aa8fe9796d06d782f83fe8b6c24873045a692c254cf",
+          "bytes": 69656
+        },
+        {
+          "path": "public/images/update-vite-deny-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "5ea41e876bf8d0fe6606e6e6974dd7b8f6d37dc70039743087be113ccd3c664d",
+          "bytes": 286408
+        }
+      ]
+    },
+    {
+      "id": "zod-collection-limits",
+      "prompt": "Create one landscape 3:2 editorial illustration for AI Security Playbook, no text, no logo, no border. Match the SAME black explorer kitten in references: reference1 maintenance-lookout is canonical low compact body, fine engraved fur and cream paper texture; reference2 API scene and reference3 approved six faces are feline facial identity. Cream paper, near-black sepia engraved ink, vermilion ONLY backpack, rolled mat, tiny props. No blue sky, broad colored surfaces, human hands, human shoulders, clothing, long human body. Exactly two front paws, two hind paws, one unbranched tail, each limb anatomically continuous, no extra gripping arm or duplicated grounded paw. Cute serious naturally feline face, short muzzle, triangular ears. Mountain woodland mechanical hut world. Humorous physical interaction with prop, never laughing at victims. Keep all ears/paws/main props inside generous edges. Cat sits with hind paws tucked visibly beneath body, its TWO front paws braced against a small gate on a wooden chute. An absurdly tall neat stack of tiny blank cards waits upstream outside gate; just one card passes. Cat peers sideways at tower. No third arm, no tool held. Close diagonal composition, cream ink texture.",
+      "articleId": "zod-collection-limits-2026-12",
+      "source": "design/assets/illustration-library/sources/update-zod-collection-limits-2026-12.png",
+      "sha256": "6ca20af284f5d7749e8e14f56dc97d4ba54a17ae8dd8255645e83946063e9a11",
+      "references": {
+        "maintenance-lookout": "generation reference 1; low body/palette/texture",
+        "api-key-scene": "generation reference 2; original face",
+        "explorer-cat-expressions-original-style": "generation reference 3 and visual inspection; A/F facial consistency"
+      },
+      "inspection": {
+        "anatomy": "Two forelegs and two hind legs traced to shoulders/hips; one unbranched tail. Standing scenes have four supported paws; seated scenes have two forepaws only on prop and hind paws under hips. No third foreleg.",
+        "method": "Main agent visual inspection at original and 480x320; not user approval",
+        "face": "Natural feline muzzle, eyes, ears, short paws compared with canonical references",
+        "palette": "Cream paper, near-black sepia ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/main props inside 3:2 frame",
+        "repairs": "No raster repair needed"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-zod-collection-limits-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "cd51ae4ceff331e0843445e9ea19a49769d523e24c6c635be4b73ca9206c9b37",
+          "bytes": 69452
+        },
+        {
+          "path": "public/images/update-zod-collection-limits-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "93a0ddd25bfbf1a41b43588d165bebbee58b6faa704add71a6d3d7a0d4eb6000",
+          "bytes": 281774
+        }
+      ]
+    },
+    {
+      "id": "nextjs-root-param-cache",
+      "prompt": "Create one landscape 3:2 editorial illustration for AI Security Playbook, no text, no logo, no border. Match the SAME black explorer kitten in references: reference1 maintenance-lookout is canonical low compact body, fine engraved fur and cream paper texture; reference2 API scene and reference3 approved six faces are feline facial identity. Cream paper, near-black sepia engraved ink, vermilion ONLY backpack, rolled mat, tiny props. No blue sky, broad colored surfaces, human hands, human shoulders, clothing, long human body. Exactly two front paws, two hind paws, one unbranched tail, each limb anatomically continuous, no extra gripping arm or duplicated grounded paw. Cute serious naturally feline face, short muzzle, triangular ears. Mountain woodland mechanical hut world. Humorous physical interaction with prop, never laughing at victims. Keep all ears/paws/main props inside generous edges. Cat stands on all FOUR short paws sniffing a wooden sorting cabinet with two pigeonholes, one with a mountain engraving, one with tree engraving. A single springy blank paper curls from one compartment into the other and lightly touches cat nose. Low compact cat on left, tall cabinet on right. Paws all naturally supported.",
+      "articleId": "nextjs-root-param-cache-2026-12",
+      "source": "design/assets/illustration-library/sources/update-nextjs-root-param-cache-2026-12.png",
+      "sha256": "358210bcccd1d931fc0ddd4769bf25d84f6be0b75bc24b81b746c903c7b73b32",
+      "references": {
+        "maintenance-lookout": "generation reference 1; low body/palette/texture",
+        "api-key-scene": "generation reference 2; original face",
+        "explorer-cat-expressions-original-style": "generation reference 3 and visual inspection; A/F facial consistency"
+      },
+      "inspection": {
+        "anatomy": "Two forelegs and two hind legs traced to shoulders/hips; one unbranched tail. Standing scenes have four supported paws; seated scenes have two forepaws only on prop and hind paws under hips. No third foreleg.",
+        "method": "Main agent visual inspection at original and 480x320; not user approval",
+        "face": "Natural feline muzzle, eyes, ears, short paws compared with canonical references",
+        "palette": "Cream paper, near-black sepia ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/main props inside 3:2 frame",
+        "repairs": "No raster repair needed"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-nextjs-root-param-cache-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "adad78632bdc3593249d8fb0e89ccd7ef1f2cc7ac7fecb526f06e99995e73d71",
+          "bytes": 69828
+        },
+        {
+          "path": "public/images/update-nextjs-root-param-cache-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "1416630e35d2fdc52a1bbb7bd5e93a9ca9725409c502b42ff66dc142180ca168",
+          "bytes": 292814
+        }
+      ]
+    },
+    {
+      "id": "satori-svg-escape",
+      "prompt": "Create one landscape 3:2 editorial illustration for AI Security Playbook, no text, no logo, no border. Match the SAME black explorer kitten in references: reference1 maintenance-lookout is canonical low compact body, fine engraved fur and cream paper texture; reference2 API scene and reference3 approved six faces are feline facial identity. Cream paper, near-black sepia engraved ink, vermilion ONLY backpack, rolled mat, tiny props. No blue sky, broad colored surfaces, human hands, human shoulders, clothing, long human body. Exactly two front paws, two hind paws, one unbranched tail, each limb anatomically continuous, no extra gripping arm or duplicated grounded paw. Cute serious naturally feline face, short muzzle, triangular ears. Mountain woodland mechanical hut world. Humorous physical interaction with prop, never laughing at victims. Keep all ears/paws/main props inside generous edges. Cat low on all FOUR paws leans toward a wooden picture frame on easel; a flat engraved tree drawing on blank paper has grown a tiny paper branch outside its frame and tickles kitten whisker. Amused skeptical cat expression canonical referenceA/C. Frame on left cat right, landscape mountain background subdued. No paw holding frame.",
+      "articleId": "satori-svg-escape-2026-12",
+      "source": "design/assets/illustration-library/sources/update-satori-svg-escape-2026-12.png",
+      "sha256": "c2630939e4931d50cb59e3d523d1815145d2b28508c247bf6dc6a1cbb4b43acf",
+      "references": {
+        "maintenance-lookout": "generation reference 1; low body/palette/texture",
+        "api-key-scene": "generation reference 2; original face",
+        "explorer-cat-expressions-original-style": "generation reference 3 and visual inspection; A/F facial consistency"
+      },
+      "inspection": {
+        "anatomy": "Two forelegs and two hind legs traced to shoulders/hips; one unbranched tail. Standing scenes have four supported paws; seated scenes have two forepaws only on prop and hind paws under hips. No third foreleg.",
+        "method": "Main agent visual inspection at original and 480x320; not user approval",
+        "face": "Natural feline muzzle, eyes, ears, short paws compared with canonical references",
+        "palette": "Cream paper, near-black sepia ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/main props inside 3:2 frame",
+        "repairs": "No raster repair needed"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-satori-svg-escape-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "7af7a0c70915b118e5870b04f77d82e806e0431a9eb535dcfa785a9f7aca4777",
+          "bytes": 66532
+        },
+        {
+          "path": "public/images/update-satori-svg-escape-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "86ce0e2944be76eebedf853998f944a36b45eebf93fb4b44ef8fe1e0ab25ae5b",
+          "bytes": 276692
+        }
+      ]
+    },
+    {
+      "id": "glob-abort",
+      "prompt": "Create one landscape 3:2 editorial illustration for AI Security Playbook, no text, no logo, no border. Match the SAME black explorer kitten in references: reference1 maintenance-lookout is canonical low compact body, fine engraved fur and cream paper texture; reference2 API scene and reference3 approved six faces are feline facial identity. Cream paper, near-black sepia engraved ink, vermilion ONLY backpack, rolled mat, tiny props. No blue sky, broad colored surfaces, human hands, human shoulders, clothing, long human body. Exactly two front paws, two hind paws, one unbranched tail, each limb anatomically continuous, no extra gripping arm or duplicated grounded paw. Cute serious naturally feline face, short muzzle, triangular ears. Mountain woodland mechanical hut world. Humorous physical interaction with prop, never laughing at victims. Keep all ears/paws/main props inside generous edges. Cat sitting on its two hind paws at a wooden map cabinet, TWO front paws pulling a single vermilion stop lever. Tiny mechanical bootprints still continue down a winding paper strip behind cabinet, cat looking baffled at trail. Both front paws attached to shoulders and solely at lever, no extra grounded forepaw. Wide hillside woodland station scene.",
+      "articleId": "glob-abort-2026-12",
+      "source": "design/assets/illustration-library/sources/update-glob-abort-2026-12.png",
+      "sha256": "5a403b8ea073dc121a5d34d498fc11fd2f928c481a955a8a75b96b0ca9e05021",
+      "references": {
+        "maintenance-lookout": "generation reference 1; low body/palette/texture",
+        "api-key-scene": "generation reference 2; original face",
+        "explorer-cat-expressions-original-style": "generation reference 3 and visual inspection; A/F facial consistency"
+      },
+      "inspection": {
+        "anatomy": "Two forelegs and two hind legs traced to shoulders/hips; one unbranched tail. Standing scenes have four supported paws; seated scenes have two forepaws only on prop and hind paws under hips. No third foreleg.",
+        "method": "Main agent visual inspection at original and 480x320; not user approval",
+        "face": "Natural feline muzzle, eyes, ears, short paws compared with canonical references",
+        "palette": "Cream paper, near-black sepia ink, vermilion backpack and limited props",
+        "crop": "Full ears/paws/main props inside 3:2 frame",
+        "repairs": "No raster repair needed"
+      },
+      "deliveries": [
+        {
+          "path": "public/images/update-glob-abort-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "2ae141252cda221a40ecf7129144a9d446d4cac570dfc11000043619e4fae9e1",
+          "bytes": 70680
+        },
+        {
+          "path": "public/images/update-glob-abort-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "5dd00a0f1971618f8149eb194690f804f556c9f7b8949115cf5213485c2764a5",
+          "bytes": 296830
+        }
+      ]
+    }
+  ]
+}

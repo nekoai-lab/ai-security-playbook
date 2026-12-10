@@ -1523,6 +1523,156 @@
       "authorization": "Direct request to publish pending articles; canonical explorer and individual card rules applied. Not a new canonical character approval."
     },
     {
+      "id": "update-vite-deny-2026-12",
+      "title": "vite-deny editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-vite-deny-2026-12.png",
+      "preview": "public/images/update-vite-deny-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-vite-deny-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "07d5ce1d632b7784ef383aa8fe9796d06d782f83fe8b6c24873045a692c254cf",
+          "bytes": 69656
+        },
+        {
+          "path": "public/images/update-vite-deny-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "5ea41e876bf8d0fe6606e6e6974dd7b8f6d37dc70039743087be113ccd3c664d",
+          "bytes": 286408
+        }
+      ],
+      "sha256": "d4e1a6789eae742eca7ec629fbcaa7fc7ca302649d08bae878c92c26689710e0",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 4563042,
+      "hasAlpha": false,
+      "record": "design/assets/illustration-library/remaining-cards.json",
+      "authorization": "Direct request to publish pending articles; canonical explorer and individual card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-zod-collection-limits-2026-12",
+      "title": "zod-collection-limits editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-zod-collection-limits-2026-12.png",
+      "preview": "public/images/update-zod-collection-limits-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-zod-collection-limits-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "cd51ae4ceff331e0843445e9ea19a49769d523e24c6c635be4b73ca9206c9b37",
+          "bytes": 69452
+        },
+        {
+          "path": "public/images/update-zod-collection-limits-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "93a0ddd25bfbf1a41b43588d165bebbee58b6faa704add71a6d3d7a0d4eb6000",
+          "bytes": 281774
+        }
+      ],
+      "sha256": "6ca20af284f5d7749e8e14f56dc97d4ba54a17ae8dd8255645e83946063e9a11",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 4560067,
+      "hasAlpha": false,
+      "record": "design/assets/illustration-library/remaining-cards.json",
+      "authorization": "Direct request to publish pending articles; canonical explorer and individual card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-nextjs-root-param-cache-2026-12",
+      "title": "nextjs-root-param-cache editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-nextjs-root-param-cache-2026-12.png",
+      "preview": "public/images/update-nextjs-root-param-cache-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-nextjs-root-param-cache-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "adad78632bdc3593249d8fb0e89ccd7ef1f2cc7ac7fecb526f06e99995e73d71",
+          "bytes": 69828
+        },
+        {
+          "path": "public/images/update-nextjs-root-param-cache-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "1416630e35d2fdc52a1bbb7bd5e93a9ca9725409c502b42ff66dc142180ca168",
+          "bytes": 292814
+        }
+      ],
+      "sha256": "358210bcccd1d931fc0ddd4769bf25d84f6be0b75bc24b81b746c903c7b73b32",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 4379943,
+      "hasAlpha": false,
+      "record": "design/assets/illustration-library/remaining-cards.json",
+      "authorization": "Direct request to publish pending articles; canonical explorer and individual card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-satori-svg-escape-2026-12",
+      "title": "satori-svg-escape editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-satori-svg-escape-2026-12.png",
+      "preview": "public/images/update-satori-svg-escape-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-satori-svg-escape-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "7af7a0c70915b118e5870b04f77d82e806e0431a9eb535dcfa785a9f7aca4777",
+          "bytes": 66532
+        },
+        {
+          "path": "public/images/update-satori-svg-escape-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "86ce0e2944be76eebedf853998f944a36b45eebf93fb4b44ef8fe1e0ab25ae5b",
+          "bytes": 276692
+        }
+      ],
+      "sha256": "c2630939e4931d50cb59e3d523d1815145d2b28508c247bf6dc6a1cbb4b43acf",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 4474353,
+      "hasAlpha": false,
+      "record": "design/assets/illustration-library/remaining-cards.json",
+      "authorization": "Direct request to publish pending articles; canonical explorer and individual card rules applied. Not a new canonical character approval."
+    },
+    {
+      "id": "update-glob-abort-2026-12",
+      "title": "glob-abort editorial scene",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-glob-abort-2026-12.png",
+      "preview": "public/images/update-glob-abort-2026-12-480.webp",
+      "deliveries": [
+        {
+          "path": "public/images/update-glob-abort-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "2ae141252cda221a40ecf7129144a9d446d4cac570dfc11000043619e4fae9e1",
+          "bytes": 70680
+        },
+        {
+          "path": "public/images/update-glob-abort-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "5dd00a0f1971618f8149eb194690f804f556c9f7b8949115cf5213485c2764a5",
+          "bytes": 296830
+        }
+      ],
+      "sha256": "5a403b8ea073dc121a5d34d498fc11fd2f928c481a955a8a75b96b0ca9e05021",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 4515622,
+      "hasAlpha": false,
+      "record": "design/assets/illustration-library/remaining-cards.json",
+      "authorization": "Direct request to publish pending articles; canonical explorer and individual card rules applied. Not a new canonical character approval."
+    },
+    {
       "id": "upload-processing-scene",
       "title": "画像を受け取り解析して保存する場面",
       "status": "derived-for-authorized-article",

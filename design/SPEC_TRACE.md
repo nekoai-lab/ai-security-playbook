@@ -457,6 +457,9 @@ Publish four individual incidents/advisories (ws, Kubio, Apereo CAS, Fortra). Up
 
 Four distinct 3:2 cards at 480x320/960x640, cream/sepia/vermilion, exact canonical explorer references. Original PNG, prompts, roles and individual limb trace saved in dec09-cards.json. Check two forelegs, two hindlegs, one tail; face/palette/crop at original and card size. All current routes and four widths FULL, manual keyboard/text200/visual, independent manuscript and visual review, exact-head CI and normal production URLs required.
 
+## 残件の独立した脆弱性5件（2026-12-10）
+一次資料の対象・修正版、既出との差を確認。事実→読者→確認→結果別対応を独立編集レビュー。原本の探検猫を参照した別場面5枚、横3:2・480/960px・手足と顔を原寸とカード寸法で検品。全経路4幅、文字200%、キーボード、制作見本は新状態で確認する。日報や自動公開とは分離。
+
 ## 2026-12-10 uploads lesson
 
 Complete the remaining PR68 manuscript in an isolated current-main worktree. Copy only the new lesson/diagrams/comparison/example and existing individual art; do not overwrite old shared files or reuse old audits. Start with the historical GitLab/ExifTool fact, then reader task, acceptance/processing/storage boundaries, safe dummy observation and expected results. Separate URL issuance authorization from bearer possession, mark unknowns and solo-operator escalation. Preserve current FIELD NOTES components; add real paths/series/reader journey and upload visual validation rather than exempting the lesson. Reuse existing character without redrawing; 3:2 deliveries and full ears/paws. Full route/width audit, JS-disabled functionality, keyboard, text200, images, independent editorial/visual review, exact-head CI and deployed URL evidence required.

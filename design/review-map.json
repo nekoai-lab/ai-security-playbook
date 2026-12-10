@@ -134,6 +134,11 @@
     "updates/kubio-notifications-2026-12/",
     "updates/apereo-cas-auth-secrets-2026-12/",
     "updates/fortra-license-reissuance-2026-12/",
+    "updates/vite-deny-2026-12/",
+    "updates/zod-collection-limits-2026-12/",
+    "updates/nextjs-root-param-cache-2026-12/",
+    "updates/satori-svg-escape-2026-12/",
+    "updates/glob-abort-2026-12/",
     "learn/uploads-and-input/"
   ],
   "representatives": [

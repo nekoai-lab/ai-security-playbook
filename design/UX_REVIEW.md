@@ -574,3 +574,16 @@ Independent visual review at 3848bbb: all six top/actions and text200 page views
 - 公開FULL:128経路×4幅、8184 passed / 8 failed / errors0 / review1024。新教材のfailed0。既存8件はcommandsの色数4幅、Claude設定とMONAIの長い英語出典各2幅。しきい値・対象は変更していない。
 - GUIDE FULL:60 passed / 4 failed / errors0。既存の色数4幅。全合格とは扱わない。
 - 証拠はmini /tmp/playbook-remaining-release、/tmp/playbook-remaining-guide-final、/tmp/remaining-independent-live。公開教材の確認項目と私的ハーネス本体は分離。
+
+## 2026-12-10 残件の脆弱性5記事
+
+本文の独立編集レビュー:27fa9f552e8d569f0ac9b4dbc49d67a7bf41d67e。最終実装05c6b61。Zodのメソッド連結を日本語で区切った変更は主担当が意味と文字200%を再確認。
+
+- Vite、Zod、Next.js、Satori、globを個別の記事にし、既出と区別。5カードを原寸と480×320で顔・手足・尾・配色・切れを検品。独立表示レビューでも別絵と解剖に重大問題なし。
+- 独立表示レビュー2回でPC表の狭窄を修正。最後のmobile見出し幅は指摘どおり局所修正し、主担当が全5表を実測・目視。10表の検証でmobile全幅、PC説明200px以上。
+- 320/1280、文字200%、キーボード、目次、画像読み込み、一覧6条件のフィルターを確認。独立の200%実viewport78枚に本文欠落なし。最終機械確認は全5記事overflow0・keyboard失敗0・pageerror0、一覧6条件overflow0・filter失敗0。
+- check/build/test、build:design/check:design-preview成功。
+- 公開FULL:133経路×4幅、8504 passed / 8 failed / errors0 / review1064。既存8件はcommands色数4幅とClaude設定/MONAI英語出典各2幅。今回5記事failed0。
+- 全頁JPEG撮影は長い更新一覧でChromiumのencode上限に達し停止。ハーネス既存の--no-screenshotsで同じ全経路・4幅・全判定を完走。ルールやしきい値の緩和、ページ除外はなし。目視は実viewportの分割画像と別検査で実施。
+- GUIDE FULL:60 passed / 4 failed / errors0（既存色数）。全合格とは扱わない。
+- 証拠はmini /tmp/playbook-advisories-complete、/tmp/playbook-advisories-guide-final、/tmp/advisories-table-final、/tmp/advisories-manual、/tmp/advisories-index。NIKKE/Vercel DBSCは公式現状の確認待ちで保留。
