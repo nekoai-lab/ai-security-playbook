@@ -600,3 +600,12 @@ Independent visual review at 3848bbb: all six top/actions and text200 page views
 - 更新一覧 375・1280：横はみ出し 0、新規2件と HashiCorp のカード画像が読み込まれる。トップの新着（最新1件）は Anthropic の記事。文字200%（320・375、詳細3件）横はみ出し 0。キーボードのフォーカス枠 3px。カードの目視（1280）で構図・余白に崩れなし。
 - OGP：更新情報は共通の `ogp/default.png`（1200×630）。og:title は記事の題と一致。
 - 残る課題：更新一覧が長く、375 幅の全頁撮影が Chromium の上限を超える。一覧の分割か撮影方法の見直しが要る（この変更では扱わない）。
+
+## 2026-12-11 minimatch 続報（GHSA-c859、escape()）
+
+- 変更は `src/data/security-updates/minimatch-glob-2026-11.json` の1ファイル（文言・日付・出典）。画像・部品・スタイルは変えていない。
+- 機械検査（チェック担当 Claude、Mac mini）：`npm run check` 0/0/0、`npm run build` 135ページ、`npm test` 114件全通過。
+- design:audit 375・1280（preview 127.0.0.1:4559）：トップと記事 64 passed / 0 failed / error 0。更新一覧は全頁撮影が Chromium の上限を超えるため `--no-screenshots` で 32 passed / 0 failed / error 0。
+- FULL `--no-screenshots`（全経路・4幅）：8632 passed / 8 failed（error 0、既存の learn/commands の色数と2記事の行長。今回の記事は4幅とも failed 0）/ 1080 review。
+- 実ページ（記事・更新一覧・トップ × 320/375/1280、通常と文字200%）：横はみ出し 0、壊れた画像 0、ページエラー 0、最初の Tab は「本文へスキップ」。記事 375・1280 を目視し、表・注記・出典に崩れなし。
+- OGP：共通の `ogp/default.png`（1200×630）。og:title は新しい題と一致。
