@@ -479,3 +479,6 @@ Complete the remaining PR68 manuscript in an isolated current-main worktree. Cop
 | 告知、影響範囲、修正の配布状況を明示する | `src/data/security-updates/python-http-client-2026-12.json` の事案表・確認範囲・一次資料。10月記事とは対象機能と更新判断が異なるため独立掲載。 |
 | 長さの食い違いを示す記事固有のカードを使う | 長さの異なる2枚の紙を見比べる構図を保ち、APIキー挿絵と修正版表情を参照して猫の顔を修正。生成指示と、原寸・480幅で正本と顔を比較した結果は `design/assets/illustration-library/dec12-python-http-client-card.json`。 |
 | 既存カードと同じ配信形式と確認対象にする | 480×320・960×640のWebPとAVIF、配信台帳、`design/review-map.json` の記事ルート。 |
+
+## 2026-12-12 unzipperの勧告データ更新
+日報3件は既出と照合済み。新規記事を水増しせず、unzipperのGitHub Advisory Databaseの変更を既存記事へ反映。対象0.12.4以下・修正0.12.5、開発元の古い欄は別に説明する。既存の構成・カード・URLを保持。全文編集レビュー、全経路全幅・文字拡大・キーボード・表示と本番を確認。
