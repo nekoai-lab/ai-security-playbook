@@ -609,3 +609,10 @@ Independent visual review at 3848bbb: all six top/actions and text200 page views
 - FULL `--no-screenshots`（全経路・4幅）：8632 passed / 8 failed（error 0、既存の learn/commands の色数と2記事の行長。今回の記事は4幅とも failed 0）/ 1080 review。
 - 実ページ（記事・更新一覧・トップ × 320/375/1280、通常と文字200%）：横はみ出し 0、壊れた画像 0、ページエラー 0、最初の Tab は「本文へスキップ」。記事 375・1280 を目視し、表・注記・出典に崩れなし。
 - OGP：共通の `ogp/default.png`（1200×630）。og:title は新しい題と一致。
+
+## 2026-12-12 Python http.client の更新記事
+
+- 内容照合: Python公式告知とCVE ProgramのPSF発行レコードで、応答の長さの扱い、CPython 3.16.0未満、MEDIUM（CVSS v4.0 6.9）を確認。修正PR #163346のマージは12月11日21:37:58 JST。GitHubのPRメタデータで3.11〜3.15向けの5件はOpen・未マージ。Python公式の一覧では各系列の最新版は修正マージ前の公開。3.11〜3.15の修正版は公式安定版で未公開（確認時点）。
+- 機械検査: `npm run check` は142ファイルで指摘0。ビルドとテストでtsx CLIのIPCがEPERMになったため、OGP生成と更新記事テストを `node --import tsx` で実行。画像修正後に再実行し、画像最適化、OGP生成、Astroの136ページのビルド、テスト114件が成功した。新規記事ルートを全幅確認対象に登録した。
+- 画像目視: ImageGenで修正。PNG原寸（1536×1024）と480幅のWebPで、APIキー挿絵・修正版表情D・GitHub Mopsカードの猫と顔を並べて比較した。成猫らしい細めの輪郭、白目が目立たない細い目、彫刻調の黒い毛並み、朱色のリュックを確認。両サイズで前脚2本・後ろ脚2本・尾1本・耳2つが枠内に収まり、長さの異なる紙片に文字はない。480×320と960×640のWebP・AVIFを再生成し、配信マニフェストを更新した。
+- 公開前の残課題: `npm run design:audit`（FULL）はPlaywrightのChromiumが起動時にSIGABRTで終了し、全画面・全幅の計測は未検証。修正版のブラウザー上でのキーボード操作、文字200%、画面目視、および独立レビューは未実施。

@@ -1537,6 +1537,24 @@
       "sourceHash": "aa19b88f4acf2349743fafd3e158c1d3903500a06068eb59b2381a342ef960b6",
       "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
     },
+    "update-python-http-client-2026-12-480.webp": {
+      "path": "update-python-http-client-2026-12-480.avif",
+      "width": 480,
+      "height": 320,
+      "bytes": 21160,
+      "sha256": "6a085d7dab13872afc27c8d0ff149100be04946123f98b59769173e4ff2f8dde",
+      "sourceHash": "c2ffb35cd95cc50d132185b8cd804e1f9bbde2ea397f07198242604f959e2bbd",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
+    "update-python-http-client-2026-12-960.webp": {
+      "path": "update-python-http-client-2026-12-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 86798,
+      "sha256": "39f25bc1b08a65692c6e4947f00e4a4550bdd5fdca834ead0c3e2e0575c7fb30",
+      "sourceHash": "1a0135e91d63c3c6054dbe396db5ef87292a9795b1134338b16de4c858ebffec",
+      "encoder": "{\"quality\":70,\"effort\":4,\"chromaSubsampling\":\"4:4:4\"}"
+    },
     "update-python-tar-windows-2026-11-480.webp": {
       "path": "update-python-tar-windows-2026-11-480.avif",
       "width": 480,
