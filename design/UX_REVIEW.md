@@ -616,3 +616,16 @@ Independent visual review at 3848bbb: all six top/actions and text200 page views
 - 機械検査: `npm run check` は142ファイルで指摘0。ビルドとテストでtsx CLIのIPCがEPERMになったため、OGP生成と更新記事テストを `node --import tsx` で実行。画像修正後に再実行し、画像最適化、OGP生成、Astroの136ページのビルド、テスト114件が成功した。新規記事ルートを全幅確認対象に登録した。
 - 画像目視: ImageGenで修正。PNG原寸（1536×1024）と480幅のWebPで、APIキー挿絵・修正版表情D・GitHub Mopsカードの猫と顔を並べて比較した。成猫らしい細めの輪郭、白目が目立たない細い目、彫刻調の黒い毛並み、朱色のリュックを確認。両サイズで前脚2本・後ろ脚2本・尾1本・耳2つが枠内に収まり、長さの異なる紙片に文字はない。480×320と960×640のWebP・AVIFを再生成し、配信マニフェストを更新した。
 - 公開前の残課題: `npm run design:audit`（FULL）はPlaywrightのChromiumが起動時にSIGABRTで終了し、全画面・全幅の計測は未検証。修正版のブラウザー上でのキーボード操作、文字200%、画面目視、および独立レビューは未実施。
+
+## 2026-12-12 unzipper勧告の対象・修正版更新
+
+対象SHA597c72ded4be94c0e071e6770d94ec2f085f307e。独立編集レビューで日付の混同を指摘、開発元公開7/17・DB初掲載12/8（日本時間）と12/12更新を区別し再確認済み。独立表示レビューで320/1280・文字200%の修正行、対応、出典、日付説明、一覧の更新日とリンクを実viewportで確認。既存カードは変更なし。
+
+- check/build/test成功、build:design/check:design-preview成功。
+- 公開FULLは136経路×320/375/768/1280、8696 passed / 8 failed / errors0 / review1088。今回の記事failed0。既存8件はcommands色数4幅、Claude設定/MONAI英語出典各2幅。
+- 既存の--no-screenshotsで全経路・全判定を再測定。長い更新一覧の一括撮影上限に対して実viewportで別に目視し、対象除外・しきい値緩和・過去結果流用なし。
+- GUIDE FULL60 passed / 4 failed / errors0（既存色数4幅）。全合格とは扱わない。
+- キーボード・目次操作成功、320/1280・文字200%横はみ出し0、画像破損0、pageerror0。
+- 証拠はmini /tmp/playbook-dec12-release、/tmp/playbook-dec12-guide-release、/tmp/dec12-manual。
+
+日報候補は既出との重複を照合。Python/minimatch/cross-spawnは本番HTTP200を確認。新規記事を水増しせずunzipperの差分を既存URLへ反映し、非公開の日報や個別環境は転載しない。
