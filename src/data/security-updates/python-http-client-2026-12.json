@@ -1,0 +1,92 @@
+{
+  "id": "python-http-client-2026-12",
+  "title": "Pythonのhttp.clientが矛盾する応答の長さを受け入れる問題",
+  "summary": "Python公式は、標準ライブラリのhttp.clientが、応答本文の長さを示すヘッダーに矛盾があっても受け入れる問題を公表しました。利用中のPythonと、配布元の修正状況を確認します。",
+  "product": "CPython http.client",
+  "announced": "2026-12-11",
+  "published": "2026-12-12",
+  "updated": "2026-12-12",
+  "reviewed": "2026-12-12",
+  "image": "update-python-http-client-2026-12",
+  "format": "brief",
+  "checker": "none",
+  "fixes": [
+    {
+      "area": "応答本文の終わりを取り違えるおそれ",
+      "detail": "Content-Lengthは、HTTP応答の本文が何バイトあるかを示すヘッダーです。矛盾する値が複数あると、http.clientはそのうちの一つを受け入れていました。プロキシ（通信の中継役）などと本文の区切りの解釈が食い違うと、応答の一部が別の応答として扱われるレスポンス分割につながる可能性があります。",
+      "versions": "CVE-2026-147483／CPython 3.16.0未満（CVEレコードの範囲）"
+    },
+    {
+      "area": "開発ブランチでは矛盾する長さを拒否",
+      "detail": "Python公式は12月11日（日本時間）に深刻度MEDIUMと告知しました。PSFのCVEレコードではCVSS v4.0の基本値は6.9です。矛盾する長さの応答を解析エラーにする修正が、同日にCPythonの開発ブランチmainへ入りました。",
+      "versions": "修正PR #163346"
+    },
+    {
+      "area": "3.11〜3.15の安定版への反映状況",
+      "detail": "12月12日の確認時点で、3.11〜3.15へのバックポート（既存系列への修正の移植）PRはすべてOpenでした。Python公式の公開一覧にある各系列の最新版は、3.11.18、3.12.16、3.13.18、3.14.11、3.15.3です。いずれも今回の修正がmainに入る前に公開されています。",
+      "versions": "Python公式の安定版では修正版未公開（確認時点）"
+    }
+  ],
+  "scope": "Pythonで外部APIや外部サーバーからデータを取得するアプリの開発者・運用者が対象です。アプリから直接http.clientを呼ぶ場合に加え、利用ライブラリが内部で使う場合も確認します。通信経路にプロキシなどがあるかを、構成資料や設定で確かめます。",
+  "limitations": "公式告知はレスポンス分割が起こりうる条件を説明しています。この記事で実被害は確認していません。OSのパッケージや実行環境の配布元が独自に修正を取り込んでいるかは、各配布元の勧告で確認してください。",
+  "actions": [
+    {
+      "title": "稼働中のPythonと通信経路を調べる",
+      "detail": "開発者は、アプリが実際に動く環境のPythonの版と導入元を記録します。コードや利用ライブラリの資料を見て、外部へのHTTP通信にhttp.clientが使われているかを確認します。"
+    },
+    {
+      "title": "配布元の修正情報を照合する",
+      "detail": "運用者は稼働環境の配布元のリリースノートや勧告で、CVE-2026-147483が解消された版を確認します。修正が確認できたら、検証環境で通常のAPI応答を処理できることを確かめてから、稼働環境へ反映します。"
+    },
+    {
+      "title": "修正を確認できない場合は運用担当に共有する",
+      "detail": "Pythonの版、配布元、外部の接続先、プロキシの有無を添えます。修正までの間に不要な外部接続を減らせるか、業務への影響を踏まえて運用担当と判断します。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Python公式のセキュリティ告知",
+      "url": "https://mail.python.org/archives/list/security-announce@python.org/thread/X3R3LMCLLUDSVPKLENUMK3S27M2NHJ3L/"
+    },
+    {
+      "title": "PSF提供のCVEレコード",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-147483"
+    },
+    {
+      "title": "CPythonの課題 #163335",
+      "url": "https://github.com/python/cpython/issues/163335"
+    },
+    {
+      "title": "CPythonの修正PR #163346",
+      "url": "https://github.com/python/cpython/pull/163346"
+    },
+    {
+      "title": "3.11へのバックポート #163473",
+      "url": "https://github.com/python/cpython/pull/163473"
+    },
+    {
+      "title": "3.12へのバックポート #163471",
+      "url": "https://github.com/python/cpython/pull/163471"
+    },
+    {
+      "title": "3.13へのバックポート #163470",
+      "url": "https://github.com/python/cpython/pull/163470"
+    },
+    {
+      "title": "3.14へのバックポート #163469",
+      "url": "https://github.com/python/cpython/pull/163469"
+    },
+    {
+      "title": "3.15へのバックポート #163468",
+      "url": "https://github.com/python/cpython/pull/163468"
+    },
+    {
+      "title": "Python公式のリリース一覧",
+      "url": "https://www.python.org/downloads/"
+    }
+  ],
+  "related": [
+    "dependency-updates",
+    "external-service-failures"
+  ]
+}

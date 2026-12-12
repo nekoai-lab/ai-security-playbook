@@ -141,7 +141,8 @@
     "updates/glob-abort-2026-12/",
     "updates/clickfix-opencode-2026-12/",
     "updates/anthropic-cryptanalysis-policy-2026-12/",
-    "learn/uploads-and-input/"
+    "learn/uploads-and-input/",
+    "updates/python-http-client-2026-12/"
   ],
   "representatives": [
     "",

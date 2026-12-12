@@ -1756,6 +1756,36 @@
       ],
       "width": 1536,
       "height": 1024
+    },
+    {
+      "id": "update-python-http-client-2026-12",
+      "title": "長さの違う紙片を見比べる黒猫",
+      "status": "derived-for-authorized-article",
+      "source": "design/assets/illustration-library/sources/update-python-http-client-2026-12.png",
+      "preview": "public/images/update-python-http-client-2026-12-480.webp",
+      "record": "design/assets/illustration-library/dec12-python-http-client-card.json",
+      "usage": "Python http.client更新カード。承認済みの黒猫を参照した派生場面。",
+      "deliveries": [
+        {
+          "path": "public/images/update-python-http-client-2026-12-480.webp",
+          "width": 480,
+          "height": 320,
+          "sha256": "c2ffb35cd95cc50d132185b8cd804e1f9bbde2ea397f07198242604f959e2bbd",
+          "bytes": 22628
+        },
+        {
+          "path": "public/images/update-python-http-client-2026-12-960.webp",
+          "width": 960,
+          "height": 640,
+          "sha256": "1a0135e91d63c3c6054dbe396db5ef87292a9795b1134338b16de4c858ebffec",
+          "bytes": 99396
+        }
+      ],
+      "sha256": "add5a5469b780b2f9db10a5f381e7a4e6a30e2da5b00a66a279f5aa11b9d4ff3",
+      "bytes": 2803496,
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false
     }
   ],
   "deliveryManifest": "public/images/avif-delivery.json"
